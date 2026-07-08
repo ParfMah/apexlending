@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apex Lending — Kredite mit Schweizer Präzision</title>
+  <meta name="description" content="Apex Lending: prêts en ligne transparents en Suisse, Allemagne et Italie.">
+
+  <!-- Favicon : dérivé du logo fourni (voir section 0 du brief) -->
+  <link rel="icon" type="image/webp" href="./assets/brand/logo-apex-lending.webp">
+
+  <!-- Polices Google Fonts : Fraunces (titres), Inter (texte), IBM Plex Mono (données/taux) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./css/variables.css">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+  <!-- ======================================================================
+       EN-TÊTE / NAVIGATION
+       Identique sur toutes les pages du site (à dupliquer sur chaque page
+       HTML, puisque la navigation principale n'est pas gérée en SPA —
+       voir section 1 du brief).
+  ======================================================================= -->
+  <header class="entete">
+    <div class="container entete__barre">
+      <a href="./index.html" class="entete__logo" aria-label="Apex Lending — retour à l'accueil">
+        <img src="./assets/brand/logo-apex-lending.webp" alt="Apex Lending" width="140" height="36">
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navigation principale">
+        <ul>
+          <li><a href="./index.html" aria-current="page" data-i18n="nav.accueil">Startseite</a></li>
+          <li><a href="./services.html" data-i18n="nav.services">Kreditarten</a></li>
+          <li><a href="./a-propos.html" data-i18n="nav.aPropos">Über uns</a></li>
+          <li><a href="./contact.html" data-i18n="nav.contact">Kontakt</a></li>
+          <li><a href="./faq.html" data-i18n="nav.faq">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <div class="entete__actions">
+        <label class="sr-only" for="selecteur-langue-desktop" data-i18n="langue.selectionner">Sprache wählen</label>
+        <select id="selecteur-langue-desktop" class="selecteur-langue" aria-label="Sprache wählen" data-i18n-attr="aria-label:langue.selectionner">
+          <option value="de">DE</option>
+          <option value="en">EN</option>
+          <option value="fr">FR</option>
+          <option value="it">IT</option>
+        </select>
+
+        <a href="./demande-de-pret.html" class="bouton bouton--primaire nav-desktop-cta" data-i18n="nav.ctaBouton">Kredit simulieren</a>
+
+        <button type="button" class="bouton-hamburger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu-mobile-principal">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ======================================================================
+       MENU MOBILE PLEIN ÉCRAN (overlay glissant droite → gauche)
+  ======================================================================= -->
+  <div class="menu-mobile" id="menu-mobile-principal" role="dialog" aria-modal="true" aria-label="Menu de navigation">
+    <div class="menu-mobile__entete">
+      <button type="button" class="menu-mobile__fermer" aria-label="Fermer le menu">&times;</button>
+    </div>
+    <ul class="menu-mobile__liste">
+      <li><a href="./index.html" data-i18n="nav.accueil">Startseite</a></li>
+      <li><a href="./services.html" data-i18n="nav.services">Kreditarten</a></li>
+      <li><a href="./a-propos.html" data-i18n="nav.aPropos">Über uns</a></li>
+      <li><a href="./demande-de-pret.html" data-i18n="nav.demande">Kreditantrag</a></li>
+      <li><a href="./contact.html" data-i18n="nav.contact">Kontakt</a></li>
+      <li><a href="./faq.html" data-i18n="nav.faq">FAQ</a></li>
+    </ul>
+    <div class="menu-mobile__pied">
+      <select class="selecteur-langue" aria-label="Sprache wählen" data-i18n-attr="aria-label:langue.selectionner">
+        <option value="de">DE</option>
+        <option value="en">EN</option>
+        <option value="fr">FR</option>
+        <option value="it">IT</option>
+      </select>
+    </div>
+  </div>
+
+  <main>
+    <!-- ====================================================================
+         HERO — DIAPORAMA (page d'accueil)
+    ===================================================================== -->
+    <section class="hero">
+      <div class="hero__diaporama" data-intervalle="6000">
+
+        <!-- MEDIA REQUIS 1/4 (hero accueil) : Jeune couple souriant, assis à
+             une table de cuisine lumineuse, consultant une tablette avec un
+             conseiller en visioconférence visible sur l'écran. Ambiance
+             suisse moderne, lumière naturelle, format paysage 16:9,
+             haute résolution (min. 1920×1080). À uploader sur Cloudinary,
+             puis remplacer l'URL ci-dessous. -->
+        <img class="hero__diapo est-active"
+             src="https://res.cloudinary.com/VOTRE_CLOUD_NAME/image/upload/f_auto,q_auto,w_1920/apex-lending/hero-accueil-01.jpg"
+             srcset="https://res.cloudinary.com/VOTRE_CLOUD_NAME/image/upload/f_auto,q_auto,w_768/apex-lending/hero-accueil-01.jpg 768w,
+                     https://res.cloudinary.com/VOTRE_CLOUD_NAME/image/upload/f_auto,q_auto,w_1280/apex-lending/hero-accueil-01.jpg 1280w,
+                     https://res.cloudinary.com/VOTRE_CLOUD_NAME/image/upload/f_auto,q_auto,w_1920/apex-lending/hero-accueil-01.jpg 1920w"
+             sizes="100vw"
+             alt="Couple consultant son dossier de prêt en ligne"
+             loading="eager" decoding="async">
+
+        <!-- MEDIA REQUIS 2/4 (hero accueil) : Gros plan sur des mains
+             signant un document numérique sur tablette, stylet à l'écran.
+             Ambiance chaleureuse, tons bleu/or en accord avec la charte.
+             Format paysage 16:9, haute résolution. -->
+        <img class="hero__diapo"
+             src="https://res.cloudinary.com/VOTRE_CLOUD_NAME/image/upload/f_auto,q_auto,w_1920/apex-lending/hero-accueil-02.jpg"
+             srcset="https://res.cloudinary.com/VOTRE_CLOUD_NAME/image/upload/f_auto,q_auto,w_768/apex-lending/hero-accueil-02.jpg 768w,
+                     https://res.cloudinary.com/VOTRE_CLOUD_NAME/image/upload/f_auto,q_auto,w_1280/apex-lending/hero-accueil-02.jpg 1280w,
+                     https://res.cloudinary.com/VOTRE_CLOUD_NAME/image/upload/f_auto,q_auto,w_1920/apex-lending/hero-accueil-02.jpg 1920w"
+             sizes="100vw"
+             alt="Signature électronique d'un contrat de prêt"
+             loading="lazy" decoding="async">
+
+        <!-- MEDIA REQUIS 3/4 (hero accueil) : Vue architecturale suisse
+             (façade contemporaine ou paysage alpin discret en arrière-plan
+             flou), symbolisant la solidité de l'organisation. Pas de
+             personnes. Format paysage 16:9, haute résolution. -->
+        <img class="hero__diapo"
+             src="https://res.cloudinary.com/VOTRE_CLOUD_NAME/image/upload/f_auto,q_auto,w_1920/apex-lending/hero-accueil-03.jpg"
+             srcset="https://res.cloudinary.com/VOTRE_CLOUD_NAME/image/upload/f_auto,q_auto,w_768/apex-lending/hero-accueil-03.jpg 768w,
+                     https://res.cloudinary.com/VOTRE_CLOUD_NAME/image/upload/f_auto,q_auto,w_1280/apex-lending/hero-accueil-03.jpg 1280w,
+                     https://res.cloudinary.com/VOTRE_CLOUD_NAME/image/upload/f_auto,q_auto,w_1920/apex-lending/hero-accueil-03.jpg 1920w"
+             sizes="100vw"
+             alt="Façade moderne évoquant la solidité de l'organisation"
+             loading="lazy" decoding="async">
+
+        <!-- MEDIA REQUIS 4/4 (hero accueil) : Conseiller financier souriant,
+             au téléphone, en train de conseiller un client, bureau moderne
+             et lumineux. Format paysage 16:9, haute résolution. -->
+        <img class="hero__diapo"
+             src="https://res.cloudinary.com/VOTRE_CLOUD_NAME/image/upload/f_auto,q_auto,w_1920/apex-lending/hero-accueil-04.jpg"
+             srcset="https://res.cloudinary.com/VOTRE_CLOUD_NAME/image/upload/f_auto,q_auto,w_768/apex-lending/hero-accueil-04.jpg 768w,
+                     https://res.cloudinary.com/VOTRE_CLOUD_NAME/image/upload/f_auto,q_auto,w_1280/apex-lending/hero-accueil-04.jpg 1280w,
+                     https://res.cloudinary.com/VOTRE_CLOUD_NAME/image/upload/f_auto,q_auto,w_1920/apex-lending/hero-accueil-04.jpg 1920w"
+             sizes="100vw"
+             alt="Conseiller Apex Lending au téléphone avec un client"
+             loading="lazy" decoding="async">
+        <!-- Logique de responsivité : les URLs Cloudinary intègrent des
+             transformations (f_auto = format optimal selon le navigateur,
+             q_auto = compression automatique, w_xxx = largeur cible). Le
+             srcset propose 3 résolutions ; le navigateur choisit la plus
+             adaptée à sa largeur d'écran et sa densité de pixels. Seule la
+             1ère image est en loading="eager" (visible immédiatement au
+             chargement) ; les 3 autres sont en "lazy" car masquées au départ. -->
+      </div>
+
+      <div class="hero__overlay" aria-hidden="true"></div>
+
+      <div class="container">
+        <div class="hero__contenu">
+          <span class="hero__eyebrow" data-i18n="accueil.hero.eyebrow">SCHWEIZER KREDITANBIETER · 100 % ONLINE</span>
+          <h1 data-i18n="accueil.hero.titre">Kredite, gemessen mit Schweizer Präzision.</h1>
+          <p data-i18n="accueil.hero.texte">Apex Lending begleitet Privatpersonen in der Schweiz, Deutschland und Italien mit transparenten Online-Krediten.</p>
+          <div class="hero__actions">
+            <a href="./demande-de-pret.html" class="bouton bouton--or" data-i18n="accueil.hero.ctaPrincipal">Kredit simulieren</a>
+            <a href="./services.html" class="bouton bouton--sur-sombre" data-i18n="accueil.hero.ctaSecondaire">Zinssätze entdecken</a>
+          </div>
+
+          <dl class="hero__confiance">
+            <div><dt class="sr-only">Délai</dt><dd><strong data-i18n="accueil.hero.stat1Valeur">24 Std.</strong> <span data-i18n="accueil.hero.stat1Label">durchschnittliche Rückmeldezeit</span></dd></div>
+            <div><dt class="sr-only">Frais</dt><dd><strong data-i18n="accueil.hero.stat2Valeur">0.–</strong> <span data-i18n="accueil.hero.stat2Label">versteckte Gebühren</span></dd></div>
+            <div><dt class="sr-only">En ligne</dt><dd><strong data-i18n="accueil.hero.stat3Valeur">100%</strong> <span data-i18n="accueil.hero.stat3Label">online abgewickelt</span></dd></div>
+          </dl>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="hero__reperes" role="tablist" aria-label="Choisir une image du diaporama"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         BANDE DE LOGOS PARTENAIRES — défilement continu sans slide
+    ===================================================================== -->
+    <section class="section" style="padding-top: var(--sp-7); padding-bottom: var(--sp-7);">
+      <div class="container">
+        <p class="section-eyebrow" style="text-align:center; display:block;" data-i18n="accueil.logos.titre">Vertrauen von Partnern in der ganzen Schweiz</p>
+      </div>
+      <div class="bande-logos">
+        <div class="bande-logos__piste">
+          <!-- MEDIA REQUIS (bande logos) : 6 logos de partenaires/assureurs/
+               organismes fictifs ou réels fournis par le client, fond
+               transparent (PNG/SVG), monochromes de préférence pour
+               homogénéité visuelle (le CSS applique déjà un niveau de gris).
+               La liste est dupliquée une fois en HTML pour permettre une
+               boucle d'animation parfaitement continue (keyframes
+               "defilement-horizontal" qui translate de -50%). -->
+          <img src="https://res.cloudinary.com/VOTRE_CLOUD_NAME/image/upload/apex-lending/logo-partenaire-01.png" alt="Partenaire 1" loading="lazy" width="120" height="32">
+          <img src="https://res.cloudinary.com/VOTRE_CLOUD_NAME/image/upload/apex-lending/logo-partenaire-02.png" alt="Partenaire 2" loading="lazy" width="120" height="32">
+          <img src="https://res.cloudinary.com/VOTRE_CLOUD_NAME/image/upload/apex-lending/logo-partenaire-03.png" alt="Partenaire 3" loading="lazy" width="120" height="32">
+          <img src="https://res.cloudinary.com/VOTRE_CLOUD_NAME/image/upload/apex-lending/logo-partenaire-04.png" alt="Partenaire 4" loading="lazy" width="120" height="32">
+          <img src="https://res.cloudinary.com/VOTRE_CLOUD_NAME/image/upload/apex-lending/logo-partenaire-05.png" alt="Partenaire 5" loading="lazy" width="120" height="32">
+          <img src="https://res.cloudinary.com/VOTRE_CLOUD_NAME/image/upload/apex-lending/logo-partenaire-06.png" alt="Partenaire 6" loading="lazy" width="120" height="32">
+          <!-- Duplication de la même liste pour la continuité de l'animation -->
+          <img src="https://res.cloudinary.com/VOTRE_CLOUD_NAME/image/upload/apex-lending/logo-partenaire-01.png" alt="" loading="lazy" width="120" height="32" aria-hidden="true">
+          <img src="https://res.cloudinary.com/VOTRE_CLOUD_NAME/image/upload/apex-lending/logo-partenaire-02.png" alt="" loading="lazy" width="120" height="32" aria-hidden="true">
+          <img src="https://res.cloudinary.com/VOTRE_CLOUD_NAME/image/upload/apex-lending/logo-partenaire-03.png" alt="" loading="lazy" width="120" height="32" aria-hidden="true">
+          <img src="https://res.cloudinary.com/VOTRE_CLOUD_NAME/image/upload/apex-lending/logo-partenaire-04.png" alt="" loading="lazy" width="120" height="32" aria-hidden="true">
+          <img src="https://res.cloudinary.com/VOTRE_CLOUD_NAME/image/upload/apex-lending/logo-partenaire-05.png" alt="" loading="lazy" width="120" height="32" aria-hidden="true">
+          <img src="https://res.cloudinary.com/VOTRE_CLOUD_NAME/image/upload/apex-lending/logo-partenaire-06.png" alt="" loading="lazy" width="120" height="32" aria-hidden="true">
+        </div>
+      </div>
+    </section>
+
+    <div class="container"><div class="separateur-graduation" aria-hidden="true"></div></div>
+
+    <!-- ====================================================================
+         ÉTAPES DU PROCESSUS (vraie séquence → numérotation justifiée)
+    ===================================================================== -->
+    <section class="section" id="etapes">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow" data-i18n="accueil.etapes.eyebrow">DER WEG ZUM KREDIT</span>
+          <h2 data-i18n="accueil.etapes.titre">Vier Schritte, klar nachvollziehbar.</h2>
+          <p data-i18n="accueil.etapes.texte">Jeder Schritt ist genau festgelegt.</p>
+        </div>
+
+        <div class="etapes" style="max-width: 640px;">
+          <div class="etape">
+            <h3 data-i18n="accueil.etapes.etape1Titre">Simulieren</h3>
+            <p data-i18n="accueil.etapes.etape1Texte">Betrag und Laufzeit wählen, Zinssatz sofort einsehen.</p>
+          </div>
+          <div class="etape">
+            <h3 data-i18n="accueil.etapes.etape2Titre">Antrag einreichen</h3>
+            <p data-i18n="accueil.etapes.etape2Texte">Ihre Unterlagen sicher online hochladen.</p>
+          </div>
+          <div class="etape">
+            <h3 data-i18n="accueil.etapes.etape3Titre">Prüfung durch Ihren Berater</h3>
+            <p data-i18n="accueil.etapes.etape3Texte">Ein zugewiesener Kreditberater prüft Ihren Antrag persönlich.</p>
+          </div>
+          <div class="etape">
+            <h3 data-i18n="accueil.etapes.etape4Titre">Auszahlung</h3>
+            <p data-i18n="accueil.etapes.etape4Texte">Der Betrag wird direkt auf Ihr Konto überwiesen.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         APERÇU DES TAUX — cartes "instrument de précision"
+    ===================================================================== -->
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow" data-i18n="accueil.taux.eyebrow">TARIFE</span>
+          <h2 data-i18n="accueil.taux.titre">Unsere Zinssätze auf einen Blick.</h2>
+          <p data-i18n="accueil.taux.texte">Indikative Werte, abhängig von Betrag, Laufzeit und persönlicher Situation.</p>
+        </div>
+
+        <div class="grille-3">
+          <div class="carte-taux">
+            <p class="carte-taux__label" data-i18n="accueil.taux.carte1Label">Privatkredit</p>
+            <p class="carte-taux__valeur"><span data-i18n="accueil.taux.carte1Valeur">3.9</span><small>% ab / dès</small></p>
+            <p data-i18n="accueil.taux.carte1Texte">Für Ihre persönlichen Vorhaben, flexibel nutzbar.</p>
+          </div>
+          <div class="carte-taux">
+            <p class="carte-taux__label" data-i18n="accueil.taux.carte2Label">Renovationskredit</p>
+            <p class="carte-taux__valeur"><span data-i18n="accueil.taux.carte2Valeur">4.2</span><small>% ab / dès</small></p>
+            <p data-i18n="accueil.taux.carte2Texte">Für Umbau, Sanierung oder Energieeffizienz Ihres Zuhauses.</p>
+          </div>
+          <div class="carte-taux">
+            <p class="carte-taux__label" data-i18n="accueil.taux.carte3Label">Fahrzeugkredit</p>
+            <p class="carte-taux__valeur"><span data-i18n="accueil.taux.carte3Valeur">3.5</span><small>% ab / dès</small></p>
+            <p data-i18n="accueil.taux.carte3Texte">Für den Kauf eines neuen oder gebrauchten Fahrzeugs.</p>
+          </div>
+        </div>
+
+        <p style="margin-top: var(--sp-6);">
+          <a href="./services.html" class="bouton bouton--fantome" data-i18n="accueil.taux.ctaBouton">Alle Kreditarten ansehen</a>
+        </p>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SÉCURITÉ / CONFIANCE — image de fond + overlay de contraste
+    ===================================================================== -->
+    <section class="section">
+      <div class="container">
+        <div class="section-image">
+          <!-- MEDIA REQUIS (sécurité) : Photo évoquant la sécurité des
+               données — ex. gros plan sur un cadenas numérique stylisé,
+               ou serveur/data center suisse épuré, tons bleu marine.
+               Format paysage large, haute résolution. Insérée en fond via
+               background-image (image purement décorative, overlay
+               garantit la lisibilité du texte). -->
+          <div class="section-image__overlay" aria-hidden="true"
+               style="background-image:url('https://res.cloudinary.com/VOTRE_CLOUD_NAME/image/upload/f_auto,q_auto,w_1600/apex-lending/securite-donnees.jpg'); background-size:cover; background-position:center; position:absolute; inset:0; z-index:-1;"></div>
+          <div class="section-image__contenu">
+            <h2 data-i18n="accueil.securite.titre">Ihre Daten, geschützt wie in einem Schweizer Tresor.</h2>
+            <p data-i18n="accueil.securite.texte">Ihre Angaben werden verschlüsselt übertragen und ausschliesslich von Ihrem zugewiesenen Berater eingesehen.</p>
+            <a href="./a-propos.html" class="bouton bouton--sur-sombre" data-i18n="accueil.securite.ctaBouton">Mehr über unsere Organisation</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         DÉMONSTRATION — GIF (rapidité) + VIDÉO (présentation entreprise)
+    ===================================================================== -->
+    <section class="section">
+      <div class="container grille-2">
+        <div>
+          <span class="section-eyebrow" data-i18n="accueil.demo.eyebrowGif">SO SCHNELL GEHT'S</span>
+          <h3 data-i18n="accueil.demo.titreGif">Vom Antrag bis zur Zusage, in wenigen Klicks.</h3>
+          <div class="media-demo">
+            <!-- MEDIA REQUIS (GIF) : Animation courte (10-15s en boucle)
+                 illustrant un parcours utilisateur simplifié : curseur qui
+                 remplit un formulaire, puis coche de validation qui
+                 apparaît. Style plat, cohérent avec la charte (bleu marine
+                 + or), fond blanc. Export en .gif ou .webp animé léger
+                 (< 2 Mo) pour la performance. -->
+            <img src="https://res.cloudinary.com/VOTRE_CLOUD_NAME/image/upload/apex-lending/demo-rapidite.gif" alt="Démonstration animée du parcours de demande de prêt" loading="lazy">
+          </div>
+        </div>
+        <div>
+          <span class="section-eyebrow" data-i18n="accueil.demo.eyebrowVideo">APEX LENDING IN 60 SEKUNDEN</span>
+          <h3 data-i18n="accueil.demo.titreVideo">Lernen Sie unser Team und unsere Arbeitsweise kennen.</h3>
+          <div class="media-demo">
+            <!-- MEDIA REQUIS (vidéo) : Vidéo de présentation de 30 à 60
+                 secondes : plans du siège/bureaux, interviews courtes de
+                 2-3 conseillers, sous-titres intégrés (DE par défaut).
+                 Format MP4 H.264, 16:9, poids optimisé (< 15 Mo) ou
+                 hébergée en streaming adaptatif via Cloudinary Video. -->
+            <video controls preload="none" poster="https://res.cloudinary.com/VOTRE_CLOUD_NAME/image/upload/apex-lending/video-presentation-poster.jpg">
+              <source src="https://res.cloudinary.com/VOTRE_CLOUD_NAME/video/upload/apex-lending/video-presentation.mp4" type="video/mp4">
+            </video>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         TÉMOIGNAGES — défilement automatique continu (vertical)
+    ===================================================================== -->
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow" data-i18n="accueil.temoignages.eyebrow">ERFAHRUNGEN</span>
+          <h2 data-i18n="accueil.temoignages.titre">Was unsere Kundinnen und Kunden sagen.</h2>
+        </div>
+
+        <div class="temoignages">
+          <div class="temoignages__piste">
+            <blockquote class="temoignage"><p data-i18n="accueil.temoignages.avis1Texte">« Der gesamte Ablauf war klar und nachvollziehbar. »</p><cite class="temoignage__auteur" data-i18n="accueil.temoignages.avis1Auteur">M. Steiner, Zürich</cite></blockquote>
+            <blockquote class="temoignage"><p data-i18n="accueil.temoignages.avis2Texte">« Mein Berater hat mir jede Frage geduldig erklärt. »</p><cite class="temoignage__auteur" data-i18n="accueil.temoignages.avis2Auteur">L. Keller, Bern</cite></blockquote>
+            <blockquote class="temoignage"><p data-i18n="accueil.temoignages.avis3Texte">« Die Auszahlung erfolgte genau innerhalb der Frist. »</p><cite class="temoignage__auteur" data-i18n="accueil.temoignages.avis3Auteur">A. Rossi, Lugano</cite></blockquote>
+            <blockquote class="temoignage"><p data-i18n="accueil.temoignages.avis4Texte">« Endlich ein Kreditantrag, der sich nicht wie ein Verhör anfühlt. »</p><cite class="temoignage__auteur" data-i18n="accueil.temoignages.avis4Auteur">S. Fischer, Basel</cite></blockquote>
+            <!-- Duplication de la liste pour boucle d'animation continue -->
+            <blockquote class="temoignage" aria-hidden="true"><p data-i18n="accueil.temoignages.avis1Texte">« Der gesamte Ablauf war klar und nachvollziehbar. »</p><cite class="temoignage__auteur" data-i18n="accueil.temoignages.avis1Auteur">M. Steiner, Zürich</cite></blockquote>
+            <blockquote class="temoignage" aria-hidden="true"><p data-i18n="accueil.temoignages.avis2Texte">« Mein Berater hat mir jede Frage geduldig erklärt. »</p><cite class="temoignage__auteur" data-i18n="accueil.temoignages.avis2Auteur">L. Keller, Bern</cite></blockquote>
+            <blockquote class="temoignage" aria-hidden="true"><p data-i18n="accueil.temoignages.avis3Texte">« Die Auszahlung erfolgte genau innerhalb der Frist. »</p><cite class="temoignage__auteur" data-i18n="accueil.temoignages.avis3Auteur">A. Rossi, Lugano</cite></blockquote>
+            <blockquote class="temoignage" aria-hidden="true"><p data-i18n="accueil.temoignages.avis4Texte">« Endlich ein Kreditantrag, der sich nicht wie ein Verhör anfühlt. »</p><cite class="temoignage__auteur" data-i18n="accueil.temoignages.avis4Auteur">S. Fischer, Basel</cite></blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         CTA FINAL
+    ===================================================================== -->
+    <section class="section">
+      <div class="container" style="text-align:center; max-width: 640px;">
+        <h2 data-i18n="accueil.ctaFinal.titre">Bereit, Ihr Vorhaben mit Klarheit anzugehen?</h2>
+        <p data-i18n="accueil.ctaFinal.texte">Die Simulation ist unverbindlich und dauert weniger als zwei Minuten.</p>
+        <a href="./demande-de-pret.html" class="bouton bouton--primaire" data-i18n="accueil.ctaFinal.ctaBouton">Kredit jetzt anfragen</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- ======================================================================
+       PIED DE PAGE (2 colonnes minimum, même en mobile)
+  ======================================================================= -->
+  <footer class="pied-page">
+    <div class="container">
+      <div class="pied-page__grille">
+        <div class="pied-page__colonne pied-page__logo">
+          <img src="./assets/brand/logo-apex-lending.webp" alt="Apex Lending" width="120" height="auto" style="filter: brightness(0) invert(1); opacity:0.9;">
+          <p data-i18n="footer.tagline">Kredite mit Schweizer Präzision.</p>
+          <div class="reseaux-sociaux" aria-label="Réseaux sociaux Apex Lending">
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="#" aria-label="Instagram">ig</a>
+          </div>
+        </div>
+
+        <div class="pied-page__colonne">
+          <h4 data-i18n="footer.colonneNavigation">Navigation</h4>
+          <ul>
+            <li><a href="./services.html" data-i18n="nav.services">Kreditarten</a></li>
+            <li><a href="./a-propos.html" data-i18n="nav.aPropos">Über uns</a></li>
+            <li><a href="./demande-de-pret.html" data-i18n="nav.demande">Kreditantrag</a></li>
+            <li><a href="./faq.html" data-i18n="nav.faq">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="pied-page__colonne">
+          <h4 data-i18n="footer.colonneRechtliches">Rechtliches</h4>
+          <ul>
+            <li><a href="./mentions-legales.html" data-i18n="footer.mentionsLegales">Impressum</a></li>
+            <li><a href="./politique-confidentialite.html" data-i18n="footer.politiqueConfidentialite">Datenschutzerklärung</a></li>
+            <li><a href="./cgu.html" data-i18n="footer.cgu">AGB</a></li>
+            <li><a href="./cookies.html" data-i18n="footer.cookies">Cookie-Richtlinie</a></li>
+          </ul>
+        </div>
+
+        <div class="pied-page__colonne">
+          <h4 data-i18n="footer.colonneKontakt">Kontakt</h4>
+          <ul>
+            <li><span data-i18n="footer.adresseLabel">Sitz</span> : Apex Lending AG, [Adresse à compléter], Suisse</li>
+            <li><span data-i18n="footer.emailLabel">E-Mail</span> : contact@apexlending.ch</li>
+            <li><span data-i18n="footer.telephoneLabel">Telefon</span> : +41 [à compléter]</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pied-page__bas">
+        <select class="selecteur-langue" aria-label="Sprache wählen" data-i18n-attr="aria-label:langue.selectionner">
+          <option value="de">DE</option>
+          <option value="en">EN</option>
+          <option value="fr">FR</option>
+          <option value="it">IT</option>
+        </select>
+        <p style="margin:0;">© <span id="annee-courante"></span> Apex Lending AG — <span data-i18n="footer.droitsReserves">Alle Rechte vorbehalten.</span></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======================================================================
+       BANDEAU DE CONSENTEMENT COOKIES (RGPD / nLPD)
+  ======================================================================= -->
+  <div class="bandeau-cookies" role="dialog" aria-live="polite" aria-label="Consentement aux cookies">
+    <p data-i18n="cookies.texte">Wir verwenden Cookies, um die Nutzung dieser Website zu messen.
+      <a href="./cookies.html" data-i18n="cookies.lienPolitique">Cookie-Richtlinie</a>
+    </p>
+    <div class="bandeau-cookies__actions">
+      <button type="button" class="bouton bouton--or" data-action="accepter" data-i18n="cookies.accepter">Akzeptieren</button>
+      <button type="button" class="bouton bouton--sur-sombre" data-action="refuser" data-i18n="cookies.refuser">Ablehnen</button>
+    </div>
+  </div>
+
+  <script>document.getElementById('annee-courante').textContent = new Date().getFullYear();</script>
+  <script src="./js/i18n.js" defer></script>
+  <script src="./js/slideshow.js" defer></script>
+  <script src="./js/mobile-menu.js" defer></script>
+  <script src="./js/cookie-consent.js" defer></script>
+</body>
+</html>

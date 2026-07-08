@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apex Lending — Kreditantrag & Simulator</title>
+  <meta name="description" content="Simulez votre prêt et déposez votre demande auprès d'Apex Lending.">
+
+  <!-- Favicon : dérivé du logo fourni (voir section 0 du brief) -->
+  <link rel="icon" type="image/webp" href="./assets/brand/logo-apex-lending.webp">
+
+  <!-- Polices Google Fonts : Fraunces (titres), Inter (texte), IBM Plex Mono (données/taux) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./css/variables.css">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <!-- ======================================================================
+       EN-TÊTE / NAVIGATION
+       Identique sur toutes les pages du site (à dupliquer sur chaque page
+       HTML, puisque la navigation principale n'est pas gérée en SPA —
+       voir section 1 du brief).
+  ======================================================================= -->
+  <header class="entete">
+    <div class="container entete__barre">
+      <a href="./index.html" class="entete__logo" aria-label="Apex Lending — retour à l'accueil">
+        <img src="./assets/brand/logo-apex-lending.webp" alt="Apex Lending" width="140" height="36">
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navigation principale">
+        <ul>
+          <li><a href="./index.html" data-i18n="nav.accueil">Startseite</a></li>
+          <li><a href="./services.html" data-i18n="nav.services">Kreditarten</a></li>
+          <li><a href="./a-propos.html" data-i18n="nav.aPropos">Über uns</a></li>
+          <li><a href="./contact.html" data-i18n="nav.contact">Kontakt</a></li>
+          <li><a href="./faq.html" data-i18n="nav.faq">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <div class="entete__actions">
+        <label class="sr-only" for="selecteur-langue-desktop" data-i18n="langue.selectionner">Sprache wählen</label>
+        <select id="selecteur-langue-desktop" class="selecteur-langue" aria-label="Sprache wählen" data-i18n-attr="aria-label:langue.selectionner">
+          <option value="de">DE</option>
+          <option value="en">EN</option>
+          <option value="fr">FR</option>
+          <option value="it">IT</option>
+        </select>
+
+        <a href="./demande-de-pret.html" class="bouton bouton--primaire nav-desktop-cta" data-i18n="nav.ctaBouton">Kredit simulieren</a>
+
+        <button type="button" class="bouton-hamburger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu-mobile-principal">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <!-- ======================================================================
+       MENU MOBILE PLEIN ÉCRAN (overlay glissant droite → gauche)
+  ======================================================================= -->
+  <div class="menu-mobile" id="menu-mobile-principal" role="dialog" aria-modal="true" aria-label="Menu de navigation">
+    <div class="menu-mobile__entete">
+      <button type="button" class="menu-mobile__fermer" aria-label="Fermer le menu">&times;</button>
+    </div>
+    <ul class="menu-mobile__liste">
+      <li><a href="./index.html" data-i18n="nav.accueil">Startseite</a></li>
+      <li><a href="./services.html" data-i18n="nav.services">Kreditarten</a></li>
+      <li><a href="./a-propos.html" data-i18n="nav.aPropos">Über uns</a></li>
+      <li><a href="./demande-de-pret.html" aria-current="page" data-i18n="nav.demande">Kreditantrag</a></li>
+      <li><a href="./contact.html" data-i18n="nav.contact">Kontakt</a></li>
+      <li><a href="./faq.html" data-i18n="nav.faq">FAQ</a></li>
+    </ul>
+    <div class="menu-mobile__pied">
+      <select class="selecteur-langue" aria-label="Sprache wählen" data-i18n-attr="aria-label:langue.selectionner">
+        <option value="de">DE</option>
+        <option value="en">EN</option>
+        <option value="fr">FR</option>
+        <option value="it">IT</option>
+      </select>
+    </div>
+  </div>
+  <main>
+
+    <!-- ====================================================================
+         HERO — DIAPORAMA (page Demande de prêt)
+    ===================================================================== -->
+    <section class="hero" style="min-height:56vh;">
+      <div class="hero__diaporama" data-intervalle="7000">
+        <!-- MEDIA REQUIS (hero demande) : Personne souriante remplissant un
+             formulaire sur ordinateur portable à la maison, tasse de café
+             à côté, ambiance calme et confiante. Format paysage 16:9. -->
+        <img class="hero__diapo est-active"
+             src="https://res.cloudinary.com/VOTRE_CLOUD_NAME/image/upload/f_auto,q_auto,w_1920/apex-lending/hero-demande-01.jpg"
+             srcset="https://res.cloudinary.com/VOTRE_CLOUD_NAME/image/upload/f_auto,q_auto,w_768/apex-lending/hero-demande-01.jpg 768w,
+                     https://res.cloudinary.com/VOTRE_CLOUD_NAME/image/upload/f_auto,q_auto,w_1920/apex-lending/hero-demande-01.jpg 1920w"
+             sizes="100vw" alt="Personne complétant sa demande de prêt en ligne" loading="eager" decoding="async">
+      </div>
+      <div class="hero__overlay" aria-hidden="true"></div>
+      <div class="container">
+        <div class="hero__contenu">
+          <span class="hero__eyebrow" data-i18n="demande.hero.eyebrow">KREDITANTRAG</span>
+          <h1 data-i18n="demande.hero.titre">Simulieren Sie, dann beantragen Sie in einem Schritt.</h1>
+          <p data-i18n="demande.hero.texte">Passen Sie Betrag und Laufzeit an und sehen Sie sofort Ihre Monatsrate.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================== SIMULATEUR ==================================================================== -->
+    <section class="section">
+      <div class="container">
+        <div class="simulateur">
+          <h2 data-i18n="demande.simulateur.titre">Ihr Kredit, präzise berechnet.</h2>
+          <p data-i18n="demande.simulateur.texte">Diese Werte sind indikativ und stellen kein verbindliches Angebot dar.</p>
+
+          <div class="simulateur__grille">
+            <div>
+              <div class="simulateur__champ">
+                <label for="simulateur-type" data-i18n="demande.simulateur.labelType">Kreditart</label>
+                <select id="simulateur-type">
+                  <option value="personnel" data-i18n="services.typePersonnel.label">Privatkredit</option>
+                  <option value="renovation" data-i18n="services.typeRenovation.label">Renovationskredit</option>
+                  <option value="auto" data-i18n="services.typeAuto.label">Fahrzeugkredit</option>
+                  <option value="consolidation" data-i18n="services.typeConsolidation.label">Konsolidierungskredit</option>
+                </select>
+              </div>
+
+              <div class="simulateur__champ">
+                <label for="simulateur-montant">
+                  <span data-i18n="demande.simulateur.labelMontant">Gewünschter Betrag</span>
+                  <span id="simulateur-montant-valeur" class="valeur-precision">CHF 20'000</span>
+                </label>
+                <input type="range" id="simulateur-montant" class="simulateur__slider" min="3000" max="80000" step="500" value="20000">
+              </div>
+
+              <div class="simulateur__champ">
+                <label for="simulateur-duree">
+                  <span data-i18n="demande.simulateur.labelDuree">Laufzeit</span>
+                  <span id="simulateur-duree-valeur" class="valeur-precision">36 Monate</span>
+                </label>
+                <input type="range" id="simulateur-duree" class="simulateur__slider" min="12" max="84" step="6" value="36">
+              </div>
+            </div>
+
+            <div class="simulateur__resultats">
+              <div class="simulateur__resultat-principal">
+                <span class="valeur-precision"><span id="simulateur-mensualite">512</span>&nbsp;<small style="font-size:0.5em;">CHF/mois</small></span>
+                <small data-i18n="demande.simulateur.resultatLabel">Geschätzte Monatsrate</small>
+              </div>
+              <div class="simulateur__resultats-secondaires">
+                <div>
+                  <span class="valeur-precision" id="simulateur-taux-affiche">3.9%</span>
+                  <small data-i18n="demande.simulateur.tauxLabel">Zinssatz</small>
+                </div>
+                <div>
+                  <span class="valeur-precision" id="simulateur-cout-total">CHF 2'400</span>
+                  <small data-i18n="demande.simulateur.coutTotalLabel">Kreditkosten</small>
+                </div>
+                <div>
+                  <span class="valeur-precision" id="simulateur-montant-total">CHF 22'400</span>
+                  <small data-i18n="demande.simulateur.montantTotalLabel">Gesamtbetrag</small>
+                </div>
+              </div>
+            </div>
+          </div>
+          <p class="simulateur__disclaimer" data-i18n="demande.simulateur.disclaimer">Unverbindliche Simulation.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================== FORMULAIRE MULTI-ÉTAPES ==================================================================== -->
+    <section class="section section--alt">
+      <div class="container">
+        <div id="demande-statut" class="message-statut" role="status"
+             data-texte-succes="Vielen Dank für Ihren Antrag."
+             data-texte-erreur="Bitte füllen Sie alle Pflichtfelder korrekt aus."
+             data-i18n-attr="data-texte-succes:demande.messageSucces;data-texte-erreur:demande.messageErreur"></div>
+
+        <form class="formulaire" id="formulaire-demande" novalidate style="max-width:760px; margin:0 auto;">
+
+          <!-- Champs cachés pré-remplis automatiquement depuis le simulateur -->
+          <input type="hidden" id="demande-type-pret" name="type_pret">
+          <input type="hidden" id="demande-montant" name="montant">
+          <input type="hidden" id="demande-duree" name="duree">
+
+          <div class="formulaire-etape">
+            <span class="formulaire-etape__numero" data-i18n="demande.etape2.numero">SCHRITT 1</span>
+            <h2 data-i18n="demande.etape2.titre">Persönliche Angaben</h2>
+            <div class="grille-champs-2">
+              <div class="champ">
+                <label for="demande-prenom" data-i18n="demande.etape2.labelPrenom">Vorname *</label>
+                <input type="text" id="demande-prenom" name="prenom" autocomplete="given-name" required>
+              </div>
+              <div class="champ">
+                <label for="demande-nom" data-i18n="demande.etape2.labelNom">Nachname *</label>
+                <input type="text" id="demande-nom" name="nom" autocomplete="family-name" required>
+              </div>
+              <div class="champ">
+                <label for="demande-naissance" data-i18n="demande.etape2.labelNaissance">Geburtsdatum *</label>
+                <input type="date" id="demande-naissance" name="naissance" required>
+              </div>
+              <div class="champ">
+                <label for="demande-nationalite" data-i18n="demande.etape2.labelNationalite">Staatsangehörigkeit / Wohnsitzland *</label>
+                <select id="demande-nationalite" name="nationalite" required>
+                  <option value="CH" data-i18n="demande.etape2.optionCH">Schweiz</option>
+                  <option value="DE" data-i18n="demande.etape2.optionDE">Deutschland</option>
+                  <option value="IT" data-i18n="demande.etape2.optionIT">Italien</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          <div class="formulaire-etape">
+            <span class="formulaire-etape__numero" data-i18n="demande.etape3.numero">SCHRITT 2</span>
+            <h2 data-i18n="demande.etape3.titre">Adresse</h2>
+            <div class="grille-champs-2">
+              <div class="champ" style="grid-column: 1 / -1;">
+                <label for="demande-rue" data-i18n="demande.etape3.labelRue">Strasse und Hausnummer *</label>
+                <input type="text" id="demande-rue" name="rue" autocomplete="street-address" required>
+              </div>
+              <div class="champ">
+                <label for="demande-npa" data-i18n="demande.etape3.labelNpa">Postleitzahl *</label>
+                <input type="text" id="demande-npa" name="npa" autocomplete="postal-code" required>
+              </div>
+              <div class="champ">
+                <label for="demande-ville" data-i18n="demande.etape3.labelVille">Ort *</label>
+                <input type="text" id="demande-ville" name="ville" autocomplete="address-level2" required>
+              </div>
+            </div>
+          </div>
+
+          <div class="formulaire-etape">
+            <span class="formulaire-etape__numero" data-i18n="demande.etape4.numero">SCHRITT 3</span>
+            <h2 data-i18n="demande.etape4.titre">Finanzielle Situation</h2>
+            <div class="grille-champs-2">
+              <div class="champ">
+                <label for="demande-revenu" data-i18n="demande.etape4.labelRevenu">Monatliches Nettoeinkommen (CHF) *</label>
+                <input type="number" id="demande-revenu" name="revenu" min="0" step="50" required>
+              </div>
+              <div class="champ">
+                <label for="demande-situation-pro" data-i18n="demande.etape4.labelSituationPro">Berufliche Situation *</label>
+                <select id="demande-situation-pro" name="situation_pro" required>
+                  <option value="salarie" data-i18n="demande.etape4.optionSalarie">Angestellt</option>
+                  <option value="independant" data-i18n="demande.etape4.optionIndependant">Selbstständig</option>
+                  <option value="retraite" data-i18n="demande.etape4.optionRetraite">Pensioniert</option>
+                  <option value="autre" data-i18n="demande.etape4.optionAutre">Andere</option>
+                </select>
+              </div>
+              <div class="champ" style="grid-column: 1 / -1;">
+                <label for="demande-employeur" data-i18n="demande.etape4.labelEmployeur">Arbeitgeber (optional)</label>
+                <input type="text" id="demande-employeur" name="employeur">
+              </div>
+            </div>
+          </div>
+
+          <div class="formulaire-etape">
+            <span class="formulaire-etape__numero" data-i18n="demande.etape5.numero">SCHRITT 4</span>
+            <h2 data-i18n="demande.etape5.titre">Kontaktangaben</h2>
+            <div class="grille-champs-2">
+              <div class="champ">
+                <label for="demande-email" data-i18n="demande.etape5.labelEmail">E-Mail-Adresse *</label>
+                <input type="email" id="demande-email" name="email" autocomplete="email" required>
+              </div>
+              <div class="champ">
+                <label for="demande-telephone" data-i18n="demande.etape5.labelTelephone">Telefonnummer *</label>
+                <input type="tel" id="demande-telephone" name="telephone" autocomplete="tel" required>
+              </div>
+            </div>
+          </div>
+
+          <div class="formulaire-etape">
+            <span class="formulaire-etape__numero" data-i18n="demande.etape6.numero">SCHRITT 5</span>
+            <h2 data-i18n="demande.etape6.titre">Dokumente</h2>
+            <p data-i18n="demande.etape6.texte">Diese Dokumente werden von Ihrem Berater zur Prüfung benötigt.</p>
+            <div class="grille-champs-2">
+              <div class="champ-fichier">
+                <label for="demande-fichier-identite" data-i18n="demande.etape6.labelPieceIdentite">Ausweisdokument (Vorder- und Rückseite)</label>
+                <input type="file" id="demande-fichier-identite" name="fichier_identite" accept="image/*,.pdf">
+              </div>
+              <div class="champ-fichier">
+                <label for="demande-fichier-revenu" data-i18n="demande.etape6.labelJustificatifRevenu">Einkommensnachweis</label>
+                <input type="file" id="demande-fichier-revenu" name="fichier_revenu" accept="image/*,.pdf">
+              </div>
+            </div>
+            <!-- NOTE PHASE BACKEND : l'upload réel des fichiers sera branché
+                 sur l'API (stockage via Cloudinary ou équivalent sécurisé),
+                 avec limitation de taille/type côté serveur. -->
+          </div>
+
+          <div class="formulaire-etape">
+            <span class="formulaire-etape__numero" data-i18n="demande.etape7.numero">SCHRITT 6</span>
+            <h2 data-i18n="demande.etape7.titre">Einwilligungen</h2>
+            <div class="champ-case" style="margin-bottom:var(--sp-4);">
+              <input type="checkbox" id="demande-consentement-donnees" name="consentement_donnees" required>
+              <div>
+                <label for="demande-consentement-donnees" data-i18n="demande.etape7.labelConsentementDonnees">Ich habe die Datenschutzerklärung gelesen und stimme der Bearbeitung meiner Daten zu. *</label>
+              </div>
+            </div>
+            <div class="champ-case">
+              <input type="checkbox" id="demande-consentement-marketing" name="consentement_marketing">
+              <div>
+                <label for="demande-consentement-marketing" data-i18n="demande.etape7.labelConsentementMarketing">Ich möchte gelegentlich Informationen erhalten (optional).</label>
+              </div>
+            </div>
+          </div>
+
+          <button type="submit" class="bouton bouton--primaire" style="width:100%;" data-i18n="demande.boutonEnvoyer">Antrag einreichen</button>
+        </form>
+      </div>
+    </section>
+  </main>
+  <!-- ======================================================================
+       PIED DE PAGE (2 colonnes minimum, même en mobile)
+  ======================================================================= -->
+  <footer class="pied-page">
+    <div class="container">
+      <div class="pied-page__grille">
+        <div class="pied-page__colonne pied-page__logo">
+          <img src="./assets/brand/logo-apex-lending.webp" alt="Apex Lending" width="120" height="auto" style="filter: brightness(0) invert(1); opacity:0.9;">
+          <p data-i18n="footer.tagline">Kredite mit Schweizer Präzision.</p>
+          <div class="reseaux-sociaux" aria-label="Réseaux sociaux Apex Lending">
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="#" aria-label="Instagram">ig</a>
+          </div>
+        </div>
+
+        <div class="pied-page__colonne">
+          <h4 data-i18n="footer.colonneNavigation">Navigation</h4>
+          <ul>
+            <li><a href="./services.html" data-i18n="nav.services">Kreditarten</a></li>
+            <li><a href="./a-propos.html" data-i18n="nav.aPropos">Über uns</a></li>
+            <li><a href="./demande-de-pret.html" data-i18n="nav.demande">Kreditantrag</a></li>
+            <li><a href="./faq.html" data-i18n="nav.faq">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="pied-page__colonne">
+          <h4 data-i18n="footer.colonneRechtliches">Rechtliches</h4>
+          <ul>
+            <li><a href="./mentions-legales.html" data-i18n="footer.mentionsLegales">Impressum</a></li>
+            <li><a href="./politique-confidentialite.html" data-i18n="footer.politiqueConfidentialite">Datenschutzerklärung</a></li>
+            <li><a href="./cgu.html" data-i18n="footer.cgu">AGB</a></li>
+            <li><a href="./cookies.html" data-i18n="footer.cookies">Cookie-Richtlinie</a></li>
+          </ul>
+        </div>
+
+        <div class="pied-page__colonne">
+          <h4 data-i18n="footer.colonneKontakt">Kontakt</h4>
+          <ul>
+            <li><span data-i18n="footer.adresseLabel">Sitz</span> : Apex Lending AG, [Adresse à compléter], Suisse</li>
+            <li><span data-i18n="footer.emailLabel">E-Mail</span> : contact@apexlending.ch</li>
+            <li><span data-i18n="footer.telephoneLabel">Telefon</span> : +41 [à compléter]</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pied-page__bas">
+        <select class="selecteur-langue" aria-label="Sprache wählen" data-i18n-attr="aria-label:langue.selectionner">
+          <option value="de">DE</option>
+          <option value="en">EN</option>
+          <option value="fr">FR</option>
+          <option value="it">IT</option>
+        </select>
+        <p style="margin:0;">© <span id="annee-courante"></span> Apex Lending AG — <span data-i18n="footer.droitsReserves">Alle Rechte vorbehalten.</span></p>
+      </div>
+    </div>
+  </footer>
+  <!-- ======================================================================
+       BANDEAU DE CONSENTEMENT COOKIES (RGPD / nLPD)
+  ======================================================================= -->
+  <div class="bandeau-cookies" role="dialog" aria-live="polite" aria-label="Consentement aux cookies">
+    <p data-i18n="cookies.texte">Wir verwenden Cookies, um die Nutzung dieser Website zu messen.
+      <a href="./cookies.html" data-i18n="cookies.lienPolitique">Cookie-Richtlinie</a>
+    </p>
+    <div class="bandeau-cookies__actions">
+      <button type="button" class="bouton bouton--or" data-action="accepter" data-i18n="cookies.accepter">Akzeptieren</button>
+      <button type="button" class="bouton bouton--sur-sombre" data-action="refuser" data-i18n="cookies.refuser">Ablehnen</button>
+    </div>
+  </div>
+  <script>document.getElementById('annee-courante').textContent = new Date().getFullYear();</script>
+  <script src="./js/i18n.js" defer></script>
+  <script src="./js/slideshow.js" defer></script>
+  <script src="./js/mobile-menu.js" defer></script>
+  <script src="./js/cookie-consent.js" defer></script>
+  <script src="./js/demande-form.js" defer></script>
+</body>
+</html>

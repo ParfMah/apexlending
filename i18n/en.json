@@ -1,0 +1,375 @@
+{
+  "nav": {
+    "accueil": "Home",
+    "services": "Loan Types",
+    "aPropos": "About Us",
+    "demande": "Apply for a Loan",
+    "contact": "Contact",
+    "faq": "FAQ",
+    "ctaBouton": "Simulate my loan"
+  },
+  "langue": {
+    "selectionner": "Choose language"
+  },
+  "cookies": {
+    "texte": "We use cookies to measure site traffic and remember your language choice. More information in our",
+    "lienPolitique": "cookie policy",
+    "accepter": "Accept",
+    "refuser": "Decline"
+  },
+  "accueil": {
+    "hero": {
+      "eyebrow": "SWISS LENDING ORGANISATION · 100% ONLINE",
+      "titre": "Loans, measured with Swiss precision.",
+      "texte": "Apex Lending supports individuals in Switzerland, Germany and Italy with transparent online loans — no queues, no paperwork, no hidden fees.",
+      "ctaPrincipal": "Simulate my loan",
+      "ctaSecondaire": "Discover our rates",
+      "stat1Valeur": "24 hrs",
+      "stat1Label": "average response time",
+      "stat2Valeur": "0.–",
+      "stat2Label": "hidden fees",
+      "stat3Valeur": "100%",
+      "stat3Label": "handled online"
+    },
+    "logos": {
+      "titre": "Trusted by partners across Switzerland"
+    },
+    "etapes": {
+      "eyebrow": "THE PATH TO YOUR LOAN",
+      "titre": "Four clearly marked steps.",
+      "texte": "Each step is precisely defined — you always know where your application stands.",
+      "etape1Titre": "Simulate",
+      "etape1Texte": "Choose the amount and term, see the rate instantly, with no obligation.",
+      "etape2Titre": "Submit your file",
+      "etape2Texte": "Send your documents securely online, in just a few minutes.",
+      "etape3Titre": "Review by your advisor",
+      "etape3Texte": "A dedicated advisor personally reviews your application and contacts you.",
+      "etape4Titre": "Disbursement",
+      "etape4Texte": "Once approved, the amount is transferred directly to your account."
+    },
+    "taux": {
+      "eyebrow": "RATES",
+      "titre": "Our rates at a glance.",
+      "texte": "Indicative figures, depending on amount, term and your personal situation.",
+      "carte1Label": "Personal loan",
+      "carte1Valeur": "3.9",
+      "carte1Texte": "For your personal projects, to use freely.",
+      "carte2Label": "Renovation loan",
+      "carte2Valeur": "4.2",
+      "carte2Texte": "For renovating or improving the energy efficiency of your home.",
+      "carte3Label": "Auto loan",
+      "carte3Valeur": "3.5",
+      "carte3Texte": "For the purchase of a new or used vehicle.",
+      "ctaBouton": "View all loan types"
+    },
+    "securite": {
+      "titre": "Your data, protected like a Swiss vault.",
+      "texte": "Your information is transmitted encrypted and only ever reviewed by your assigned advisor. Every application is reviewed personally — never by automated decision.",
+      "ctaBouton": "Learn more about our organisation"
+    },
+    "demo": {
+      "eyebrowGif": "A FAST PROCESS",
+      "titreGif": "From application to approval, in just a few clicks.",
+      "eyebrowVideo": "APEX LENDING IN 60 SECONDS",
+      "titreVideo": "Meet our team and see how we work."
+    },
+    "temoignages": {
+      "eyebrow": "TESTIMONIALS",
+      "titre": "What our clients say.",
+      "avis1Texte": "The whole process was clear and easy to follow. I always knew where my application stood.",
+      "avis1Auteur": "M. Steiner, Zurich",
+      "avis2Texte": "My advisor patiently answered every question before I signed anything.",
+      "avis2Auteur": "L. Keller, Bern",
+      "avis3Texte": "The funds arrived exactly within the stated timeframe.",
+      "avis3Auteur": "A. Rossi, Lugano",
+      "avis4Texte": "Finally, a loan application that doesn't feel like an interrogation.",
+      "avis4Auteur": "S. Fischer, Basel"
+    },
+    "ctaFinal": {
+      "titre": "Ready to move your project forward with clarity?",
+      "texte": "The simulation is non-binding and takes less than two minutes.",
+      "ctaBouton": "Apply for a loan now"
+    }
+  },
+  "services": {
+    "hero": {
+      "eyebrow": "OUR LOAN TYPES",
+      "titre": "A loan suited to every project.",
+      "texte": "Four clearly distinct loan types, each with its own terms — with no hidden clauses."
+    },
+    "intro": {
+      "titre": "Choose the solution suited to your project.",
+      "texte": "All our loans follow the same principle: clear terms, personal review by an advisor, and full transparency on the total cost before any signature."
+    },
+    "typePersonnel": {
+      "label": "Personal loan",
+      "taux": "from 3.9%",
+      "montant": "CHF 3,000 – 80,000",
+      "duree": "12 – 84 months",
+      "texte": "Freely usable for your personal projects: moving, a wedding, an unexpected expense or a long-planned project.",
+      "point1": "No imposed purpose",
+      "point2": "Fixed monthly instalments",
+      "point3": "Early repayment possible at any time"
+    },
+    "typeRenovation": {
+      "label": "Renovation loan",
+      "taux": "from 4.2%",
+      "montant": "CHF 5,000 – 120,000",
+      "duree": "12 – 120 months",
+      "texte": "For renovating, remodelling or improving the energy efficiency of your home — including advice on cantonal subsidies.",
+      "point1": "Terms suited to major work",
+      "point2": "Advice on energy subsidies",
+      "point3": "Disbursement possible in instalments"
+    },
+    "typeAuto": {
+      "label": "Auto loan",
+      "taux": "from 3.5%",
+      "montant": "CHF 3,000 – 100,000",
+      "duree": "12 – 96 months",
+      "texte": "For the purchase of a new or used vehicle, from a dealer or a private seller.",
+      "point1": "Attractive rates",
+      "point2": "Fast decision",
+      "point3": "Valid for new and used vehicles"
+    },
+    "typeConsolidation": {
+      "label": "Consolidation loan",
+      "taux": "from 4.5%",
+      "montant": "CHF 5,000 – 150,000",
+      "duree": "12 – 120 months",
+      "texte": "Combine several ongoing loans into a single, clear, manageable monthly instalment.",
+      "point1": "A single monthly instalment",
+      "point2": "Clear view of the total cost",
+      "point3": "Personalised review of your current loans"
+    },
+    "tableau": {
+      "titre": "Comparison of all our loan types",
+      "colType": "Loan type",
+      "colTaux": "Rate",
+      "colMontant": "Amount",
+      "colDuree": "Term"
+    },
+    "faqTeaser": {
+      "titre": "Questions about our loan types?",
+      "texte": "Our FAQ answers the most common questions about terms, deadlines and required documents.",
+      "ctaBouton": "Visit the FAQ"
+    },
+    "ctaFinal": {
+      "titre": "Ready to choose the loan that suits you?",
+      "texte": "The simulation is non-binding and takes less than two minutes.",
+      "ctaBouton": "Simulate my loan"
+    }
+  },
+  "aPropos": {
+    "hero": {
+      "eyebrow": "ABOUT APEX LENDING",
+      "titre": "A Swiss lending organisation that takes clarity seriously.",
+      "texte": "We believe a loan application shouldn't feel like an interrogation, but like a clearly conducted conversation."
+    },
+    "mission": {
+      "eyebrow": "OUR APPROACH",
+      "titre": "Precision instead of paperwork.",
+      "texte": "Apex Lending was founded to offer individuals in Switzerland, Germany and Italy a loan process as rigorous as a Swiss precision instrument: every step is measurable, traceable and personally supported. No automated decisions, no fine print — just clear figures and an advisor available to you."
+    },
+    "valeurs": {
+      "eyebrow": "OUR VALUES",
+      "titre": "Four principles that guide our work.",
+      "valeur1Titre": "Transparency",
+      "valeur1Texte": "All costs are clearly disclosed before signing — without exception.",
+      "valeur2Titre": "Precision",
+      "valeur2Texte": "Every application is reviewed carefully and methodically, step by step.",
+      "valeur3Titre": "Humanity",
+      "valeur3Texte": "A dedicated advisor supports you personally, from application to disbursement.",
+      "valeur4Titre": "Security",
+      "valeur4Texte": "Your data is transmitted encrypted and handled in strict confidentiality."
+    },
+    "presence": {
+      "eyebrow": "OUR PRESENCE",
+      "titre": "Three countries, one same standard.",
+      "cheSuisseTitre": "Switzerland",
+      "cheSuisseTexte": "Head office and regulatory framework for our activity.",
+      "deTitre": "Germany",
+      "deTexte": "Online loans for German residents, in compliance with the GDPR.",
+      "itTitre": "Italy",
+      "itTexte": "Online loans for Italian residents, in compliance with the GDPR."
+    },
+    "reglementation": {
+      "titre": "A regulated organisation.",
+      "texte": "Apex Lending is subject to applicable Swiss consumer credit regulations. Full details of our licence and the competent supervisory authority are available in our legal notice.",
+      "ctaBouton": "View legal notice"
+    },
+    "equipe": {
+      "eyebrow": "OUR TEAM",
+      "titre": "The advisors behind your application.",
+      "texte": "Every application is reviewed by a real person — never by an algorithm.",
+      "membre1Nom": "Nadia Wettstein",
+      "membre1Role": "Head of Loan Advisory",
+      "membre2Nom": "Marco Bianchi",
+      "membre2Role": "Loan Advisor, Ticino region",
+      "membre3Nom": "Julia Hofmann",
+      "membre3Role": "Loan Advisor, Germany region"
+    },
+    "ctaFinal": {
+      "titre": "Get to know us through your own application.",
+      "texte": "The simulation is non-binding and takes less than two minutes.",
+      "ctaBouton": "Simulate my loan"
+    }
+  },
+  "contact": {
+    "hero": {
+      "eyebrow": "CONTACT",
+      "titre": "A question? We answer personally.",
+      "texte": "No call centre, no unsupervised chatbot — your message reaches an advisor directly."
+    },
+    "formulaire": {
+      "titre": "Write to us",
+      "labelNom": "Full name",
+      "labelEmail": "Email address",
+      "labelTelephone": "Phone number (optional)",
+      "labelSujet": "Subject",
+      "labelMessage": "Your message",
+      "labelConsentementLocalisation": "Share my location for better support (optional)",
+      "texteConsentementLocalisation": "With your consent, we share your approximate location with your advisor to better assist you. You may withdraw this consent at any time.",
+      "boutonEnvoyer": "Send message",
+      "messageSucces": "Thank you, your message has been sent. We reply within 24 hours.",
+      "messageErreur": "Please check the highlighted fields."
+    },
+    "erreurs": {
+      "nomRequis": "Please enter your name.",
+      "emailInvalide": "Please enter a valid email address.",
+      "sujetRequis": "Please choose a subject.",
+      "messageRequis": "Please enter a message (at least 10 characters)."
+    },
+    "infos": {
+      "titre": "Direct contact details",
+      "adresseLabel": "Registered office",
+      "emailLabel": "Email",
+      "telephoneLabel": "Phone",
+      "horairesLabel": "Availability",
+      "horairesValeur": "Monday – Friday, 8:00 AM – 6:00 PM"
+    }
+  },
+  "faq": {
+    "hero": {
+      "eyebrow": "FREQUENTLY ASKED QUESTIONS",
+      "titre": "All the answers, clearly organised.",
+      "texte": "Quickly find the answer to your question, sorted by topic."
+    },
+    "categorieGeneral": "General",
+    "g1Q": "Who can apply for a loan with Apex Lending?",
+    "g1R": "Any adult residing in Switzerland, Germany or Italy with a regular income can submit an application.",
+    "g2Q": "How long does it take to process my application?",
+    "g2R": "You'll generally receive a first response from your advisor within 24 hours of all documents being received.",
+    "g3Q": "Is the simulation binding?",
+    "g3R": "No. The simulation is free, non-binding, and leaves no trace in your credit history.",
+    "categorieEligibilite": "Eligibility",
+    "e1Q": "What documents do I need for my application?",
+    "e1R": "Generally: a valid ID document, proof of income, and your most recent bank statements.",
+    "e2Q": "Can I apply for a loan if I already have one running?",
+    "e2R": "Yes, provided your overall financial situation allows for an additional instalment. Your advisor will review this with you.",
+    "e3Q": "Is there a minimum or maximum amount?",
+    "e3R": "Amounts vary by loan type, generally between CHF 3,000 and CHF 150,000. Details on the \"Loan Types\" page.",
+    "categorieRemboursement": "Repayment",
+    "r1Q": "Can I repay my loan early?",
+    "r1R": "Yes, early repayment is possible at any time, according to the terms set out in your contract.",
+    "r2Q": "What happens if I can't pay an instalment on time?",
+    "r2R": "Contact your advisor immediately. We'll work together to find a suitable solution before any late fees apply.",
+    "r3Q": "Can I adjust the amount of my monthly instalment?",
+    "r3R": "In certain cases, yes. Speak with your advisor about the available options.",
+    "categorieSecurite": "Security & data",
+    "s1Q": "How is my data protected?",
+    "s1R": "Your data is transmitted encrypted and viewed only by your assigned advisor.",
+    "s2Q": "Is my data shared with third parties?",
+    "s2R": "No, except where legally required. Details in our privacy policy.",
+    "s3Q": "How do I withdraw my consent to location sharing?",
+    "s3R": "At any time, via your browser settings or by contacting us through the contact form.",
+    "ctaFinal": {
+      "titre": "Didn't find your question?",
+      "texte": "Our team will be happy to answer you personally.",
+      "ctaBouton": "Contact us"
+    }
+  },
+  "demande": {
+    "hero": {
+      "eyebrow": "LOAN APPLICATION",
+      "titre": "Simulate, then apply in a single step.",
+      "texte": "Adjust the amount and term to instantly see your indicative monthly instalment."
+    },
+    "simulateur": {
+      "titre": "Your loan, calculated with precision.",
+      "texte": "These figures are indicative and do not constitute a binding offer.",
+      "labelType": "Loan type",
+      "labelMontant": "Desired amount",
+      "labelDuree": "Term",
+      "resultatLabel": "Estimated monthly instalment",
+      "tauxLabel": "Interest rate",
+      "coutTotalLabel": "Cost of credit",
+      "montantTotalLabel": "Total amount",
+      "disclaimer": "Non-binding simulation. The final offer depends on the individual review of your application."
+    },
+    "etape2": {
+      "numero": "STEP 1",
+      "titre": "Personal information",
+      "labelPrenom": "First name",
+      "labelNom": "Last name",
+      "labelNaissance": "Date of birth",
+      "labelNationalite": "Nationality / country of residence",
+      "optionCH": "Switzerland",
+      "optionDE": "Germany",
+      "optionIT": "Italy"
+    },
+    "etape3": {
+      "numero": "STEP 2",
+      "titre": "Address",
+      "labelRue": "Street and number",
+      "labelNpa": "Postal code",
+      "labelVille": "City"
+    },
+    "etape4": {
+      "numero": "STEP 3",
+      "titre": "Financial situation",
+      "labelRevenu": "Net monthly income (CHF)",
+      "labelSituationPro": "Employment status",
+      "optionSalarie": "Employed",
+      "optionIndependant": "Self-employed",
+      "optionRetraite": "Retired",
+      "optionAutre": "Other",
+      "labelEmployeur": "Employer (optional)"
+    },
+    "etape5": {
+      "numero": "STEP 4",
+      "titre": "Contact details",
+      "labelEmail": "Email address",
+      "labelTelephone": "Phone number"
+    },
+    "etape6": {
+      "numero": "STEP 5",
+      "titre": "Documents",
+      "texte": "These documents are needed by your advisor to review your application.",
+      "labelPieceIdentite": "ID document (front and back)",
+      "labelJustificatifRevenu": "Proof of income (e.g. latest payslip)"
+    },
+    "etape7": {
+      "numero": "STEP 6",
+      "titre": "Consents",
+      "labelConsentementDonnees": "I have read the privacy policy and agree to the processing of my data for the review of my application.",
+      "labelConsentementMarketing": "I would like to occasionally receive information about Apex Lending's offers (optional)."
+    },
+    "boutonEnvoyer": "Submit my application",
+    "messageSucces": "Thank you for your application. Your dedicated advisor will contact you within 24 hours.",
+    "messageErreur": "Please correctly complete all required fields marked with an *."
+  },
+  "footer": {
+    "tagline": "Loans with Swiss precision.",
+    "colonneNavigation": "Navigation",
+    "colonneRechtliches": "Legal",
+    "colonneKontakt": "Contact",
+    "mentionsLegales": "Legal notice",
+    "politiqueConfidentialite": "Privacy policy",
+    "cgu": "Terms of use",
+    "cookies": "Cookie policy",
+    "adresseLabel": "Registered office",
+    "emailLabel": "Email",
+    "telephoneLabel": "Phone",
+    "droitsReserves": "All rights reserved."
+  }
+}

@@ -1,0 +1,375 @@
+{
+  "nav": {
+    "accueil": "Startseite",
+    "services": "Kreditarten",
+    "aPropos": "Über uns",
+    "demande": "Kreditantrag",
+    "contact": "Kontakt",
+    "faq": "FAQ",
+    "ctaBouton": "Kredit simulieren"
+  },
+  "langue": {
+    "selectionner": "Sprache wählen"
+  },
+  "cookies": {
+    "texte": "Wir verwenden Cookies, um die Nutzung dieser Website zu messen und Ihre Spracheinstellung zu speichern. Weitere Informationen finden Sie in unserer",
+    "lienPolitique": "Cookie-Richtlinie",
+    "accepter": "Akzeptieren",
+    "refuser": "Ablehnen"
+  },
+  "accueil": {
+    "hero": {
+      "eyebrow": "SCHWEIZER KREDITANBIETER · 100 % ONLINE",
+      "titre": "Kredite, gemessen mit Schweizer Präzision.",
+      "texte": "Apex Lending begleitet Privatpersonen in der Schweiz, Deutschland und Italien mit transparenten Online-Krediten – ohne Warteschlangen, ohne Papierkram, ohne versteckte Kosten.",
+      "ctaPrincipal": "Kredit simulieren",
+      "ctaSecondaire": "Zinssätze entdecken",
+      "stat1Valeur": "24 Std.",
+      "stat1Label": "durchschnittliche Rückmeldezeit",
+      "stat2Valeur": "0.–",
+      "stat2Label": "versteckte Gebühren",
+      "stat3Valeur": "100%",
+      "stat3Label": "online abgewickelt"
+    },
+    "logos": {
+      "titre": "Vertrauen von Partnern in der ganzen Schweiz"
+    },
+    "etapes": {
+      "eyebrow": "DER WEG ZUM KREDIT",
+      "titre": "Vier Schritte, klar nachvollziehbar.",
+      "texte": "Jeder Schritt ist genau festgelegt – Sie wissen jederzeit, wo Ihr Antrag steht.",
+      "etape1Titre": "Simulieren",
+      "etape1Texte": "Betrag und Laufzeit wählen, Zinssatz sofort einsehen – ganz ohne Verpflichtung.",
+      "etape2Titre": "Antrag einreichen",
+      "etape2Texte": "Ihre Unterlagen sicher online hochladen, in wenigen Minuten erledigt.",
+      "etape3Titre": "Prüfung durch Ihren Berater",
+      "etape3Texte": "Ein zugewiesener Kreditberater prüft Ihren Antrag persönlich und meldet sich bei Ihnen.",
+      "etape4Titre": "Auszahlung",
+      "etape4Texte": "Nach Zusage wird der Betrag direkt auf Ihr Konto überwiesen."
+    },
+    "taux": {
+      "eyebrow": "TARIFE",
+      "titre": "Unsere Zinssätze auf einen Blick.",
+      "texte": "Indikative Werte, abhängig von Betrag, Laufzeit und persönlicher Situation.",
+      "carte1Label": "Privatkredit",
+      "carte1Valeur": "3.9",
+      "carte1Texte": "Für Ihre persönlichen Vorhaben, flexibel nutzbar.",
+      "carte2Label": "Renovationskredit",
+      "carte2Valeur": "4.2",
+      "carte2Texte": "Für Umbau, Sanierung oder Energieeffizienz Ihres Zuhauses.",
+      "carte3Label": "Fahrzeugkredit",
+      "carte3Valeur": "3.5",
+      "carte3Texte": "Für den Kauf eines neuen oder gebrauchten Fahrzeugs.",
+      "ctaBouton": "Alle Kreditarten ansehen"
+    },
+    "securite": {
+      "titre": "Ihre Daten, geschützt wie in einem Schweizer Tresor.",
+      "texte": "Ihre Angaben werden verschlüsselt übertragen und ausschliesslich von Ihrem zugewiesenen Berater eingesehen. Jeder Antrag wird persönlich geprüft – nie automatisiert entschieden.",
+      "ctaBouton": "Mehr über unsere Organisation"
+    },
+    "demo": {
+      "eyebrowGif": "SO SCHNELL GEHT'S",
+      "titreGif": "Vom Antrag bis zur Zusage, in wenigen Klicks.",
+      "eyebrowVideo": "APEX LENDING IN 60 SEKUNDEN",
+      "titreVideo": "Lernen Sie unser Team und unsere Arbeitsweise kennen."
+    },
+    "temoignages": {
+      "eyebrow": "ERFAHRUNGEN",
+      "titre": "Was unsere Kundinnen und Kunden sagen.",
+      "avis1Texte": "Der gesamte Ablauf war klar und nachvollziehbar. Ich wusste immer, in welchem Schritt mein Antrag war.",
+      "avis1Auteur": "M. Steiner, Zürich",
+      "avis2Texte": "Mein Berater hat mir jede Frage geduldig erklärt, bevor ich etwas unterschrieben habe.",
+      "avis2Auteur": "L. Keller, Bern",
+      "avis3Texte": "Die Auszahlung erfolgte genau innerhalb der angegebenen Frist.",
+      "avis3Auteur": "A. Rossi, Lugano",
+      "avis4Texte": "Endlich ein Kreditantrag, der sich nicht wie ein Verhör anfühlt.",
+      "avis4Auteur": "S. Fischer, Basel"
+    },
+    "ctaFinal": {
+      "titre": "Bereit, Ihr Vorhaben mit Klarheit anzugehen?",
+      "texte": "Die Simulation ist unverbindlich und dauert weniger als zwei Minuten.",
+      "ctaBouton": "Kredit jetzt anfragen"
+    }
+  },
+  "services": {
+    "hero": {
+      "eyebrow": "UNSERE KREDITARTEN",
+      "titre": "Für jedes Vorhaben der passende Kredit.",
+      "texte": "Vier klar abgegrenzte Kreditarten, jede mit eigenen Konditionen — ohne versteckte Klauseln."
+    },
+    "intro": {
+      "titre": "Wählen Sie die Lösung, die zu Ihrem Vorhaben passt.",
+      "texte": "Alle unsere Kredite folgen demselben Grundsatz: klare Konditionen, persönliche Prüfung durch einen Berater, und volle Transparenz über die Gesamtkosten vor jeder Unterschrift."
+    },
+    "typePersonnel": {
+      "label": "Privatkredit",
+      "taux": "ab 3.9%",
+      "montant": "CHF 3'000 – 80'000",
+      "duree": "12 – 84 Monate",
+      "texte": "Frei verwendbar für Ihre persönlichen Vorhaben: Umzug, Hochzeit, unvorhergesehene Ausgaben oder ein lang geplantes Projekt.",
+      "point1": "Keine Zweckbindung",
+      "point2": "Feste monatliche Raten",
+      "point3": "Vorzeitige Rückzahlung jederzeit möglich"
+    },
+    "typeRenovation": {
+      "label": "Renovationskredit",
+      "taux": "ab 4.2%",
+      "montant": "CHF 5'000 – 120'000",
+      "duree": "12 – 120 Monate",
+      "texte": "Für Umbau, Sanierung oder energetische Verbesserung Ihres Zuhauses — inklusive Beratung zu kantonalen Förderprogrammen.",
+      "point1": "Angepasste Laufzeiten für grössere Arbeiten",
+      "point2": "Beratung zu Energieförderungen",
+      "point3": "Auszahlung in Tranchen möglich"
+    },
+    "typeAuto": {
+      "label": "Fahrzeugkredit",
+      "taux": "ab 3.5%",
+      "montant": "CHF 3'000 – 100'000",
+      "duree": "12 – 96 Monate",
+      "texte": "Für den Kauf eines neuen oder gebrauchten Fahrzeugs, bei einem Händler oder einer Privatperson.",
+      "point1": "Attraktive Zinssätze",
+      "point2": "Schnelle Zusage",
+      "point3": "Gültig für Neu- und Gebrauchtfahrzeuge"
+    },
+    "typeConsolidation": {
+      "label": "Konsolidierungskredit",
+      "taux": "ab 4.5%",
+      "montant": "CHF 5'000 – 150'000",
+      "duree": "12 – 120 Monate",
+      "texte": "Fassen Sie mehrere laufende Kredite in einer einzigen, klar überschaubaren Monatsrate zusammen.",
+      "point1": "Eine einzige monatliche Rate",
+      "point2": "Klare Übersicht über die Gesamtkosten",
+      "point3": "Persönliche Analyse Ihrer aktuellen Kredite"
+    },
+    "tableau": {
+      "titre": "Alle Kreditarten im Vergleich",
+      "colType": "Kreditart",
+      "colTaux": "Zinssatz",
+      "colMontant": "Betrag",
+      "colDuree": "Laufzeit"
+    },
+    "faqTeaser": {
+      "titre": "Noch Fragen zu unseren Kreditarten?",
+      "texte": "In unserer FAQ beantworten wir die häufigsten Fragen zu Bedingungen, Fristen und Unterlagen.",
+      "ctaBouton": "Zur FAQ"
+    },
+    "ctaFinal": {
+      "titre": "Bereit, die passende Kreditart zu wählen?",
+      "texte": "Die Simulation ist unverbindlich und dauert weniger als zwei Minuten.",
+      "ctaBouton": "Kredit jetzt simulieren"
+    }
+  },
+  "aPropos": {
+    "hero": {
+      "eyebrow": "ÜBER APEX LENDING",
+      "titre": "Ein Schweizer Kreditinstitut, das Klarheit ernst nimmt.",
+      "texte": "Wir glauben, dass ein Kreditantrag sich nicht wie ein Verhör anfühlen sollte — sondern wie ein klar geführtes Gespräch."
+    },
+    "mission": {
+      "eyebrow": "UNSER ANSATZ",
+      "titre": "Präzision statt Papierkram.",
+      "texte": "Apex Lending wurde gegründet, um Privatpersonen in der Schweiz, Deutschland und Italien einen Kreditprozess anzubieten, der genauso durchdacht ist wie ein Schweizer Präzisionsinstrument: jeder Schritt ist messbar, nachvollziehbar und persönlich begleitet. Kein automatisiertes Urteil, kein Kleingedrucktes — nur klare Zahlen und ein Berater, der für Sie erreichbar ist."
+    },
+    "valeurs": {
+      "eyebrow": "UNSERE WERTE",
+      "titre": "Vier Grundsätze, die unsere Arbeit leiten.",
+      "valeur1Titre": "Transparenz",
+      "valeur1Texte": "Alle Kosten werden vor der Unterschrift klar ausgewiesen — ohne Ausnahme.",
+      "valeur2Titre": "Präzision",
+      "valeur2Texte": "Jeder Antrag wird sorgfältig und methodisch geprüft, Schritt für Schritt.",
+      "valeur3Titre": "Menschlichkeit",
+      "valeur3Texte": "Ein zugewiesener Berater begleitet Sie persönlich, vom Antrag bis zur Auszahlung.",
+      "valeur4Titre": "Sicherheit",
+      "valeur4Texte": "Ihre Daten werden verschlüsselt übertragen und streng vertraulich behandelt."
+    },
+    "presence": {
+      "eyebrow": "UNSERE PRÄSENZ",
+      "titre": "Drei Länder, ein einheitlicher Anspruch.",
+      "cheSuisseTitre": "Schweiz",
+      "cheSuisseTexte": "Hauptsitz und regulatorischer Rahmen unserer Tätigkeit.",
+      "deTitre": "Deutschland",
+      "deTexte": "Online-Kredite für deutsche Einwohnerinnen und Einwohner, unter Beachtung der DSGVO.",
+      "itTitre": "Italien",
+      "itTexte": "Online-Kredite für italienische Einwohnerinnen und Einwohner, unter Beachtung der DSGVO."
+    },
+    "reglementation": {
+      "titre": "Ein reguliertes Institut.",
+      "texte": "Apex Lending unterliegt den geltenden Schweizer Bestimmungen zum Konsumkredit. Die vollständigen Angaben zu unserer Bewilligung und der zuständigen Aufsichtsbehörde finden Sie in unserem Impressum.",
+      "ctaBouton": "Impressum ansehen"
+    },
+    "equipe": {
+      "eyebrow": "UNSER TEAM",
+      "titre": "Die Beraterinnen und Berater hinter Ihrem Antrag.",
+      "texte": "Jedes Dossier wird von einer echten Person geprüft — nicht von einem Algorithmus.",
+      "membre1Nom": "Nadia Wettstein",
+      "membre1Role": "Leiterin Kreditberatung",
+      "membre2Nom": "Marco Bianchi",
+      "membre2Role": "Kreditberater, Region Tessin",
+      "membre3Nom": "Julia Hofmann",
+      "membre3Role": "Kreditberaterin, Region Deutschland"
+    },
+    "ctaFinal": {
+      "titre": "Lernen Sie uns durch Ihren eigenen Antrag kennen.",
+      "texte": "Die Simulation ist unverbindlich und dauert weniger als zwei Minuten.",
+      "ctaBouton": "Kredit jetzt simulieren"
+    }
+  },
+  "contact": {
+    "hero": {
+      "eyebrow": "KONTAKT",
+      "titre": "Eine Frage? Wir antworten persönlich.",
+      "texte": "Kein Callcenter, kein Chatbot ohne Aufsicht — Ihre Nachricht erreicht direkt einen Berater."
+    },
+    "formulaire": {
+      "titre": "Schreiben Sie uns",
+      "labelNom": "Vollständiger Name",
+      "labelEmail": "E-Mail-Adresse",
+      "labelTelephone": "Telefonnummer (optional)",
+      "labelSujet": "Betreff",
+      "labelMessage": "Ihre Nachricht",
+      "labelConsentementLocalisation": "Standort zur besseren Beratung freigeben (optional)",
+      "texteConsentementLocalisation": "Mit Ihrer Zustimmung übermitteln wir Ihren ungefähren Standort an Ihren Berater, um Sie besser zu unterstützen. Sie können diese Einwilligung jederzeit widerrufen.",
+      "boutonEnvoyer": "Nachricht senden",
+      "messageSucces": "Vielen Dank, Ihre Nachricht wurde übermittelt. Wir antworten innerhalb von 24 Stunden.",
+      "messageErreur": "Bitte überprüfen Sie die markierten Felder."
+    },
+    "erreurs": {
+      "nomRequis": "Bitte geben Sie Ihren Namen ein.",
+      "emailInvalide": "Bitte geben Sie eine gültige E-Mail-Adresse ein.",
+      "sujetRequis": "Bitte wählen Sie einen Betreff.",
+      "messageRequis": "Bitte geben Sie eine Nachricht ein (mind. 10 Zeichen)."
+    },
+    "infos": {
+      "titre": "Direkte Kontaktdaten",
+      "adresseLabel": "Sitz",
+      "emailLabel": "E-Mail",
+      "telephoneLabel": "Telefon",
+      "horairesLabel": "Erreichbarkeit",
+      "horairesValeur": "Montag – Freitag, 8:00 – 18:00 Uhr"
+    }
+  },
+  "faq": {
+    "hero": {
+      "eyebrow": "HÄUFIGE FRAGEN",
+      "titre": "Alle Antworten, klar geordnet.",
+      "texte": "Finden Sie schnell die Antwort auf Ihre Frage — nach Themen sortiert."
+    },
+    "categorieGeneral": "Allgemein",
+    "g1Q": "Wer kann bei Apex Lending einen Kredit beantragen?",
+    "g1R": "Jede volljährige Person mit Wohnsitz in der Schweiz, Deutschland oder Italien und einem regelmässigen Einkommen kann einen Antrag stellen.",
+    "g2Q": "Wie lange dauert die Bearbeitung meines Antrags?",
+    "g2R": "In der Regel erhalten Sie innerhalb von 24 Stunden nach Eingang aller Unterlagen eine erste Rückmeldung Ihres Beraters.",
+    "g3Q": "Ist die Simulation verbindlich?",
+    "g3R": "Nein. Die Simulation ist kostenlos, unverbindlich und hinterlässt keinen Eintrag in Ihrer Kredithistorie.",
+    "categorieEligibilite": "Voraussetzungen",
+    "e1Q": "Welche Unterlagen brauche ich für meinen Antrag?",
+    "e1R": "In der Regel: ein gültiges Ausweisdokument, ein Einkommensnachweis sowie Ihre letzten Kontoauszüge.",
+    "e2Q": "Kann ich einen Kredit beantragen, wenn ich bereits einen laufenden Kredit habe?",
+    "e2R": "Ja, sofern Ihre gesamte finanzielle Situation eine zusätzliche Rate zulässt. Ihr Berater prüft dies gemeinsam mit Ihnen.",
+    "e3Q": "Gibt es eine Mindest- oder Höchstsumme?",
+    "e3R": "Die Beträge variieren je nach Kreditart, in der Regel zwischen CHF 3'000 und CHF 150'000. Details finden Sie auf der Seite «Kreditarten».",
+    "categorieRemboursement": "Rückzahlung",
+    "r1Q": "Kann ich meinen Kredit vorzeitig zurückzahlen?",
+    "r1R": "Ja, eine vorzeitige Rückzahlung ist jederzeit möglich, gemäss den in Ihrem Vertrag festgelegten Bedingungen.",
+    "r2Q": "Was passiert, wenn ich eine Rate nicht rechtzeitig bezahlen kann?",
+    "r2R": "Kontaktieren Sie umgehend Ihren Berater. Gemeinsam suchen wir nach einer passenden Lösung, bevor Mahngebühren anfallen.",
+    "r3Q": "Kann ich die Höhe meiner monatlichen Rate anpassen?",
+    "r3R": "In bestimmten Fällen ja. Sprechen Sie mit Ihrem Berater über die Möglichkeiten einer Anpassung.",
+    "categorieSecurite": "Sicherheit & Daten",
+    "s1Q": "Wie werden meine Daten geschützt?",
+    "s1R": "Ihre Daten werden verschlüsselt übertragen und sind ausschliesslich für Ihren zugewiesenen Berater einsehbar.",
+    "s2Q": "Werden meine Daten an Dritte weitergegeben?",
+    "s2R": "Nein, ausser bei gesetzlicher Verpflichtung. Details finden Sie in unserer Datenschutzerklärung.",
+    "s3Q": "Wie kann ich meine Einwilligung zur Standortfreigabe widerrufen?",
+    "s3R": "Jederzeit über Ihre Browsereinstellungen oder indem Sie uns über das Kontaktformular kontaktieren.",
+    "ctaFinal": {
+      "titre": "Ihre Frage war nicht dabei?",
+      "texte": "Unser Team antwortet Ihnen gerne persönlich.",
+      "ctaBouton": "Kontaktieren Sie uns"
+    }
+  },
+  "demande": {
+    "hero": {
+      "eyebrow": "KREDITANTRAG",
+      "titre": "Simulieren Sie, dann beantragen Sie in einem Schritt.",
+      "texte": "Passen Sie Betrag und Laufzeit an und sehen Sie sofort Ihre indikative Monatsrate."
+    },
+    "simulateur": {
+      "titre": "Ihr Kredit, präzise berechnet.",
+      "texte": "Diese Werte sind indikativ und stellen kein verbindliches Angebot dar.",
+      "labelType": "Kreditart",
+      "labelMontant": "Gewünschter Betrag",
+      "labelDuree": "Laufzeit",
+      "resultatLabel": "Geschätzte Monatsrate",
+      "tauxLabel": "Zinssatz",
+      "coutTotalLabel": "Kreditkosten",
+      "montantTotalLabel": "Gesamtbetrag",
+      "disclaimer": "Unverbindliche Simulation. Das endgültige Angebot hängt von der individuellen Prüfung Ihres Antrags ab."
+    },
+    "etape2": {
+      "numero": "SCHRITT 1",
+      "titre": "Persönliche Angaben",
+      "labelPrenom": "Vorname",
+      "labelNom": "Nachname",
+      "labelNaissance": "Geburtsdatum",
+      "labelNationalite": "Staatsangehörigkeit / Wohnsitzland",
+      "optionCH": "Schweiz",
+      "optionDE": "Deutschland",
+      "optionIT": "Italien"
+    },
+    "etape3": {
+      "numero": "SCHRITT 2",
+      "titre": "Adresse",
+      "labelRue": "Strasse und Hausnummer",
+      "labelNpa": "Postleitzahl",
+      "labelVille": "Ort"
+    },
+    "etape4": {
+      "numero": "SCHRITT 3",
+      "titre": "Finanzielle Situation",
+      "labelRevenu": "Monatliches Nettoeinkommen (CHF)",
+      "labelSituationPro": "Berufliche Situation",
+      "optionSalarie": "Angestellt",
+      "optionIndependant": "Selbstständig",
+      "optionRetraite": "Pensioniert",
+      "optionAutre": "Andere",
+      "labelEmployeur": "Arbeitgeber (optional)"
+    },
+    "etape5": {
+      "numero": "SCHRITT 4",
+      "titre": "Kontaktangaben",
+      "labelEmail": "E-Mail-Adresse",
+      "labelTelephone": "Telefonnummer"
+    },
+    "etape6": {
+      "numero": "SCHRITT 5",
+      "titre": "Dokumente",
+      "texte": "Diese Dokumente werden von Ihrem Berater zur Prüfung Ihres Antrags benötigt.",
+      "labelPieceIdentite": "Ausweisdokument (Vorder- und Rückseite)",
+      "labelJustificatifRevenu": "Einkommensnachweis (z. B. letzte Lohnabrechnung)"
+    },
+    "etape7": {
+      "numero": "SCHRITT 6",
+      "titre": "Einwilligungen",
+      "labelConsentementDonnees": "Ich habe die Datenschutzerklärung gelesen und stimme der Bearbeitung meiner Daten zur Prüfung meines Antrags zu.",
+      "labelConsentementMarketing": "Ich möchte gelegentlich Informationen zu den Angeboten von Apex Lending erhalten (optional)."
+    },
+    "boutonEnvoyer": "Antrag einreichen",
+    "messageSucces": "Vielen Dank für Ihren Antrag. Ihr zugewiesener Berater meldet sich innerhalb von 24 Stunden bei Ihnen.",
+    "messageErreur": "Bitte füllen Sie alle mit * markierten Pflichtfelder korrekt aus."
+  },
+  "footer": {
+    "tagline": "Kredite mit Schweizer Präzision.",
+    "colonneNavigation": "Navigation",
+    "colonneRechtliches": "Rechtliches",
+    "colonneKontakt": "Kontakt",
+    "mentionsLegales": "Impressum",
+    "politiqueConfidentialite": "Datenschutzerklärung",
+    "cgu": "Allgemeine Geschäftsbedingungen",
+    "cookies": "Cookie-Richtlinie",
+    "adresseLabel": "Sitz",
+    "emailLabel": "E-Mail",
+    "telephoneLabel": "Telefon",
+    "droitsReserves": "Alle Rechte vorbehalten."
+  }
+}

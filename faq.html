@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apex Lending — Häufige Fragen (FAQ)</title>
+  <meta name="description" content="Toutes les réponses aux questions fréquentes sur les prêts Apex Lending.">
+
+  <!-- Favicon : dérivé du logo fourni (voir section 0 du brief) -->
+  <link rel="icon" type="image/webp" href="./assets/brand/logo-apex-lending.webp">
+
+  <!-- Polices Google Fonts : Fraunces (titres), Inter (texte), IBM Plex Mono (données/taux) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./css/variables.css">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <!-- ======================================================================
+       EN-TÊTE / NAVIGATION
+       Identique sur toutes les pages du site (à dupliquer sur chaque page
+       HTML, puisque la navigation principale n'est pas gérée en SPA —
+       voir section 1 du brief).
+  ======================================================================= -->
+  <header class="entete">
+    <div class="container entete__barre">
+      <a href="./index.html" class="entete__logo" aria-label="Apex Lending — retour à l'accueil">
+        <img src="./assets/brand/logo-apex-lending.webp" alt="Apex Lending" width="140" height="36">
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navigation principale">
+        <ul>
+          <li><a href="./index.html" data-i18n="nav.accueil">Startseite</a></li>
+          <li><a href="./services.html" data-i18n="nav.services">Kreditarten</a></li>
+          <li><a href="./a-propos.html" data-i18n="nav.aPropos">Über uns</a></li>
+          <li><a href="./contact.html" data-i18n="nav.contact">Kontakt</a></li>
+          <li><a href="./faq.html" aria-current="page" data-i18n="nav.faq">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <div class="entete__actions">
+        <label class="sr-only" for="selecteur-langue-desktop" data-i18n="langue.selectionner">Sprache wählen</label>
+        <select id="selecteur-langue-desktop" class="selecteur-langue" aria-label="Sprache wählen" data-i18n-attr="aria-label:langue.selectionner">
+          <option value="de">DE</option>
+          <option value="en">EN</option>
+          <option value="fr">FR</option>
+          <option value="it">IT</option>
+        </select>
+
+        <a href="./demande-de-pret.html" class="bouton bouton--primaire nav-desktop-cta" data-i18n="nav.ctaBouton">Kredit simulieren</a>
+
+        <button type="button" class="bouton-hamburger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu-mobile-principal">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <!-- ======================================================================
+       MENU MOBILE PLEIN ÉCRAN (overlay glissant droite → gauche)
+  ======================================================================= -->
+  <div class="menu-mobile" id="menu-mobile-principal" role="dialog" aria-modal="true" aria-label="Menu de navigation">
+    <div class="menu-mobile__entete">
+      <button type="button" class="menu-mobile__fermer" aria-label="Fermer le menu">&times;</button>
+    </div>
+    <ul class="menu-mobile__liste">
+      <li><a href="./index.html" data-i18n="nav.accueil">Startseite</a></li>
+      <li><a href="./services.html" data-i18n="nav.services">Kreditarten</a></li>
+      <li><a href="./a-propos.html" data-i18n="nav.aPropos">Über uns</a></li>
+      <li><a href="./demande-de-pret.html" data-i18n="nav.demande">Kreditantrag</a></li>
+      <li><a href="./contact.html" data-i18n="nav.contact">Kontakt</a></li>
+      <li><a href="./faq.html" aria-current="page" data-i18n="nav.faq">FAQ</a></li>
+    </ul>
+    <div class="menu-mobile__pied">
+      <select class="selecteur-langue" aria-label="Sprache wählen" data-i18n-attr="aria-label:langue.selectionner">
+        <option value="de">DE</option>
+        <option value="en">EN</option>
+        <option value="fr">FR</option>
+        <option value="it">IT</option>
+      </select>
+    </div>
+  </div>
+  <main>
+
+    <!-- ====================================================================
+         HERO — DIAPORAMA (page FAQ)
+    ===================================================================== -->
+    <section class="hero" style="min-height:60vh;">
+      <div class="hero__diaporama" data-intervalle="7000">
+        <!-- MEDIA REQUIS (hero FAQ) : Personne souriante consultant son
+             téléphone tranquillement, ambiance détendue et rassurante,
+             symbolisant des réponses simples à des questions. 16:9. -->
+        <img class="hero__diapo est-active"
+             src="https://res.cloudinary.com/VOTRE_CLOUD_NAME/image/upload/f_auto,q_auto,w_1920/apex-lending/hero-faq-01.jpg"
+             srcset="https://res.cloudinary.com/VOTRE_CLOUD_NAME/image/upload/f_auto,q_auto,w_768/apex-lending/hero-faq-01.jpg 768w,
+                     https://res.cloudinary.com/VOTRE_CLOUD_NAME/image/upload/f_auto,q_auto,w_1920/apex-lending/hero-faq-01.jpg 1920w"
+             sizes="100vw" alt="Personne consultant les réponses aux questions fréquentes" loading="eager" decoding="async">
+      </div>
+      <div class="hero__overlay" aria-hidden="true"></div>
+      <div class="container">
+        <div class="hero__contenu">
+          <span class="hero__eyebrow" data-i18n="faq.hero.eyebrow">HÄUFIGE FRAGEN</span>
+          <h1 data-i18n="faq.hero.titre">Alle Antworten, klar geordnet.</h1>
+          <p data-i18n="faq.hero.texte">Finden Sie schnell die Antwort auf Ihre Frage.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================== ACCORDÉON FAQ ==================================================================== -->
+    <section class="section">
+      <div class="container">
+        <div class="accordeon-faq" style="max-width: 820px;">
+
+          <p class="faq-categorie-titre" data-i18n="faq.categorieGeneral">Allgemein</p>
+          <details>
+            <summary data-i18n="faq.g1Q">Wer kann bei Apex Lending einen Kredit beantragen?</summary>
+            <p data-i18n="faq.g1R">Jede volljährige Person mit Wohnsitz in der Schweiz, Deutschland oder Italien und einem regelmässigen Einkommen kann einen Antrag stellen.</p>
+          </details>
+          <details>
+            <summary data-i18n="faq.g2Q">Wie lange dauert die Bearbeitung meines Antrags?</summary>
+            <p data-i18n="faq.g2R">In der Regel erhalten Sie innerhalb von 24 Stunden eine erste Rückmeldung.</p>
+          </details>
+          <details>
+            <summary data-i18n="faq.g3Q">Ist die Simulation verbindlich?</summary>
+            <p data-i18n="faq.g3R">Nein, die Simulation ist kostenlos und unverbindlich.</p>
+          </details>
+
+          <p class="faq-categorie-titre" data-i18n="faq.categorieEligibilite">Voraussetzungen</p>
+          <details>
+            <summary data-i18n="faq.e1Q">Welche Unterlagen brauche ich für meinen Antrag?</summary>
+            <p data-i18n="faq.e1R">In der Regel: Ausweisdokument, Einkommensnachweis und Kontoauszüge.</p>
+          </details>
+          <details>
+            <summary data-i18n="faq.e2Q">Kann ich einen Kredit beantragen, wenn ich bereits einen laufenden Kredit habe?</summary>
+            <p data-i18n="faq.e2R">Ja, sofern Ihre gesamte finanzielle Situation dies zulässt.</p>
+          </details>
+          <details>
+            <summary data-i18n="faq.e3Q">Gibt es eine Mindest- oder Höchstsumme?</summary>
+            <p data-i18n="faq.e3R">Die Beträge variieren je nach Kreditart, siehe Seite «Kreditarten».</p>
+          </details>
+
+          <p class="faq-categorie-titre" data-i18n="faq.categorieRemboursement">Rückzahlung</p>
+          <details>
+            <summary data-i18n="faq.r1Q">Kann ich meinen Kredit vorzeitig zurückzahlen?</summary>
+            <p data-i18n="faq.r1R">Ja, jederzeit möglich gemäss Vertragsbedingungen.</p>
+          </details>
+          <details>
+            <summary data-i18n="faq.r2Q">Was passiert, wenn ich eine Rate nicht rechtzeitig bezahlen kann?</summary>
+            <p data-i18n="faq.r2R">Kontaktieren Sie umgehend Ihren Berater.</p>
+          </details>
+          <details>
+            <summary data-i18n="faq.r3Q">Kann ich die Höhe meiner monatlichen Rate anpassen?</summary>
+            <p data-i18n="faq.r3R">In bestimmten Fällen ja, sprechen Sie mit Ihrem Berater.</p>
+          </details>
+
+          <p class="faq-categorie-titre" data-i18n="faq.categorieSecurite">Sicherheit &amp; Daten</p>
+          <details>
+            <summary data-i18n="faq.s1Q">Wie werden meine Daten geschützt?</summary>
+            <p data-i18n="faq.s1R">Verschlüsselte Übertragung, Zugriff nur durch Ihren Berater.</p>
+          </details>
+          <details>
+            <summary data-i18n="faq.s2Q">Werden meine Daten an Dritte weitergegeben?</summary>
+            <p data-i18n="faq.s2R">Nein, ausser gesetzlicher Verpflichtung.</p>
+          </details>
+          <details>
+            <summary data-i18n="faq.s3Q">Wie kann ich meine Einwilligung zur Standortfreigabe widerrufen?</summary>
+            <p data-i18n="faq.s3R">Jederzeit über die Browsereinstellungen oder das Kontaktformular.</p>
+          </details>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================================================================== CTA FINAL ==================================================================== -->
+    <section class="section section--alt">
+      <div class="container" style="text-align:center; max-width: 640px;">
+        <h2 data-i18n="faq.ctaFinal.titre">Ihre Frage war nicht dabei?</h2>
+        <p data-i18n="faq.ctaFinal.texte">Unser Team antwortet Ihnen gerne persönlich.</p>
+        <a href="./contact.html" class="bouton bouton--primaire" data-i18n="faq.ctaFinal.ctaBouton">Kontaktieren Sie uns</a>
+      </div>
+    </section>
+  </main>
+  <!-- ======================================================================
+       PIED DE PAGE (2 colonnes minimum, même en mobile)
+  ======================================================================= -->
+  <footer class="pied-page">
+    <div class="container">
+      <div class="pied-page__grille">
+        <div class="pied-page__colonne pied-page__logo">
+          <img src="./assets/brand/logo-apex-lending.webp" alt="Apex Lending" width="120" height="auto" style="filter: brightness(0) invert(1); opacity:0.9;">
+          <p data-i18n="footer.tagline">Kredite mit Schweizer Präzision.</p>
+          <div class="reseaux-sociaux" aria-label="Réseaux sociaux Apex Lending">
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="#" aria-label="Instagram">ig</a>
+          </div>
+        </div>
+
+        <div class="pied-page__colonne">
+          <h4 data-i18n="footer.colonneNavigation">Navigation</h4>
+          <ul>
+            <li><a href="./services.html" data-i18n="nav.services">Kreditarten</a></li>
+            <li><a href="./a-propos.html" data-i18n="nav.aPropos">Über uns</a></li>
+            <li><a href="./demande-de-pret.html" data-i18n="nav.demande">Kreditantrag</a></li>
+            <li><a href="./faq.html" data-i18n="nav.faq">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="pied-page__colonne">
+          <h4 data-i18n="footer.colonneRechtliches">Rechtliches</h4>
+          <ul>
+            <li><a href="./mentions-legales.html" data-i18n="footer.mentionsLegales">Impressum</a></li>
+            <li><a href="./politique-confidentialite.html" data-i18n="footer.politiqueConfidentialite">Datenschutzerklärung</a></li>
+            <li><a href="./cgu.html" data-i18n="footer.cgu">AGB</a></li>
+            <li><a href="./cookies.html" data-i18n="footer.cookies">Cookie-Richtlinie</a></li>
+          </ul>
+        </div>
+
+        <div class="pied-page__colonne">
+          <h4 data-i18n="footer.colonneKontakt">Kontakt</h4>
+          <ul>
+            <li><span data-i18n="footer.adresseLabel">Sitz</span> : Apex Lending AG, [Adresse à compléter], Suisse</li>
+            <li><span data-i18n="footer.emailLabel">E-Mail</span> : contact@apexlending.ch</li>
+            <li><span data-i18n="footer.telephoneLabel">Telefon</span> : +41 [à compléter]</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pied-page__bas">
+        <select class="selecteur-langue" aria-label="Sprache wählen" data-i18n-attr="aria-label:langue.selectionner">
+          <option value="de">DE</option>
+          <option value="en">EN</option>
+          <option value="fr">FR</option>
+          <option value="it">IT</option>
+        </select>
+        <p style="margin:0;">© <span id="annee-courante"></span> Apex Lending AG — <span data-i18n="footer.droitsReserves">Alle Rechte vorbehalten.</span></p>
+      </div>
+    </div>
+  </footer>
+  <!-- ======================================================================
+       BANDEAU DE CONSENTEMENT COOKIES (RGPD / nLPD)
+  ======================================================================= -->
+  <div class="bandeau-cookies" role="dialog" aria-live="polite" aria-label="Consentement aux cookies">
+    <p data-i18n="cookies.texte">Wir verwenden Cookies, um die Nutzung dieser Website zu messen.
+      <a href="./cookies.html" data-i18n="cookies.lienPolitique">Cookie-Richtlinie</a>
+    </p>
+    <div class="bandeau-cookies__actions">
+      <button type="button" class="bouton bouton--or" data-action="accepter" data-i18n="cookies.accepter">Akzeptieren</button>
+      <button type="button" class="bouton bouton--sur-sombre" data-action="refuser" data-i18n="cookies.refuser">Ablehnen</button>
+    </div>
+  </div>
+  <script>document.getElementById('annee-courante').textContent = new Date().getFullYear();</script>
+  <script src="./js/i18n.js" defer></script>
+  <script src="./js/slideshow.js" defer></script>
+  <script src="./js/mobile-menu.js" defer></script>
+  <script src="./js/cookie-consent.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,122 @@
+/* ==========================================================================
+   APEX LENDING — TOKENS DE DESIGN (VARIABLES CSS)
+   --------------------------------------------------------------------------
+   Ce fichier centralise TOUTES les décisions visuelles du site : couleurs,
+   typographies, espacements, rayons, ombres, durées d'animation.
+   Aucune valeur "en dur" ne doit être écrite ailleurs dans le CSS : on
+   référence toujours une variable définie ici (ex: var(--color-primary)).
+   Cela garantit une charte graphique cohérente et facile à faire évoluer
+   depuis un seul endroit (utile si l'admin CMS doit un jour permettre de
+   modifier certaines couleurs).
+
+   DIRECTION DE MARQUE (déduite du logo Apex Lending fourni) :
+   - Bleu marine profond : sérieux, autorité bancaire, confiance suisse.
+   - Or/doré discret : valeur, précision, qualité "premium" du service.
+   - Blanc dominant : clarté, transparence, rien à cacher.
+   - Motif signature : l'instrument de précision suisse (règle graduée /
+     pied à coulisse). On le retrouve dans les séparateurs de section
+     (traits gradués) et dans l'affichage des taux (police mono, façon
+     lecture d'instrument de mesure). Ce motif fait écho à la promesse
+     "taux compétitif" et à la rigueur suisse, sans tomber dans le
+     dégradé bleu génériques des sites fintech.
+   ========================================================================== */
+
+:root {
+  /* --- Couleurs de marque --------------------------------------------- */
+  --color-navy-900: #0f1e38;   /* bleu marine le plus profond (texte, header sombre) */
+  --color-navy-700: #16294a;   /* bleu marine principal (boutons primaires, titres) */
+  --color-navy-500: #24406f;   /* bleu marine intermédiaire (hover, dégradés subtils) */
+  --color-navy-100: #eef1f6;   /* bleu très clair (fonds de bloc discrets) */
+
+  --color-gold-600: #a9791f;   /* or foncé (texte sur fond clair, meilleur contraste) */
+  --color-gold-500: #c8983e;   /* or principal (accents, liens actifs, icônes) */
+  --color-gold-200: #ecd9ac;   /* or clair (bordures, halos, hover doux) */
+
+  --color-white: #ffffff;
+  --color-success-600: #2f7a5c; /* validation, taux avantageux, statut "accepté" */
+  --color-danger-600: #b3283d;  /* alertes, erreurs de formulaire, refus */
+
+  --color-ink-900: #1a2130;    /* texte principal (plus doux qu'un noir pur) */
+  --color-ink-600: #4d5566;    /* texte secondaire / paragraphes longs */
+  --color-ink-300: #8b93a3;    /* texte tertiaire / légendes / placeholders */
+  --color-border: #e3e7ee;     /* bordures, séparateurs discrets */
+  --color-border-strong: #c9d0dc;
+
+  /* --- Fond global : blanc imposé par la charte -------------------------- */
+  --color-bg: var(--color-white);
+  --color-bg-alt: var(--color-navy-100); /* léger contraste pour alterner les sections sans quitter la logique "fond blanc" */
+
+  /* --- Typographies -----------------------------------------------------
+     - Display (titres) : Fraunces — une serif contemporaine à fort
+       caractère, qui évite le "grotesque géométrique" trop vu sur les
+       sites fintech. Elle apporte une touche de légitimité "maison
+       financière établie" plutôt que "start-up".
+     - Texte courant : Inter — excellente lisibilité à petite taille,
+       très bon support des caractères DE/FR/IT (ä, ö, ü, é, à, ç, ò...).
+     - Chiffres / taux / données : "IBM Plex Mono" — utilisée uniquement
+       pour les valeurs numériques (taux, montants, durées) afin d'évoquer
+       la lecture d'un instrument de précision et de distinguer clairement
+       les données financières du texte éditorial.
+  ------------------------------------------------------------------------ */
+  --font-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', 'Courier New', monospace;
+
+  /* --- Échelle typographique (rem = relatif à la taille racine) -------- */
+  --fs-100: 0.8125rem;  /* 13px — légendes, mentions */
+  --fs-200: 0.9375rem;  /* 15px — texte secondaire */
+  --fs-300: 1.0625rem;  /* 17px — texte courant */
+  --fs-400: 1.375rem;   /* 22px — sous-titres */
+  --fs-500: 1.875rem;   /* 30px — titres de section (mobile) */
+  --fs-600: 2.5rem;     /* 40px — titres de section (desktop) */
+  --fs-700: 3.25rem;    /* 52px — titre hero (mobile) */
+  --fs-800: 4.5rem;     /* 72px — titre hero (desktop) */
+
+  /* --- Espacements (échelle en 4px) ------------------------------------ */
+  --sp-1: 0.25rem;
+  --sp-2: 0.5rem;
+  --sp-3: 0.75rem;
+  --sp-4: 1rem;
+  --sp-5: 1.5rem;
+  --sp-6: 2rem;
+  --sp-7: 3rem;
+  --sp-8: 4rem;
+  --sp-9: 6rem;
+  --sp-10: 8rem;
+
+  /* --- Mise en page ------------------------------------------------------ */
+  --container-max: 1200px;
+  --container-pad: var(--sp-5);
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+
+  /* --- Ombres (douces, jamais dures — cohérent avec l'image "confiance") */
+  --shadow-sm: 0 1px 2px rgba(15, 30, 56, 0.06);
+  --shadow-md: 0 8px 24px rgba(15, 30, 56, 0.10);
+  --shadow-lg: 0 20px 48px rgba(15, 30, 56, 0.16);
+
+  /* --- Durées d'animation ------------------------------------------------ */
+  --dur-fast: 0.18s;
+  --dur-base: 0.4s;   /* utilisée notamment pour le menu mobile (translateX) */
+  --dur-slow: 0.9s;   /* transitions de diaporama */
+  --ease-standard: cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* --- Z-index (centralisés pour éviter les conflits d'empilement) ------ */
+  --z-header: 100;
+  --z-mobile-menu: 200;
+  --z-cookie-banner: 300;
+  --z-modal: 400;
+}
+
+/* Respect des préférences d'accessibilité : on désactive les animations
+   non essentielles si l'utilisateur a demandé "reduced motion" au niveau
+   système. C'est une exigence de qualité de base (voir section 12 du brief). */
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --dur-fast: 0.001s;
+    --dur-base: 0.001s;
+    --dur-slow: 0.001s;
+  }
+}

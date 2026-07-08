@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apex Lending — Impressum</title>
+  <meta name="description" content="Impressum d'Apex Lending AG : éditeur, autorisation LCC, autorité de surveillance.">
+
+  <!-- Favicon : dérivé du logo fourni (voir section 0 du brief) -->
+  <link rel="icon" type="image/webp" href="./assets/brand/logo-apex-lending.webp">
+
+  <!-- Polices Google Fonts : Fraunces (titres), Inter (texte), IBM Plex Mono (données/taux) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./css/variables.css">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <!-- ======================================================================
+       EN-TÊTE / NAVIGATION
+       Identique sur toutes les pages du site (à dupliquer sur chaque page
+       HTML, puisque la navigation principale n'est pas gérée en SPA —
+       voir section 1 du brief).
+  ======================================================================= -->
+  <header class="entete">
+    <div class="container entete__barre">
+      <a href="./index.html" class="entete__logo" aria-label="Apex Lending — retour à l'accueil">
+        <img src="./assets/brand/logo-apex-lending.webp" alt="Apex Lending" width="140" height="36">
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navigation principale">
+        <ul>
+          <li><a href="./index.html" aria-current="page" data-i18n="nav.accueil">Startseite</a></li>
+          <li><a href="./services.html" data-i18n="nav.services">Kreditarten</a></li>
+          <li><a href="./a-propos.html" data-i18n="nav.aPropos">Über uns</a></li>
+          <li><a href="./contact.html" data-i18n="nav.contact">Kontakt</a></li>
+          <li><a href="./faq.html" data-i18n="nav.faq">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <div class="entete__actions">
+        <label class="sr-only" for="selecteur-langue-desktop" data-i18n="langue.selectionner">Sprache wählen</label>
+        <select id="selecteur-langue-desktop" class="selecteur-langue" aria-label="Sprache wählen" data-i18n-attr="aria-label:langue.selectionner">
+          <option value="de">DE</option>
+          <option value="en">EN</option>
+          <option value="fr">FR</option>
+          <option value="it">IT</option>
+        </select>
+
+        <a href="./demande-de-pret.html" class="bouton bouton--primaire nav-desktop-cta" data-i18n="nav.ctaBouton">Kredit simulieren</a>
+
+        <button type="button" class="bouton-hamburger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu-mobile-principal">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <!-- ======================================================================
+       MENU MOBILE PLEIN ÉCRAN (overlay glissant droite → gauche)
+  ======================================================================= -->
+  <div class="menu-mobile" id="menu-mobile-principal" role="dialog" aria-modal="true" aria-label="Menu de navigation">
+    <div class="menu-mobile__entete">
+      <button type="button" class="menu-mobile__fermer" aria-label="Fermer le menu">&times;</button>
+    </div>
+    <ul class="menu-mobile__liste">
+      <li><a href="./index.html" aria-current="page" data-i18n="nav.accueil">Startseite</a></li>
+      <li><a href="./services.html" data-i18n="nav.services">Kreditarten</a></li>
+      <li><a href="./a-propos.html" data-i18n="nav.aPropos">Über uns</a></li>
+      <li><a href="./demande-de-pret.html" data-i18n="nav.demande">Kreditantrag</a></li>
+      <li><a href="./contact.html" data-i18n="nav.contact">Kontakt</a></li>
+      <li><a href="./faq.html" data-i18n="nav.faq">FAQ</a></li>
+    </ul>
+    <div class="menu-mobile__pied">
+      <select class="selecteur-langue" aria-label="Sprache wählen" data-i18n-attr="aria-label:langue.selectionner">
+        <option value="de">DE</option>
+        <option value="en">EN</option>
+        <option value="fr">FR</option>
+        <option value="it">IT</option>
+      </select>
+    </div>
+  </div>
+  <main>
+
+    <section class="hero" style="min-height:44vh;">
+      <div class="hero__overlay" aria-hidden="true" style="background:linear-gradient(115deg, rgba(15,30,56,0.96) 0%, rgba(15,30,56,0.88) 100%);"></div>
+      <div class="container">
+        <div class="hero__contenu">
+          <span class="hero__eyebrow">RECHTLICHES</span>
+          <h1>Impressum</h1>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        
+        <nav class="sommaire-legal" aria-label="Sommaire de la page">
+          <h2>Inhaltsverzeichnis</h2>
+          <ol>
+          <li><a href="#editeur">1. Herausgeber der Website</a></li>
+          <li><a href="#organe">2. Verantwortliche Organe</a></li>
+          <li><a href="#bewilligung">3. Tätigkeit und Bewilligung</a></li>
+          <li><a href="#aufsicht">4. Zuständige Aufsichtsbehörde</a></li>
+          <li><a href="#hebergement">5. Hosting der Website</a></li>
+          <li><a href="#kontakt">6. Kontakt</a></li>
+          <li><a href="#propriete">7. Geistiges Eigentum</a></li>
+          <li><a href="#responsabilite">8. Haftungsausschluss</a></li>
+          <li><a href="#droit">9. Anwendbares Recht und Gerichtsstand</a></li>
+          </ol>
+        </nav>
+
+        <div class="article-legal">
+
+          <h2 id="editeur">1. Herausgeber der Website</h2>
+          <p>Die vorliegende Website wird herausgegeben von:</p>
+          <p>
+            <strong>Apex Lending AG</strong><br>
+            Rechtsform: Aktiengesellschaft nach Schweizer Recht<br>
+            Sitz: <span class="placeholder-legal">Adresse, Postleitzahl, Ort – zu ergänzen</span>, Schweiz<br>
+            Handelsregister-Nummer (UID) : <span class="placeholder-legal">UID-Nummer – zu ergänzen</span><br>
+            Aktienkapital: <span class="placeholder-legal">Betrag – zu ergänzen</span>
+          </p>
+
+          <h2 id="organe">2. Verantwortliche Organe</h2>
+          <p>Verwaltungsratspräsident/in und mit der Geschäftsführung betraute Person(en):
+            <span class="placeholder-legal">Name(n) – zu ergänzen</span>. Diese Angaben werden vor
+            Veröffentlichung der Website durch das Unternehmen vervollständigt.</p>
+
+          <h2 id="bewilligung">3. Tätigkeit und Bewilligung</h2>
+          <p>Apex Lending AG bietet Konsumkredite im Sinne des Bundesgesetzes über den
+            Konsumkredit (KKG) an Privatpersonen mit Wohnsitz in der Schweiz, Deutschland
+            und Italien an. Die Tätigkeit als Anbieterin von Konsumkrediten unterliegt in
+            der Schweiz einer Bewilligungspflicht.</p>
+          <p><strong>Bewilligungsnummer (KKG):</strong> <span class="placeholder-legal">Bewilligungsnummer – zu ergänzen</span></p>
+          <p>Diese Nummer ist vor Aufnahme des operativen Geschäftsbetriebs durch die
+            zuständige Behörde zu erteilen und an dieser Stelle einzutragen.</p>
+
+          <h2 id="aufsicht">4. Zuständige Aufsichtsbehörde</h2>
+          <p>Die Vergabe von Konsumkrediten unterliegt der Aufsicht durch:
+            <span class="placeholder-legal">Bezeichnung der zuständigen kantonalen Behörde bzw. Aufsichtsstelle – zu ergänzen</span>.</p>
+          <p>Kontaktangaben der Aufsichtsbehörde: <span class="placeholder-legal">Adresse / Website der Behörde – zu ergänzen</span></p>
+
+          <h2 id="hebergement">5. Hosting der Website</h2>
+          <p>Diese Website wird technisch betrieben bei: <span class="placeholder-legal">Name und Sitz des Hosting-Anbieters – zu ergänzen</span>.
+            Medieninhalte (Bilder, Videos) werden über den Cloud-Dienst Cloudinary
+            eingebunden und nicht lokal auf dem Webserver gespeichert.</p>
+
+          <h2 id="kontakt">6. Kontakt</h2>
+          <p>E-Mail: contact@apexlending.ch<br>
+             Telefon: +41 <span class="placeholder-legal">Nummer – zu ergänzen</span><br>
+             Postadresse: siehe Ziffer 1 oben.</p>
+
+          <h2 id="propriete">7. Geistiges Eigentum</h2>
+          <p>Sämtliche Inhalte dieser Website (Texte, Bilder, Grafiken, Logo, Layout,
+            Quellcode) sind, soweit nicht anders vermerkt, Eigentum der Apex Lending AG
+            oder ihrer Lizenzgeber und durch das Urheberrecht sowie das Markenschutzrecht
+            geschützt. Jede Vervielfältigung, Bearbeitung oder Verbreitung, auch
+            auszugsweise, bedarf der vorherigen schriftlichen Zustimmung der Apex Lending AG.</p>
+
+          <h2 id="responsabilite">8. Haftungsausschluss</h2>
+          <p>Die auf dieser Website angegebenen Zinssätze, Beträge und Laufzeiten sind
+            indikativ und stellen kein verbindliches Kreditangebot dar. Ein
+            verbindliches Angebot erfolgt ausschliesslich nach individueller Prüfung
+            des Antrags durch einen zugewiesenen Berater. Apex Lending AG übernimmt
+            keine Haftung für die Aktualität, Richtigkeit und Vollständigkeit der
+            bereitgestellten Informationen. Verweise auf externe Websites Dritter
+            liegen ausserhalb des Einflussbereichs der Apex Lending AG; für deren
+            Inhalte wird keine Verantwortung übernommen.</p>
+
+          <h2 id="droit">9. Anwendbares Recht und Gerichtsstand</h2>
+          <p>Für sämtliche Rechtsbeziehungen im Zusammenhang mit dieser Website gilt
+            ausschliesslich schweizerisches Recht, unter Ausschluss des UN-Kaufrechts.
+            Ausschliesslicher Gerichtsstand ist, soweit gesetzlich zulässig, der Sitz der
+            Apex Lending AG. Für Konsumentinnen und Konsumenten mit Wohnsitz in der EU
+            bleiben zwingende Bestimmungen des Verbraucherschutzrechts ihres Wohnsitzstaates
+            vorbehalten.</p>
+
+          <p class="maj-le">Letzte Aktualisierung dieser Seite: <span class="placeholder-legal">Datum – zu ergänzen</span></p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <!-- ======================================================================
+       PIED DE PAGE (2 colonnes minimum, même en mobile)
+  ======================================================================= -->
+  <footer class="pied-page">
+    <div class="container">
+      <div class="pied-page__grille">
+        <div class="pied-page__colonne pied-page__logo">
+          <img src="./assets/brand/logo-apex-lending.webp" alt="Apex Lending" width="120" height="auto" style="filter: brightness(0) invert(1); opacity:0.9;">
+          <p data-i18n="footer.tagline">Kredite mit Schweizer Präzision.</p>
+          <div class="reseaux-sociaux" aria-label="Réseaux sociaux Apex Lending">
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="#" aria-label="Instagram">ig</a>
+          </div>
+        </div>
+
+        <div class="pied-page__colonne">
+          <h4 data-i18n="footer.colonneNavigation">Navigation</h4>
+          <ul>
+            <li><a href="./services.html" data-i18n="nav.services">Kreditarten</a></li>
+            <li><a href="./a-propos.html" data-i18n="nav.aPropos">Über uns</a></li>
+            <li><a href="./demande-de-pret.html" data-i18n="nav.demande">Kreditantrag</a></li>
+            <li><a href="./faq.html" data-i18n="nav.faq">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="pied-page__colonne">
+          <h4 data-i18n="footer.colonneRechtliches">Rechtliches</h4>
+          <ul>
+            <li><a href="./mentions-legales.html" data-i18n="footer.mentionsLegales">Impressum</a></li>
+            <li><a href="./politique-confidentialite.html" data-i18n="footer.politiqueConfidentialite">Datenschutzerklärung</a></li>
+            <li><a href="./cgu.html" data-i18n="footer.cgu">AGB</a></li>
+            <li><a href="./cookies.html" data-i18n="footer.cookies">Cookie-Richtlinie</a></li>
+          </ul>
+        </div>
+
+        <div class="pied-page__colonne">
+          <h4 data-i18n="footer.colonneKontakt">Kontakt</h4>
+          <ul>
+            <li><span data-i18n="footer.adresseLabel">Sitz</span> : Apex Lending AG, [Adresse à compléter], Suisse</li>
+            <li><span data-i18n="footer.emailLabel">E-Mail</span> : contact@apexlending.ch</li>
+            <li><span data-i18n="footer.telephoneLabel">Telefon</span> : +41 [à compléter]</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pied-page__bas">
+        <select class="selecteur-langue" aria-label="Sprache wählen" data-i18n-attr="aria-label:langue.selectionner">
+          <option value="de">DE</option>
+          <option value="en">EN</option>
+          <option value="fr">FR</option>
+          <option value="it">IT</option>
+        </select>
+        <p style="margin:0;">© <span id="annee-courante"></span> Apex Lending AG — <span data-i18n="footer.droitsReserves">Alle Rechte vorbehalten.</span></p>
+      </div>
+    </div>
+  </footer>
+  <!-- ======================================================================
+       BANDEAU DE CONSENTEMENT COOKIES (RGPD / nLPD)
+  ======================================================================= -->
+  <div class="bandeau-cookies" role="dialog" aria-live="polite" aria-label="Consentement aux cookies">
+    <p data-i18n="cookies.texte">Wir verwenden Cookies, um die Nutzung dieser Website zu messen.
+      <a href="./cookies.html" data-i18n="cookies.lienPolitique">Cookie-Richtlinie</a>
+    </p>
+    <div class="bandeau-cookies__actions">
+      <button type="button" class="bouton bouton--or" data-action="accepter" data-i18n="cookies.accepter">Akzeptieren</button>
+      <button type="button" class="bouton bouton--sur-sombre" data-action="refuser" data-i18n="cookies.refuser">Ablehnen</button>
+    </div>
+  </div>
+  <script>document.getElementById('annee-courante').textContent = new Date().getFullYear();</script>
+  <script src="./js/i18n.js" defer></script>
+  <script src="./js/slideshow.js" defer></script>
+  <script src="./js/mobile-menu.js" defer></script>
+  <script src="./js/cookie-consent.js" defer></script>
+</body>
+</html>

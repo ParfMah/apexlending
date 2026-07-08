@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apex Lending — Datenschutzerklärung</title>
+  <meta name="description" content="Politique de confidentialité conforme nLPD/RGPD d'Apex Lending.">
+
+  <!-- Favicon : dérivé du logo fourni (voir section 0 du brief) -->
+  <link rel="icon" type="image/webp" href="./assets/brand/logo-apex-lending.webp">
+
+  <!-- Polices Google Fonts : Fraunces (titres), Inter (texte), IBM Plex Mono (données/taux) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./css/variables.css">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <!-- ======================================================================
+       EN-TÊTE / NAVIGATION
+       Identique sur toutes les pages du site (à dupliquer sur chaque page
+       HTML, puisque la navigation principale n'est pas gérée en SPA —
+       voir section 1 du brief).
+  ======================================================================= -->
+  <header class="entete">
+    <div class="container entete__barre">
+      <a href="./index.html" class="entete__logo" aria-label="Apex Lending — retour à l'accueil">
+        <img src="./assets/brand/logo-apex-lending.webp" alt="Apex Lending" width="140" height="36">
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navigation principale">
+        <ul>
+          <li><a href="./index.html" aria-current="page" data-i18n="nav.accueil">Startseite</a></li>
+          <li><a href="./services.html" data-i18n="nav.services">Kreditarten</a></li>
+          <li><a href="./a-propos.html" data-i18n="nav.aPropos">Über uns</a></li>
+          <li><a href="./contact.html" data-i18n="nav.contact">Kontakt</a></li>
+          <li><a href="./faq.html" data-i18n="nav.faq">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <div class="entete__actions">
+        <label class="sr-only" for="selecteur-langue-desktop" data-i18n="langue.selectionner">Sprache wählen</label>
+        <select id="selecteur-langue-desktop" class="selecteur-langue" aria-label="Sprache wählen" data-i18n-attr="aria-label:langue.selectionner">
+          <option value="de">DE</option>
+          <option value="en">EN</option>
+          <option value="fr">FR</option>
+          <option value="it">IT</option>
+        </select>
+
+        <a href="./demande-de-pret.html" class="bouton bouton--primaire nav-desktop-cta" data-i18n="nav.ctaBouton">Kredit simulieren</a>
+
+        <button type="button" class="bouton-hamburger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu-mobile-principal">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <!-- ======================================================================
+       MENU MOBILE PLEIN ÉCRAN (overlay glissant droite → gauche)
+  ======================================================================= -->
+  <div class="menu-mobile" id="menu-mobile-principal" role="dialog" aria-modal="true" aria-label="Menu de navigation">
+    <div class="menu-mobile__entete">
+      <button type="button" class="menu-mobile__fermer" aria-label="Fermer le menu">&times;</button>
+    </div>
+    <ul class="menu-mobile__liste">
+      <li><a href="./index.html" aria-current="page" data-i18n="nav.accueil">Startseite</a></li>
+      <li><a href="./services.html" data-i18n="nav.services">Kreditarten</a></li>
+      <li><a href="./a-propos.html" data-i18n="nav.aPropos">Über uns</a></li>
+      <li><a href="./demande-de-pret.html" data-i18n="nav.demande">Kreditantrag</a></li>
+      <li><a href="./contact.html" data-i18n="nav.contact">Kontakt</a></li>
+      <li><a href="./faq.html" data-i18n="nav.faq">FAQ</a></li>
+    </ul>
+    <div class="menu-mobile__pied">
+      <select class="selecteur-langue" aria-label="Sprache wählen" data-i18n-attr="aria-label:langue.selectionner">
+        <option value="de">DE</option>
+        <option value="en">EN</option>
+        <option value="fr">FR</option>
+        <option value="it">IT</option>
+      </select>
+    </div>
+  </div>
+  <main>
+
+    <section class="hero" style="min-height:44vh;">
+      <div class="hero__overlay" aria-hidden="true" style="background:linear-gradient(115deg, rgba(15,30,56,0.96) 0%, rgba(15,30,56,0.88) 100%);"></div>
+      <div class="container">
+        <div class="hero__contenu">
+          <span class="hero__eyebrow">RECHTLICHES</span>
+          <h1>Datenschutzerklärung</h1>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        
+        <nav class="sommaire-legal" aria-label="Sommaire de la page">
+          <h2>Inhaltsverzeichnis</h2>
+          <ol>
+          <li><a href="#verantwortlicher">1. Verantwortlicher</a></li>
+          <li><a href="#geltungsbereich">2. Geltungsbereich</a></li>
+          <li><a href="#daten">3. Welche Daten wir erheben</a></li>
+          <li><a href="#zweck">4. Zweck der Bearbeitung</a></li>
+          <li><a href="#rechtsgrundlage">5. Rechtsgrundlagen</a></li>
+          <li><a href="#weitergabe">6. Weitergabe an Dritte</a></li>
+          <li><a href="#aufbewahrung">7. Aufbewahrungsdauer</a></li>
+          <li><a href="#chat-geoloc">8. Live-Chat und Standortdaten</a></li>
+          <li><a href="#cookies-ref">9. Cookies</a></li>
+          <li><a href="#sicherheit">10. Datensicherheit</a></li>
+          <li><a href="#rechte">11. Ihre Rechte</a></li>
+          <li><a href="#international">12. Internationale Datenübermittlung</a></li>
+          <li><a href="#aenderungen">13. Änderungen dieser Erklärung</a></li>
+          <li><a href="#kontakt-dsb">14. Kontakt für Datenschutzfragen</a></li>
+          </ol>
+        </nav>
+
+        <div class="article-legal">
+
+          <p>Diese Datenschutzerklärung erläutert, wie Apex Lending AG
+            («wir», «uns») personenbezogene Daten von Besucherinnen und Besuchern
+            dieser Website sowie von Antragstellerinnen und Antragstellern eines
+            Kredits bearbeitet. Sie richtet sich nach dem revidierten Schweizer
+            Bundesgesetz über den Datenschutz (nDSG/nLPD) sowie, für Personen mit
+            Wohnsitz in der Europäischen Union (insbesondere Deutschland und
+            Italien), nach der Datenschutz-Grundverordnung (DSGVO/RGPD).</p>
+
+          <h2 id="verantwortlicher">1. Verantwortlicher</h2>
+          <p>Verantwortlich für die Datenbearbeitung im Sinne dieser Erklärung ist:<br>
+            Apex Lending AG, <span class="placeholder-legal">Adresse – zu ergänzen</span>, Schweiz.<br>
+            Kontakt: contact@apexlending.ch</p>
+
+          <h2 id="geltungsbereich">2. Geltungsbereich</h2>
+          <p>Diese Erklärung gilt für alle personenbezogenen Daten, die im Rahmen der
+            Nutzung dieser Website, der Einreichung eines Kreditantrags, der Nutzung des
+            Live-Chats oder der Kontaktaufnahme über das Kontaktformular erhoben werden.
+            Sie gilt unabhängig davon, ob die betroffene Person in der Schweiz,
+            Deutschland, Italien oder einem anderen Land Wohnsitz hat.</p>
+
+          <h2 id="daten">3. Welche Daten wir erheben</h2>
+          <p>Je nach Interaktion mit der Website erheben wir insbesondere folgende
+            Kategorien von Daten:</p>
+          <ul>
+            <li><strong>Identifikationsdaten:</strong> Name, Vorname, Geburtsdatum, Staatsangehörigkeit, Wohnsitzland.</li>
+            <li><strong>Kontaktdaten:</strong> E-Mail-Adresse, Telefonnummer, Postadresse.</li>
+            <li><strong>Finanzielle Daten:</strong> Einkommen, gewünschter Kreditbetrag, Laufzeit, bestehende Verpflichtungen (im Rahmen eines Kreditantrags).</li>
+            <li><strong>Technische Daten:</strong> IP-Adresse, Browsertyp, verwendetes Gerät, Spracheinstellung, Cookie-Kennungen.</li>
+            <li><strong>Standortdaten:</strong> ungefährer geografischer Standort, ausschliesslich nach expliziter Einwilligung (siehe Ziffer 8).</li>
+          </ul>
+
+          <h2 id="zweck">4. Zweck der Bearbeitung</h2>
+          <p>Wir bearbeiten diese Daten zu folgenden Zwecken: Prüfung und Bearbeitung
+            von Kreditanträgen; Kommunikation mit Antragstellerinnen und Antragstellern
+            über den zugewiesenen Berater; Betrieb und Verbesserung der Website;
+            Betrieb des Live-Chats; Erfüllung gesetzlicher Pflichten, insbesondere im
+            Bereich der Geldwäschereibekämpfung und der Kreditwürdigkeitsprüfung;
+            sowie, mit Einwilligung, die statistische Auswertung der Websitenutzung.</p>
+
+          <h2 id="rechtsgrundlage">5. Rechtsgrundlagen</h2>
+          <p>Die Bearbeitung stützt sich je nach Fall auf: die Erfüllung eines
+            Vertrags oder vorvertraglicher Massnahmen (Kreditantrag); die Einwilligung
+            der betroffenen Person (z. B. Cookies, Standortfreigabe); die Erfüllung
+            einer gesetzlichen Pflicht; sowie unser berechtigtes Interesse an einem
+            sicheren und funktionsfähigen Betrieb der Website.</p>
+
+          <h2 id="weitergabe">6. Weitergabe an Dritte</h2>
+          <p>Ihre Daten können an folgende Kategorien von Empfängern weitergegeben
+            werden, jeweils im notwendigen Umfang: den Ihnen zugewiesenen Kreditberater;
+            technische Dienstleister (Hosting, E-Mail-Versand, Cloudinary für die
+            Medienverwaltung); gegebenenfalls anerkannte Auskunftsstellen im Bereich
+            Konsumkredit (z. B. <span class="placeholder-legal">Bezeichnung der Auskunftsstelle – zu ergänzen</span>),
+            soweit dies gesetzlich vorgesehen oder erforderlich ist; sowie Behörden,
+            soweit eine gesetzliche Auskunftspflicht besteht. Ihre Daten werden nicht
+            zu Werbezwecken an Dritte verkauft.</p>
+
+          <h2 id="aufbewahrung">7. Aufbewahrungsdauer</h2>
+          <p>Daten aus abgeschlossenen Kreditverträgen werden während der gesetzlich
+            vorgeschriebenen Aufbewahrungsfrist von <span class="placeholder-legal">Dauer, z. B. 10 Jahre – zu ergänzen</span>
+            nach Vertragsende aufbewahrt. Daten aus nicht weiterverfolgten Anträgen sowie
+            aus Kontaktanfragen werden grundsätzlich nach <span class="placeholder-legal">Dauer – zu ergänzen</span>
+            gelöscht, sofern keine gesetzliche Pflicht zur längeren Aufbewahrung besteht.</p>
+
+          <h2 id="chat-geoloc">8. Live-Chat und Standortdaten</h2>
+          <p>Unsere Website bietet einen Live-Chat an, über den Sie direkt mit einem
+            Berater in Kontakt treten können. Bevor eine Standortfreigabe erfolgt, wird
+            Ihnen ein deutlich sichtbares Einwilligungsbanner angezeigt («Standort für
+            eine bessere Beratung freigeben?»). Erst nach aktiver Zustimmung wird Ihr
+            ungefährer Standort (Stadt/Region, keine präzise Ortung) bei der ersten
+            Chat-Nachricht sowie bei Einreichung eines Kreditantrags oder einer
+            Kontaktanfrage an den zuständigen Berater übermittelt. Die Rechtsgrundlage
+            dieser Bearbeitung ist Ihre ausdrückliche Einwilligung; der Zweck ist eine
+            an Ihre Situation angepasste Beratung. Ohne Ihre Zustimmung bleibt die
+            Website vollständig nutzbar, ohne jede Einschränkung. Ihre Einwilligung
+            können Sie jederzeit mit Wirkung für die Zukunft widerrufen.</p>
+
+          <h2 id="cookies-ref">9. Cookies</h2>
+          <p>Einzelheiten zu den auf dieser Website verwendeten Cookies finden Sie in
+            unserer <a href="./cookies.html">Cookie-Richtlinie</a>.</p>
+
+          <h2 id="sicherheit">10. Datensicherheit</h2>
+          <p>Wir setzen angemessene technische und organisatorische Massnahmen ein, um
+            Ihre Daten zu schützen, insbesondere eine verschlüsselte Übertragung (TLS)
+            sämtlicher Formulardaten sowie eine Beschränkung des Zugriffs auf Ihre
+            Kreditunterlagen auf den Ihnen zugewiesenen Berater und die zuständigen
+            internen Stellen.</p>
+
+          <h2 id="rechte">11. Ihre Rechte</h2>
+          <p>Sie haben das Recht, Auskunft über die zu Ihrer Person bearbeiteten Daten
+            zu verlangen, deren Berichtigung oder Löschung zu beantragen, der Bearbeitung
+            zu widersprechen, die Bearbeitung einzuschränken, sowie – soweit die DSGVO
+            anwendbar ist – auf Datenübertragbarkeit. Eine erteilte Einwilligung können
+            Sie jederzeit widerrufen. Zur Ausübung dieser Rechte kontaktieren Sie uns über
+            die in Ziffer 14 genannten Kontaktangaben. Sie haben zudem das Recht, sich mit
+            einer Beschwerde an die zuständige Aufsichtsbehörde zu wenden (in der Schweiz:
+            den Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten EDÖB; für
+            Personen in der EU: die Datenschutzbehörde ihres Wohnsitzstaates).</p>
+
+          <h2 id="international">12. Internationale Datenübermittlung</h2>
+          <p>Sofern Daten an Dienstleister ausserhalb der Schweiz oder der EU/des EWR
+            übermittelt werden (z. B. im Rahmen der Nutzung von Cloudinary), stellen wir
+            durch geeignete Vertragsklauseln oder gleichwertige Garantien ein
+            angemessenes Schutzniveau sicher.</p>
+
+          <h2 id="aenderungen">13. Änderungen dieser Erklärung</h2>
+          <p>Wir können diese Datenschutzerklärung von Zeit zu Zeit anpassen, um sie an
+            rechtliche oder betriebliche Änderungen anzupassen. Die jeweils aktuelle
+            Fassung ist massgebend und auf dieser Seite abrufbar.</p>
+
+          <h2 id="kontakt-dsb">14. Kontakt für Datenschutzfragen</h2>
+          <p>Für sämtliche Fragen zum Datenschutz erreichen Sie uns unter:
+            datenschutz@apexlending.ch oder postalisch an die in unserem
+            <a href="./mentions-legales.html">Impressum</a> genannte Adresse.</p>
+
+          <p class="maj-le">Letzte Aktualisierung dieser Seite: <span class="placeholder-legal">Datum – zu ergänzen</span></p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <!-- ======================================================================
+       PIED DE PAGE (2 colonnes minimum, même en mobile)
+  ======================================================================= -->
+  <footer class="pied-page">
+    <div class="container">
+      <div class="pied-page__grille">
+        <div class="pied-page__colonne pied-page__logo">
+          <img src="./assets/brand/logo-apex-lending.webp" alt="Apex Lending" width="120" height="auto" style="filter: brightness(0) invert(1); opacity:0.9;">
+          <p data-i18n="footer.tagline">Kredite mit Schweizer Präzision.</p>
+          <div class="reseaux-sociaux" aria-label="Réseaux sociaux Apex Lending">
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="#" aria-label="Instagram">ig</a>
+          </div>
+        </div>
+
+        <div class="pied-page__colonne">
+          <h4 data-i18n="footer.colonneNavigation">Navigation</h4>
+          <ul>
+            <li><a href="./services.html" data-i18n="nav.services">Kreditarten</a></li>
+            <li><a href="./a-propos.html" data-i18n="nav.aPropos">Über uns</a></li>
+            <li><a href="./demande-de-pret.html" data-i18n="nav.demande">Kreditantrag</a></li>
+            <li><a href="./faq.html" data-i18n="nav.faq">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="pied-page__colonne">
+          <h4 data-i18n="footer.colonneRechtliches">Rechtliches</h4>
+          <ul>
+            <li><a href="./mentions-legales.html" data-i18n="footer.mentionsLegales">Impressum</a></li>
+            <li><a href="./politique-confidentialite.html" data-i18n="footer.politiqueConfidentialite">Datenschutzerklärung</a></li>
+            <li><a href="./cgu.html" data-i18n="footer.cgu">AGB</a></li>
+            <li><a href="./cookies.html" data-i18n="footer.cookies">Cookie-Richtlinie</a></li>
+          </ul>
+        </div>
+
+        <div class="pied-page__colonne">
+          <h4 data-i18n="footer.colonneKontakt">Kontakt</h4>
+          <ul>
+            <li><span data-i18n="footer.adresseLabel">Sitz</span> : Apex Lending AG, [Adresse à compléter], Suisse</li>
+            <li><span data-i18n="footer.emailLabel">E-Mail</span> : contact@apexlending.ch</li>
+            <li><span data-i18n="footer.telephoneLabel">Telefon</span> : +41 [à compléter]</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pied-page__bas">
+        <select class="selecteur-langue" aria-label="Sprache wählen" data-i18n-attr="aria-label:langue.selectionner">
+          <option value="de">DE</option>
+          <option value="en">EN</option>
+          <option value="fr">FR</option>
+          <option value="it">IT</option>
+        </select>
+        <p style="margin:0;">© <span id="annee-courante"></span> Apex Lending AG — <span data-i18n="footer.droitsReserves">Alle Rechte vorbehalten.</span></p>
+      </div>
+    </div>
+  </footer>
+  <!-- ======================================================================
+       BANDEAU DE CONSENTEMENT COOKIES (RGPD / nLPD)
+  ======================================================================= -->
+  <div class="bandeau-cookies" role="dialog" aria-live="polite" aria-label="Consentement aux cookies">
+    <p data-i18n="cookies.texte">Wir verwenden Cookies, um die Nutzung dieser Website zu messen.
+      <a href="./cookies.html" data-i18n="cookies.lienPolitique">Cookie-Richtlinie</a>
+    </p>
+    <div class="bandeau-cookies__actions">
+      <button type="button" class="bouton bouton--or" data-action="accepter" data-i18n="cookies.accepter">Akzeptieren</button>
+      <button type="button" class="bouton bouton--sur-sombre" data-action="refuser" data-i18n="cookies.refuser">Ablehnen</button>
+    </div>
+  </div>
+  <script>document.getElementById('annee-courante').textContent = new Date().getFullYear();</script>
+  <script src="./js/i18n.js" defer></script>
+  <script src="./js/slideshow.js" defer></script>
+  <script src="./js/mobile-menu.js" defer></script>
+  <script src="./js/cookie-consent.js" defer></script>
+</body>
+</html>

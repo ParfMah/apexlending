@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apex Lending — Cookie-Richtlinie</title>
+  <meta name="description" content="Politique de cookies d'Apex Lending.">
+
+  <!-- Favicon : dérivé du logo fourni (voir section 0 du brief) -->
+  <link rel="icon" type="image/webp" href="./assets/brand/logo-apex-lending.webp">
+
+  <!-- Polices Google Fonts : Fraunces (titres), Inter (texte), IBM Plex Mono (données/taux) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./css/variables.css">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <!-- ======================================================================
+       EN-TÊTE / NAVIGATION
+       Identique sur toutes les pages du site (à dupliquer sur chaque page
+       HTML, puisque la navigation principale n'est pas gérée en SPA —
+       voir section 1 du brief).
+  ======================================================================= -->
+  <header class="entete">
+    <div class="container entete__barre">
+      <a href="./index.html" class="entete__logo" aria-label="Apex Lending — retour à l'accueil">
+        <img src="./assets/brand/logo-apex-lending.webp" alt="Apex Lending" width="140" height="36">
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navigation principale">
+        <ul>
+          <li><a href="./index.html" aria-current="page" data-i18n="nav.accueil">Startseite</a></li>
+          <li><a href="./services.html" data-i18n="nav.services">Kreditarten</a></li>
+          <li><a href="./a-propos.html" data-i18n="nav.aPropos">Über uns</a></li>
+          <li><a href="./contact.html" data-i18n="nav.contact">Kontakt</a></li>
+          <li><a href="./faq.html" data-i18n="nav.faq">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <div class="entete__actions">
+        <label class="sr-only" for="selecteur-langue-desktop" data-i18n="langue.selectionner">Sprache wählen</label>
+        <select id="selecteur-langue-desktop" class="selecteur-langue" aria-label="Sprache wählen" data-i18n-attr="aria-label:langue.selectionner">
+          <option value="de">DE</option>
+          <option value="en">EN</option>
+          <option value="fr">FR</option>
+          <option value="it">IT</option>
+        </select>
+
+        <a href="./demande-de-pret.html" class="bouton bouton--primaire nav-desktop-cta" data-i18n="nav.ctaBouton">Kredit simulieren</a>
+
+        <button type="button" class="bouton-hamburger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu-mobile-principal">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <!-- ======================================================================
+       MENU MOBILE PLEIN ÉCRAN (overlay glissant droite → gauche)
+  ======================================================================= -->
+  <div class="menu-mobile" id="menu-mobile-principal" role="dialog" aria-modal="true" aria-label="Menu de navigation">
+    <div class="menu-mobile__entete">
+      <button type="button" class="menu-mobile__fermer" aria-label="Fermer le menu">&times;</button>
+    </div>
+    <ul class="menu-mobile__liste">
+      <li><a href="./index.html" aria-current="page" data-i18n="nav.accueil">Startseite</a></li>
+      <li><a href="./services.html" data-i18n="nav.services">Kreditarten</a></li>
+      <li><a href="./a-propos.html" data-i18n="nav.aPropos">Über uns</a></li>
+      <li><a href="./demande-de-pret.html" data-i18n="nav.demande">Kreditantrag</a></li>
+      <li><a href="./contact.html" data-i18n="nav.contact">Kontakt</a></li>
+      <li><a href="./faq.html" data-i18n="nav.faq">FAQ</a></li>
+    </ul>
+    <div class="menu-mobile__pied">
+      <select class="selecteur-langue" aria-label="Sprache wählen" data-i18n-attr="aria-label:langue.selectionner">
+        <option value="de">DE</option>
+        <option value="en">EN</option>
+        <option value="fr">FR</option>
+        <option value="it">IT</option>
+      </select>
+    </div>
+  </div>
+  <main>
+
+    <section class="hero" style="min-height:44vh;">
+      <div class="hero__overlay" aria-hidden="true" style="background:linear-gradient(115deg, rgba(15,30,56,0.96) 0%, rgba(15,30,56,0.88) 100%);"></div>
+      <div class="container">
+        <div class="hero__contenu">
+          <span class="hero__eyebrow">RECHTLICHES</span>
+          <h1>Cookie-Richtlinie</h1>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        
+        <nav class="sommaire-legal" aria-label="Sommaire de la page">
+          <h2>Inhaltsverzeichnis</h2>
+          <ol>
+          <li><a href="#definition">1. Was sind Cookies?</a></li>
+          <li><a href="#categories">2. Welche Cookies verwenden wir?</a></li>
+          <li><a href="#base-legale">3. Rechtsgrundlage und Einwilligung</a></li>
+          <li><a href="#gestion">4. Verwaltung Ihrer Cookie-Einstellungen</a></li>
+          <li><a href="#duree-cookies">5. Aufbewahrungsdauer</a></li>
+          <li><a href="#tiers">6. Externe Ressourcen</a></li>
+          <li><a href="#aenderungen-cookies">7. Änderungen dieser Richtlinie</a></li>
+          <li><a href="#kontakt-cookies">8. Kontakt</a></li>
+          </ol>
+        </nav>
+
+        <div class="article-legal">
+
+          <h2 id="definition">1. Was sind Cookies?</h2>
+          <p>Cookies sind kleine Textdateien, die beim Besuch einer Website auf Ihrem
+            Endgerät gespeichert werden. Sie ermöglichen es, Informationen über Ihren
+            Besuch zu speichern, etwa Ihre Spracheinstellung oder Ihre
+            Cookie-Einwilligung, und diese bei einem erneuten Besuch wiederzuerkennen.</p>
+
+          <h2 id="categories">2. Welche Cookies verwenden wir?</h2>
+          <table class="tableau-comparatif" style="margin-bottom:var(--sp-6);">
+            <thead><tr><th>Kategorie</th><th>Zweck</th><th>Einwilligung nötig?</th></tr></thead>
+            <tbody>
+              <tr><td>Technisch notwendig</td><td>Grundfunktionen der Website (z. B. Menü, Sicherheit)</td><td>Nein</td></tr>
+              <tr><td>Präferenz</td><td>Speicherung Ihrer gewählten Sprache (DE/EN/FR/IT)</td><td>Nein</td></tr>
+              <tr><td>Statistik / Reichweitenmessung</td><td>Anonymisierte Analyse der Websitenutzung</td><td>Ja</td></tr>
+            </tbody>
+          </table>
+          <p>Wir setzen keine Werbe-Cookies und kein Tracking zu Marketingzwecken durch
+            Dritte ein.</p>
+
+          <h2 id="base-legale">3. Rechtsgrundlage und Einwilligung</h2>
+          <p>Technisch notwendige Cookies werden auf Grundlage unseres berechtigten
+            Interesses am ordnungsgemässen Betrieb der Website gesetzt. Statistik-Cookies
+            werden ausschliesslich nach Ihrer ausdrücklichen Einwilligung über das beim
+            ersten Besuch angezeigte Cookie-Banner gesetzt. Ein Ablehnen dieser Cookies
+            hat keine Auswirkung auf die Nutzbarkeit der Website.</p>
+
+          <h2 id="gestion">4. Verwaltung Ihrer Cookie-Einstellungen</h2>
+          <p>Sie können Ihre Einwilligung jederzeit widerrufen, indem Sie die
+            Cookie-Einstellungen Ihres Browsers anpassen oder die im lokalen Speicher
+            Ihres Browsers hinterlegte Präferenz löschen. Das Cookie-Banner wird Ihnen
+            in diesem Fall bei Ihrem nächsten Besuch erneut angezeigt.</p>
+
+          <h2 id="duree-cookies">5. Aufbewahrungsdauer</h2>
+          <p>Ihre Cookie-Präferenz wird für eine Dauer von 6 Monaten gespeichert. Nach
+            Ablauf dieser Frist wird Ihre Einwilligung erneut eingeholt.</p>
+
+          <h2 id="tiers">6. Externe Ressourcen</h2>
+          <p>Zur Darstellung der Website binden wir Schriftarten von Google Fonts ein.
+            Medieninhalte (Bilder, Videos) werden über den Dienst Cloudinary
+            ausgeliefert. Diese Dienste können beim Laden der Seite technische
+            Verbindungsdaten (z. B. IP-Adresse) verarbeiten; es handelt sich dabei nicht
+            um Werbe- oder Tracking-Cookies unsererseits.</p>
+
+          <h2 id="aenderungen-cookies">7. Änderungen dieser Richtlinie</h2>
+          <p>Wir können diese Cookie-Richtlinie von Zeit zu Zeit anpassen. Die jeweils
+            aktuelle Fassung ist auf dieser Seite abrufbar.</p>
+
+          <h2 id="kontakt-cookies">8. Kontakt</h2>
+          <p>Für Fragen zu unserer Verwendung von Cookies: datenschutz@apexlending.ch</p>
+
+          <p class="maj-le">Letzte Aktualisierung dieser Seite: <span class="placeholder-legal">Datum – zu ergänzen</span></p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <!-- ======================================================================
+       PIED DE PAGE (2 colonnes minimum, même en mobile)
+  ======================================================================= -->
+  <footer class="pied-page">
+    <div class="container">
+      <div class="pied-page__grille">
+        <div class="pied-page__colonne pied-page__logo">
+          <img src="./assets/brand/logo-apex-lending.webp" alt="Apex Lending" width="120" height="auto" style="filter: brightness(0) invert(1); opacity:0.9;">
+          <p data-i18n="footer.tagline">Kredite mit Schweizer Präzision.</p>
+          <div class="reseaux-sociaux" aria-label="Réseaux sociaux Apex Lending">
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="#" aria-label="Instagram">ig</a>
+          </div>
+        </div>
+
+        <div class="pied-page__colonne">
+          <h4 data-i18n="footer.colonneNavigation">Navigation</h4>
+          <ul>
+            <li><a href="./services.html" data-i18n="nav.services">Kreditarten</a></li>
+            <li><a href="./a-propos.html" data-i18n="nav.aPropos">Über uns</a></li>
+            <li><a href="./demande-de-pret.html" data-i18n="nav.demande">Kreditantrag</a></li>
+            <li><a href="./faq.html" data-i18n="nav.faq">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="pied-page__colonne">
+          <h4 data-i18n="footer.colonneRechtliches">Rechtliches</h4>
+          <ul>
+            <li><a href="./mentions-legales.html" data-i18n="footer.mentionsLegales">Impressum</a></li>
+            <li><a href="./politique-confidentialite.html" data-i18n="footer.politiqueConfidentialite">Datenschutzerklärung</a></li>
+            <li><a href="./cgu.html" data-i18n="footer.cgu">AGB</a></li>
+            <li><a href="./cookies.html" data-i18n="footer.cookies">Cookie-Richtlinie</a></li>
+          </ul>
+        </div>
+
+        <div class="pied-page__colonne">
+          <h4 data-i18n="footer.colonneKontakt">Kontakt</h4>
+          <ul>
+            <li><span data-i18n="footer.adresseLabel">Sitz</span> : Apex Lending AG, [Adresse à compléter], Suisse</li>
+            <li><span data-i18n="footer.emailLabel">E-Mail</span> : contact@apexlending.ch</li>
+            <li><span data-i18n="footer.telephoneLabel">Telefon</span> : +41 [à compléter]</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pied-page__bas">
+        <select class="selecteur-langue" aria-label="Sprache wählen" data-i18n-attr="aria-label:langue.selectionner">
+          <option value="de">DE</option>
+          <option value="en">EN</option>
+          <option value="fr">FR</option>
+          <option value="it">IT</option>
+        </select>
+        <p style="margin:0;">© <span id="annee-courante"></span> Apex Lending AG — <span data-i18n="footer.droitsReserves">Alle Rechte vorbehalten.</span></p>
+      </div>
+    </div>
+  </footer>
+  <!-- ======================================================================
+       BANDEAU DE CONSENTEMENT COOKIES (RGPD / nLPD)
+  ======================================================================= -->
+  <div class="bandeau-cookies" role="dialog" aria-live="polite" aria-label="Consentement aux cookies">
+    <p data-i18n="cookies.texte">Wir verwenden Cookies, um die Nutzung dieser Website zu messen.
+      <a href="./cookies.html" data-i18n="cookies.lienPolitique">Cookie-Richtlinie</a>
+    </p>
+    <div class="bandeau-cookies__actions">
+      <button type="button" class="bouton bouton--or" data-action="accepter" data-i18n="cookies.accepter">Akzeptieren</button>
+      <button type="button" class="bouton bouton--sur-sombre" data-action="refuser" data-i18n="cookies.refuser">Ablehnen</button>
+    </div>
+  </div>
+  <script>document.getElementById('annee-courante').textContent = new Date().getFullYear();</script>
+  <script src="./js/i18n.js" defer></script>
+  <script src="./js/slideshow.js" defer></script>
+  <script src="./js/mobile-menu.js" defer></script>
+  <script src="./js/cookie-consent.js" defer></script>
+</body>
+</html>

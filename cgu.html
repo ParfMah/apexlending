@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apex Lending — Allgemeine Geschäftsbedingungen</title>
+  <meta name="description" content="Conditions générales d'utilisation d'Apex Lending.">
+
+  <!-- Favicon : dérivé du logo fourni (voir section 0 du brief) -->
+  <link rel="icon" type="image/webp" href="./assets/brand/logo-apex-lending.webp">
+
+  <!-- Polices Google Fonts : Fraunces (titres), Inter (texte), IBM Plex Mono (données/taux) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./css/variables.css">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <!-- ======================================================================
+       EN-TÊTE / NAVIGATION
+       Identique sur toutes les pages du site (à dupliquer sur chaque page
+       HTML, puisque la navigation principale n'est pas gérée en SPA —
+       voir section 1 du brief).
+  ======================================================================= -->
+  <header class="entete">
+    <div class="container entete__barre">
+      <a href="./index.html" class="entete__logo" aria-label="Apex Lending — retour à l'accueil">
+        <img src="./assets/brand/logo-apex-lending.webp" alt="Apex Lending" width="140" height="36">
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navigation principale">
+        <ul>
+          <li><a href="./index.html" aria-current="page" data-i18n="nav.accueil">Startseite</a></li>
+          <li><a href="./services.html" data-i18n="nav.services">Kreditarten</a></li>
+          <li><a href="./a-propos.html" data-i18n="nav.aPropos">Über uns</a></li>
+          <li><a href="./contact.html" data-i18n="nav.contact">Kontakt</a></li>
+          <li><a href="./faq.html" data-i18n="nav.faq">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <div class="entete__actions">
+        <label class="sr-only" for="selecteur-langue-desktop" data-i18n="langue.selectionner">Sprache wählen</label>
+        <select id="selecteur-langue-desktop" class="selecteur-langue" aria-label="Sprache wählen" data-i18n-attr="aria-label:langue.selectionner">
+          <option value="de">DE</option>
+          <option value="en">EN</option>
+          <option value="fr">FR</option>
+          <option value="it">IT</option>
+        </select>
+
+        <a href="./demande-de-pret.html" class="bouton bouton--primaire nav-desktop-cta" data-i18n="nav.ctaBouton">Kredit simulieren</a>
+
+        <button type="button" class="bouton-hamburger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu-mobile-principal">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <!-- ======================================================================
+       MENU MOBILE PLEIN ÉCRAN (overlay glissant droite → gauche)
+  ======================================================================= -->
+  <div class="menu-mobile" id="menu-mobile-principal" role="dialog" aria-modal="true" aria-label="Menu de navigation">
+    <div class="menu-mobile__entete">
+      <button type="button" class="menu-mobile__fermer" aria-label="Fermer le menu">&times;</button>
+    </div>
+    <ul class="menu-mobile__liste">
+      <li><a href="./index.html" aria-current="page" data-i18n="nav.accueil">Startseite</a></li>
+      <li><a href="./services.html" data-i18n="nav.services">Kreditarten</a></li>
+      <li><a href="./a-propos.html" data-i18n="nav.aPropos">Über uns</a></li>
+      <li><a href="./demande-de-pret.html" data-i18n="nav.demande">Kreditantrag</a></li>
+      <li><a href="./contact.html" data-i18n="nav.contact">Kontakt</a></li>
+      <li><a href="./faq.html" data-i18n="nav.faq">FAQ</a></li>
+    </ul>
+    <div class="menu-mobile__pied">
+      <select class="selecteur-langue" aria-label="Sprache wählen" data-i18n-attr="aria-label:langue.selectionner">
+        <option value="de">DE</option>
+        <option value="en">EN</option>
+        <option value="fr">FR</option>
+        <option value="it">IT</option>
+      </select>
+    </div>
+  </div>
+  <main>
+
+    <section class="hero" style="min-height:44vh;">
+      <div class="hero__overlay" aria-hidden="true" style="background:linear-gradient(115deg, rgba(15,30,56,0.96) 0%, rgba(15,30,56,0.88) 100%);"></div>
+      <div class="container">
+        <div class="hero__contenu">
+          <span class="hero__eyebrow">RECHTLICHES</span>
+          <h1>Allgemeine Geschäftsbedingungen</h1>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        
+        <nav class="sommaire-legal" aria-label="Sommaire de la page">
+          <h2>Inhaltsverzeichnis</h2>
+          <ol>
+          <li><a href="#geltung">1. Geltungsbereich</a></li>
+          <li><a href="#leistungen">2. Beschreibung der Dienstleistungen</a></li>
+          <li><a href="#zugang">3. Zugangsvoraussetzungen</a></li>
+          <li><a href="#antrag">4. Kreditantrag und Vertragsabschluss</a></li>
+          <li><a href="#widerruf">5. Widerrufsrecht</a></li>
+          <li><a href="#pflichten">6. Pflichten der Nutzerin/des Nutzers</a></li>
+          <li><a href="#eigentum-cgu">7. Geistiges Eigentum</a></li>
+          <li><a href="#haftung-cgu">8. Haftungsbeschränkung</a></li>
+          <li><a href="#aenderung-cgu">9. Änderung dieser AGB</a></li>
+          <li><a href="#recht-cgu">10. Anwendbares Recht und Gerichtsstand</a></li>
+          </ol>
+        </nav>
+
+        <div class="article-legal">
+
+          <h2 id="geltung">1. Geltungsbereich</h2>
+          <p>Die vorliegenden Allgemeinen Geschäftsbedingungen («AGB») regeln die
+            Nutzung der Website apexlending.ch sowie die Modalitäten der über diese
+            Website eingereichten Kreditanträge. Mit der Nutzung der Website und/oder
+            der Einreichung eines Antrags akzeptiert die Nutzerin/der Nutzer diese AGB
+            vollumfänglich.</p>
+
+          <h2 id="leistungen">2. Beschreibung der Dienstleistungen</h2>
+          <p>Apex Lending AG bietet auf dieser Website (i) einen unverbindlichen
+            Online-Simulator zur indikativen Berechnung von Kreditkonditionen sowie
+            (ii) die Möglichkeit zur Einreichung eines Kreditantrags an. Die im
+            Simulator angezeigten Zinssätze und Beträge sind rein informativ und
+            stellen kein Vertragsangebot dar. Ein verbindliches Kreditangebot erfolgt
+            ausschliesslich nach individueller Prüfung durch einen Berater.</p>
+
+          <h2 id="zugang">3. Zugangsvoraussetzungen</h2>
+          <p>Ein Kreditantrag kann nur von volljährigen, handlungsfähigen natürlichen
+            Personen mit Wohnsitz in der Schweiz, Deutschland oder Italien eingereicht
+            werden. Apex Lending AG behält sich vor, Anträge abzulehnen, die diese
+            Voraussetzungen nicht erfüllen oder bei denen begründete Zweifel an der
+            Kreditwürdigkeit der antragstellenden Person bestehen.</p>
+
+          <h2 id="antrag">4. Kreditantrag und Vertragsabschluss</h2>
+          <p>Die Einreichung eines Antrags über das Formular der Website stellt ein
+            Angebot der Nutzerin/des Nutzers zum Abschluss eines Kreditvertrags dar. Der
+            Vertrag kommt erst mit der ausdrücklichen schriftlichen Annahme durch Apex
+            Lending AG sowie der Unterzeichnung der entsprechenden Vertragsdokumente
+            zustande. Vor Vertragsabschluss wird stets eine Prüfung der Kreditfähigkeit
+            gemäss den Vorgaben des Bundesgesetzes über den Konsumkredit (KKG)
+            durchgeführt.</p>
+
+          <h2 id="widerruf">5. Widerrufsrecht</h2>
+          <p>Nach Abschluss eines Kreditvertrags steht der Nutzerin/dem Nutzer ein
+            Widerrufsrecht gemäss den anwendbaren gesetzlichen Bestimmungen zu (in der
+            Schweiz gemäss KKG grundsätzlich <span class="placeholder-legal">Frist, z. B. 14 Tage – zu ergänzen und mit KKG abzugleichen</span>
+            ab Vertragsabschluss). Für Nutzerinnen und Nutzer mit Wohnsitz in der EU
+            gelten zusätzlich die zwingenden Widerrufsbestimmungen ihres Wohnsitzstaates,
+            sofern diese für die Nutzerin/den Nutzer günstiger sind.</p>
+
+          <h2 id="pflichten">6. Pflichten der Nutzerin/des Nutzers</h2>
+          <p>Die Nutzerin/der Nutzer verpflichtet sich, im Rahmen ihres/seines Antrags
+            wahre, vollständige und aktuelle Angaben zu machen. Unrichtige Angaben
+            können zur Ablehnung des Antrags oder, bei bereits abgeschlossenem Vertrag,
+            zu dessen Kündigung aus wichtigem Grund führen. Jede Person darf zu einem
+            gegebenen Zeitpunkt nur einen aktiven Antrag einreichen.</p>
+
+          <h2 id="eigentum-cgu">7. Geistiges Eigentum</h2>
+          <p>Sämtliche Inhalte der Website sind urheberrechtlich geschützt. Es wird
+            insoweit auf Ziffer 7 unseres <a href="./mentions-legales.html">Impressums</a> verwiesen.</p>
+
+          <h2 id="haftung-cgu">8. Haftungsbeschränkung</h2>
+          <p>Apex Lending AG haftet nicht für Schäden, die aus einer nicht
+            bestimmungsgemässen Nutzung der Website, aus technischen Störungen
+            ausserhalb ihres Einflussbereichs oder aus der Weitergabe unrichtiger
+            Angaben durch die Nutzerin/den Nutzer entstehen. Zwingende gesetzliche
+            Haftungsbestimmungen, insbesondere im Bereich des Konsumentenschutzes,
+            bleiben vorbehalten.</p>
+
+          <h2 id="aenderung-cgu">9. Änderung dieser AGB</h2>
+          <p>Apex Lending AG kann diese AGB jederzeit anpassen. Für bereits
+            abgeschlossene Kreditverträge gelten grundsätzlich die zum Zeitpunkt des
+            Vertragsabschlusses gültigen Bedingungen, soweit nicht zwingende
+            gesetzliche Bestimmungen anderes vorsehen.</p>
+
+          <h2 id="recht-cgu">10. Anwendbares Recht und Gerichtsstand</h2>
+          <p>Es gilt schweizerisches Recht. Für Streitigkeiten ist, soweit gesetzlich
+            zulässig, der Sitz der Apex Lending AG zuständig. Zwingende
+            Verbraucherschutzbestimmungen am Wohnsitz von Nutzerinnen und Nutzern aus
+            der EU bleiben vorbehalten.</p>
+
+          <p class="maj-le">Letzte Aktualisierung dieser Seite: <span class="placeholder-legal">Datum – zu ergänzen</span></p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <!-- ======================================================================
+       PIED DE PAGE (2 colonnes minimum, même en mobile)
+  ======================================================================= -->
+  <footer class="pied-page">
+    <div class="container">
+      <div class="pied-page__grille">
+        <div class="pied-page__colonne pied-page__logo">
+          <img src="./assets/brand/logo-apex-lending.webp" alt="Apex Lending" width="120" height="auto" style="filter: brightness(0) invert(1); opacity:0.9;">
+          <p data-i18n="footer.tagline">Kredite mit Schweizer Präzision.</p>
+          <div class="reseaux-sociaux" aria-label="Réseaux sociaux Apex Lending">
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="#" aria-label="Instagram">ig</a>
+          </div>
+        </div>
+
+        <div class="pied-page__colonne">
+          <h4 data-i18n="footer.colonneNavigation">Navigation</h4>
+          <ul>
+            <li><a href="./services.html" data-i18n="nav.services">Kreditarten</a></li>
+            <li><a href="./a-propos.html" data-i18n="nav.aPropos">Über uns</a></li>
+            <li><a href="./demande-de-pret.html" data-i18n="nav.demande">Kreditantrag</a></li>
+            <li><a href="./faq.html" data-i18n="nav.faq">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="pied-page__colonne">
+          <h4 data-i18n="footer.colonneRechtliches">Rechtliches</h4>
+          <ul>
+            <li><a href="./mentions-legales.html" data-i18n="footer.mentionsLegales">Impressum</a></li>
+            <li><a href="./politique-confidentialite.html" data-i18n="footer.politiqueConfidentialite">Datenschutzerklärung</a></li>
+            <li><a href="./cgu.html" data-i18n="footer.cgu">AGB</a></li>
+            <li><a href="./cookies.html" data-i18n="footer.cookies">Cookie-Richtlinie</a></li>
+          </ul>
+        </div>
+
+        <div class="pied-page__colonne">
+          <h4 data-i18n="footer.colonneKontakt">Kontakt</h4>
+          <ul>
+            <li><span data-i18n="footer.adresseLabel">Sitz</span> : Apex Lending AG, [Adresse à compléter], Suisse</li>
+            <li><span data-i18n="footer.emailLabel">E-Mail</span> : contact@apexlending.ch</li>
+            <li><span data-i18n="footer.telephoneLabel">Telefon</span> : +41 [à compléter]</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pied-page__bas">
+        <select class="selecteur-langue" aria-label="Sprache wählen" data-i18n-attr="aria-label:langue.selectionner">
+          <option value="de">DE</option>
+          <option value="en">EN</option>
+          <option value="fr">FR</option>
+          <option value="it">IT</option>
+        </select>
+        <p style="margin:0;">© <span id="annee-courante"></span> Apex Lending AG — <span data-i18n="footer.droitsReserves">Alle Rechte vorbehalten.</span></p>
+      </div>
+    </div>
+  </footer>
+  <!-- ======================================================================
+       BANDEAU DE CONSENTEMENT COOKIES (RGPD / nLPD)
+  ======================================================================= -->
+  <div class="bandeau-cookies" role="dialog" aria-live="polite" aria-label="Consentement aux cookies">
+    <p data-i18n="cookies.texte">Wir verwenden Cookies, um die Nutzung dieser Website zu messen.
+      <a href="./cookies.html" data-i18n="cookies.lienPolitique">Cookie-Richtlinie</a>
+    </p>
+    <div class="bandeau-cookies__actions">
+      <button type="button" class="bouton bouton--or" data-action="accepter" data-i18n="cookies.accepter">Akzeptieren</button>
+      <button type="button" class="bouton bouton--sur-sombre" data-action="refuser" data-i18n="cookies.refuser">Ablehnen</button>
+    </div>
+  </div>
+  <script>document.getElementById('annee-courante').textContent = new Date().getFullYear();</script>
+  <script src="./js/i18n.js" defer></script>
+  <script src="./js/slideshow.js" defer></script>
+  <script src="./js/mobile-menu.js" defer></script>
+  <script src="./js/cookie-consent.js" defer></script>
+</body>
+</html>

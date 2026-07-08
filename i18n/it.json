@@ -1,0 +1,375 @@
+{
+  "nav": {
+    "accueil": "Home",
+    "services": "Tipi di prestito",
+    "aPropos": "Chi siamo",
+    "demande": "Richiedi un prestito",
+    "contact": "Contatto",
+    "faq": "FAQ",
+    "ctaBouton": "Simula il mio prestito"
+  },
+  "langue": {
+    "selectionner": "Scegli la lingua"
+  },
+  "cookies": {
+    "texte": "Utilizziamo cookie per misurare il traffico del sito e memorizzare la lingua scelta. Maggiori informazioni nella nostra",
+    "lienPolitique": "politica sui cookie",
+    "accepter": "Accetta",
+    "refuser": "Rifiuta"
+  },
+  "accueil": {
+    "hero": {
+      "eyebrow": "ISTITUTO DI CREDITO SVIZZERO · 100% ONLINE",
+      "titre": "Prestiti misurati con precisione svizzera.",
+      "texte": "Apex Lending accompagna i privati in Svizzera, Germania e Italia con prestiti online trasparenti — senza code, senza pratiche cartacee, senza costi occulti.",
+      "ctaPrincipal": "Simula il mio prestito",
+      "ctaSecondaire": "Scopri i nostri tassi",
+      "stat1Valeur": "24 h",
+      "stat1Label": "tempo medio di risposta",
+      "stat2Valeur": "0.–",
+      "stat2Label": "costi occulti",
+      "stat3Valeur": "100%",
+      "stat3Label": "gestito online"
+    },
+    "logos": {
+      "titre": "La fiducia di partner in tutta la Svizzera"
+    },
+    "etapes": {
+      "eyebrow": "IL PERCORSO VERSO IL PRESTITO",
+      "titre": "Quattro fasi, chiaramente definite.",
+      "texte": "Ogni fase è definita con precisione: sai sempre a che punto è la tua richiesta.",
+      "etape1Titre": "Simula",
+      "etape1Texte": "Scegli importo e durata, scopri subito il tasso, senza alcun impegno.",
+      "etape2Titre": "Invia la richiesta",
+      "etape2Texte": "Carica i tuoi documenti online in modo sicuro, in pochi minuti.",
+      "etape3Titre": "Verifica del consulente",
+      "etape3Texte": "Un consulente dedicato esamina personalmente la tua richiesta e ti contatta.",
+      "etape4Titre": "Erogazione",
+      "etape4Texte": "Dopo l'approvazione, l'importo viene versato direttamente sul tuo conto."
+    },
+    "taux": {
+      "eyebrow": "TASSI",
+      "titre": "I nostri tassi in breve.",
+      "texte": "Valori indicativi, in base a importo, durata e situazione personale.",
+      "carte1Label": "Prestito personale",
+      "carte1Valeur": "3.9",
+      "carte1Texte": "Per i tuoi progetti personali, da utilizzare liberamente.",
+      "carte2Label": "Prestito ristrutturazione",
+      "carte2Valeur": "4.2",
+      "carte2Texte": "Per la ristrutturazione o l'efficienza energetica della tua casa.",
+      "carte3Label": "Prestito auto",
+      "carte3Valeur": "3.5",
+      "carte3Texte": "Per l'acquisto di un veicolo nuovo o usato.",
+      "ctaBouton": "Vedi tutti i tipi di prestito"
+    },
+    "securite": {
+      "titre": "I tuoi dati, protetti come in una cassaforte svizzera.",
+      "texte": "Le tue informazioni vengono trasmesse in modo cifrato e consultate solo dal consulente a te assegnato. Ogni richiesta viene esaminata personalmente — mai in modo automatizzato.",
+      "ctaBouton": "Scopri di più sulla nostra organizzazione"
+    },
+    "demo": {
+      "eyebrowGif": "UN PROCESSO RAPIDO",
+      "titreGif": "Dalla richiesta all'approvazione, in pochi clic.",
+      "eyebrowVideo": "APEX LENDING IN 60 SECONDI",
+      "titreVideo": "Scopri il nostro team e il nostro modo di lavorare."
+    },
+    "temoignages": {
+      "eyebrow": "TESTIMONIANZE",
+      "titre": "Cosa dicono le nostre clienti e i nostri clienti.",
+      "avis1Texte": "Tutto il processo è stato chiaro e comprensibile. Sapevo sempre a che punto era la mia richiesta.",
+      "avis1Auteur": "M. Steiner, Zurigo",
+      "avis2Texte": "Il mio consulente ha risposto con pazienza a ogni domanda prima che firmassi qualcosa.",
+      "avis2Auteur": "L. Keller, Berna",
+      "avis3Texte": "L'erogazione è avvenuta esattamente nei tempi indicati.",
+      "avis3Auteur": "A. Rossi, Lugano",
+      "avis4Texte": "Finalmente una richiesta di prestito che non sembra un interrogatorio.",
+      "avis4Auteur": "S. Fischer, Basilea"
+    },
+    "ctaFinal": {
+      "titre": "Pronto a portare avanti il tuo progetto con chiarezza?",
+      "texte": "La simulazione non è vincolante e richiede meno di due minuti.",
+      "ctaBouton": "Richiedi ora un prestito"
+    }
+  },
+  "services": {
+    "hero": {
+      "eyebrow": "I NOSTRI TIPI DI PRESTITO",
+      "titre": "Un prestito adatto a ogni progetto.",
+      "texte": "Quattro tipi di prestito chiaramente distinti, ciascuno con le proprie condizioni — senza clausole nascoste."
+    },
+    "intro": {
+      "titre": "Scegli la soluzione adatta al tuo progetto.",
+      "texte": "Tutti i nostri prestiti seguono lo stesso principio: condizioni chiare, esame personale da parte di un consulente e piena trasparenza sul costo totale prima di qualsiasi firma."
+    },
+    "typePersonnel": {
+      "label": "Prestito personale",
+      "taux": "a partire dal 3.9%",
+      "montant": "CHF 3'000 – 80'000",
+      "duree": "12 – 84 mesi",
+      "texte": "Utilizzabile liberamente per i tuoi progetti personali: trasloco, matrimonio, spesa imprevista o progetto pianificato da tempo.",
+      "point1": "Nessuna destinazione imposta",
+      "point2": "Rate mensili fisse",
+      "point3": "Rimborso anticipato possibile in qualsiasi momento"
+    },
+    "typeRenovation": {
+      "label": "Prestito ristrutturazione",
+      "taux": "a partire dal 4.2%",
+      "montant": "CHF 5'000 – 120'000",
+      "duree": "12 – 120 mesi",
+      "texte": "Per la ristrutturazione, la ristrutturazione o il miglioramento dell'efficienza energetica della tua casa — con consulenza sugli incentivi cantonali.",
+      "point1": "Durate adatte ai grandi lavori",
+      "point2": "Consulenza sugli incentivi energetici",
+      "point3": "Erogazione possibile in più tranche"
+    },
+    "typeAuto": {
+      "label": "Prestito auto",
+      "taux": "a partire dal 3.5%",
+      "montant": "CHF 3'000 – 100'000",
+      "duree": "12 – 96 mesi",
+      "texte": "Per l'acquisto di un veicolo nuovo o usato, da un concessionario o da un privato.",
+      "point1": "Tassi interessanti",
+      "point2": "Risposta rapida",
+      "point3": "Valido per veicoli nuovi e usati"
+    },
+    "typeConsolidation": {
+      "label": "Prestito di consolidamento",
+      "taux": "a partire dal 4.5%",
+      "montant": "CHF 5'000 – 150'000",
+      "duree": "12 – 120 mesi",
+      "texte": "Raggruppa più prestiti in corso in un'unica rata mensile chiara e gestibile.",
+      "point1": "Un'unica rata mensile",
+      "point2": "Visione chiara del costo totale",
+      "point3": "Analisi personalizzata dei tuoi prestiti attuali"
+    },
+    "tableau": {
+      "titre": "Confronto di tutti i nostri tipi di prestito",
+      "colType": "Tipo di prestito",
+      "colTaux": "Tasso",
+      "colMontant": "Importo",
+      "colDuree": "Durata"
+    },
+    "faqTeaser": {
+      "titre": "Domande sui nostri tipi di prestito?",
+      "texte": "Le nostre FAQ rispondono alle domande più frequenti su condizioni, tempistiche e documenti richiesti.",
+      "ctaBouton": "Vai alle FAQ"
+    },
+    "ctaFinal": {
+      "titre": "Pronto a scegliere il prestito più adatto a te?",
+      "texte": "La simulazione non è vincolante e richiede meno di due minuti.",
+      "ctaBouton": "Simula il mio prestito"
+    }
+  },
+  "aPropos": {
+    "hero": {
+      "eyebrow": "CHI È APEX LENDING",
+      "titre": "Un istituto di credito svizzero che prende sul serio la chiarezza.",
+      "texte": "Crediamo che una richiesta di prestito non debba sembrare un interrogatorio, ma una conversazione condotta con chiarezza."
+    },
+    "mission": {
+      "eyebrow": "IL NOSTRO APPROCCIO",
+      "titre": "Precisione invece di burocrazia.",
+      "texte": "Apex Lending è stata fondata per offrire ai privati in Svizzera, Germania e Italia un processo di prestito rigoroso come uno strumento di precisione svizzero: ogni fase è misurabile, tracciabile e accompagnata personalmente. Nessuna decisione automatizzata, nessuna clausola nascosta — solo numeri chiari e un consulente a disposizione."
+    },
+    "valeurs": {
+      "eyebrow": "I NOSTRI VALORI",
+      "titre": "Quattro principi che guidano il nostro lavoro.",
+      "valeur1Titre": "Trasparenza",
+      "valeur1Texte": "Tutti i costi sono chiaramente indicati prima della firma — senza eccezioni.",
+      "valeur2Titre": "Precisione",
+      "valeur2Texte": "Ogni richiesta viene esaminata con cura e metodo, passo dopo passo.",
+      "valeur3Titre": "Umanità",
+      "valeur3Texte": "Un consulente dedicato ti accompagna personalmente, dalla richiesta all'erogazione.",
+      "valeur4Titre": "Sicurezza",
+      "valeur4Texte": "I tuoi dati vengono trasmessi in modo cifrato e trattati con la massima riservatezza."
+    },
+    "presence": {
+      "eyebrow": "LA NOSTRA PRESENZA",
+      "titre": "Tre paesi, un unico standard.",
+      "cheSuisseTitre": "Svizzera",
+      "cheSuisseTexte": "Sede principale e quadro normativo della nostra attività.",
+      "deTitre": "Germania",
+      "deTexte": "Prestiti online per i residenti tedeschi, nel rispetto del GDPR.",
+      "itTitre": "Italia",
+      "itTexte": "Prestiti online per i residenti italiani, nel rispetto del GDPR."
+    },
+    "reglementation": {
+      "titre": "Un istituto regolamentato.",
+      "texte": "Apex Lending è soggetta alle disposizioni svizzere applicabili in materia di credito al consumo. Le informazioni complete sulla nostra autorizzazione e sull'autorità di vigilanza competente sono disponibili nelle nostre note legali.",
+      "ctaBouton": "Vedi le note legali"
+    },
+    "equipe": {
+      "eyebrow": "IL NOSTRO TEAM",
+      "titre": "I consulenti dietro la tua richiesta.",
+      "texte": "Ogni richiesta viene esaminata da una persona reale — mai da un algoritmo.",
+      "membre1Nom": "Nadia Wettstein",
+      "membre1Role": "Responsabile consulenza crediti",
+      "membre2Nom": "Marco Bianchi",
+      "membre2Role": "Consulente crediti, regione Ticino",
+      "membre3Nom": "Julia Hofmann",
+      "membre3Role": "Consulente crediti, regione Germania"
+    },
+    "ctaFinal": {
+      "titre": "Conoscici attraverso la tua stessa richiesta.",
+      "texte": "La simulazione non è vincolante e richiede meno di due minuti.",
+      "ctaBouton": "Simula il mio prestito"
+    }
+  },
+  "contact": {
+    "hero": {
+      "eyebrow": "CONTATTO",
+      "titre": "Una domanda? Rispondiamo personalmente.",
+      "texte": "Nessun call center, nessun chatbot senza supervisione — il tuo messaggio arriva direttamente a un consulente."
+    },
+    "formulaire": {
+      "titre": "Scrivici",
+      "labelNom": "Nome completo",
+      "labelEmail": "Indirizzo e-mail",
+      "labelTelephone": "Numero di telefono (facoltativo)",
+      "labelSujet": "Oggetto",
+      "labelMessage": "Il tuo messaggio",
+      "labelConsentementLocalisation": "Condividi la mia posizione per un'assistenza migliore (facoltativo)",
+      "texteConsentementLocalisation": "Con il tuo consenso, condividiamo la tua posizione approssimativa con il tuo consulente per assisterti meglio. Puoi revocare questo consenso in qualsiasi momento.",
+      "boutonEnvoyer": "Invia messaggio",
+      "messageSucces": "Grazie, il tuo messaggio è stato inviato. Risponderemo entro 24 ore.",
+      "messageErreur": "Controlla i campi evidenziati."
+    },
+    "erreurs": {
+      "nomRequis": "Inserisci il tuo nome.",
+      "emailInvalide": "Inserisci un indirizzo e-mail valido.",
+      "sujetRequis": "Scegli un oggetto.",
+      "messageRequis": "Inserisci un messaggio (almeno 10 caratteri)."
+    },
+    "infos": {
+      "titre": "Contatti diretti",
+      "adresseLabel": "Sede legale",
+      "emailLabel": "E-mail",
+      "telephoneLabel": "Telefono",
+      "horairesLabel": "Disponibilità",
+      "horairesValeur": "Lunedì – venerdì, 8:00 – 18:00"
+    }
+  },
+  "faq": {
+    "hero": {
+      "eyebrow": "DOMANDE FREQUENTI",
+      "titre": "Tutte le risposte, organizzate con chiarezza.",
+      "texte": "Trova rapidamente la risposta alla tua domanda, ordinata per argomento."
+    },
+    "categorieGeneral": "Generale",
+    "g1Q": "Chi può richiedere un prestito con Apex Lending?",
+    "g1R": "Qualsiasi persona maggiorenne residente in Svizzera, Germania o Italia con un reddito regolare può presentare una richiesta.",
+    "g2Q": "Quanto tempo richiede l'elaborazione della mia richiesta?",
+    "g2R": "In genere riceverai una prima risposta dal tuo consulente entro 24 ore dalla ricezione di tutti i documenti.",
+    "g3Q": "La simulazione è vincolante?",
+    "g3R": "No. La simulazione è gratuita, non vincolante e non lascia traccia nella tua storia creditizia.",
+    "categorieEligibilite": "Requisiti",
+    "e1Q": "Quali documenti servono per la mia richiesta?",
+    "e1R": "In genere: un documento d'identità valido, una prova di reddito e i tuoi ultimi estratti conto.",
+    "e2Q": "Posso richiedere un prestito se ne ho già uno in corso?",
+    "e2R": "Sì, a condizione che la tua situazione finanziaria complessiva permetta una rata aggiuntiva. Il tuo consulente lo valuterà con te.",
+    "e3Q": "Esiste un importo minimo o massimo?",
+    "e3R": "Gli importi variano in base al tipo di prestito, generalmente tra CHF 3'000 e CHF 150'000. Dettagli nella pagina «Tipi di prestito».",
+    "categorieRemboursement": "Rimborso",
+    "r1Q": "Posso rimborsare il mio prestito in anticipo?",
+    "r1R": "Sì, il rimborso anticipato è possibile in qualsiasi momento, secondo le condizioni previste dal tuo contratto.",
+    "r2Q": "Cosa succede se non riesco a pagare una rata in tempo?",
+    "r2R": "Contatta immediatamente il tuo consulente. Cercheremo insieme una soluzione adeguata prima dell'applicazione di eventuali penali.",
+    "r3Q": "Posso modificare l'importo della mia rata mensile?",
+    "r3R": "In alcuni casi sì. Parla con il tuo consulente delle opzioni disponibili.",
+    "categorieSecurite": "Sicurezza e dati",
+    "s1Q": "Come vengono protetti i miei dati?",
+    "s1R": "I tuoi dati vengono trasmessi in modo cifrato e visualizzati solo dal consulente a te assegnato.",
+    "s2Q": "I miei dati vengono condivisi con terzi?",
+    "s2R": "No, salvo obbligo legale. Dettagli nella nostra informativa sulla privacy.",
+    "s3Q": "Come posso revocare il mio consenso alla condivisione della posizione?",
+    "s3R": "In qualsiasi momento, tramite le impostazioni del tuo browser o contattandoci tramite il modulo di contatto.",
+    "ctaFinal": {
+      "titre": "Non hai trovato la tua domanda?",
+      "texte": "Il nostro team sarà lieto di risponderti personalmente.",
+      "ctaBouton": "Contattaci"
+    }
+  },
+  "demande": {
+    "hero": {
+      "eyebrow": "RICHIESTA DI PRESTITO",
+      "titre": "Simula, poi richiedi in un solo passaggio.",
+      "texte": "Modifica l'importo e la durata per vedere subito la tua rata mensile indicativa."
+    },
+    "simulateur": {
+      "titre": "Il tuo prestito, calcolato con precisione.",
+      "texte": "Questi valori sono indicativi e non costituiscono un'offerta vincolante.",
+      "labelType": "Tipo di prestito",
+      "labelMontant": "Importo desiderato",
+      "labelDuree": "Durata",
+      "resultatLabel": "Rata mensile stimata",
+      "tauxLabel": "Tasso d'interesse",
+      "coutTotalLabel": "Costo del credito",
+      "montantTotalLabel": "Importo totale",
+      "disclaimer": "Simulazione non vincolante. L'offerta definitiva dipende dall'esame individuale della tua richiesta."
+    },
+    "etape2": {
+      "numero": "PASSO 1",
+      "titre": "Informazioni personali",
+      "labelPrenom": "Nome",
+      "labelNom": "Cognome",
+      "labelNaissance": "Data di nascita",
+      "labelNationalite": "Nazionalità / paese di residenza",
+      "optionCH": "Svizzera",
+      "optionDE": "Germania",
+      "optionIT": "Italia"
+    },
+    "etape3": {
+      "numero": "PASSO 2",
+      "titre": "Indirizzo",
+      "labelRue": "Via e numero",
+      "labelNpa": "Codice postale",
+      "labelVille": "Città"
+    },
+    "etape4": {
+      "numero": "PASSO 3",
+      "titre": "Situazione finanziaria",
+      "labelRevenu": "Reddito mensile netto (CHF)",
+      "labelSituationPro": "Situazione professionale",
+      "optionSalarie": "Dipendente",
+      "optionIndependant": "Autonomo",
+      "optionRetraite": "Pensionato",
+      "optionAutre": "Altro",
+      "labelEmployeur": "Datore di lavoro (facoltativo)"
+    },
+    "etape5": {
+      "numero": "PASSO 4",
+      "titre": "Contatti",
+      "labelEmail": "Indirizzo e-mail",
+      "labelTelephone": "Numero di telefono"
+    },
+    "etape6": {
+      "numero": "PASSO 5",
+      "titre": "Documenti",
+      "texte": "Questi documenti sono necessari al tuo consulente per esaminare la tua richiesta.",
+      "labelPieceIdentite": "Documento d'identità (fronte e retro)",
+      "labelJustificatifRevenu": "Prova di reddito (es. ultima busta paga)"
+    },
+    "etape7": {
+      "numero": "PASSO 6",
+      "titre": "Consensi",
+      "labelConsentementDonnees": "Ho letto l'informativa sulla privacy e accetto il trattamento dei miei dati per l'esame della mia richiesta.",
+      "labelConsentementMarketing": "Desidero ricevere occasionalmente informazioni sulle offerte di Apex Lending (facoltativo)."
+    },
+    "boutonEnvoyer": "Invia la mia richiesta",
+    "messageSucces": "Grazie per la tua richiesta. Il tuo consulente dedicato ti contatterà entro 24 ore.",
+    "messageErreur": "Completa correttamente tutti i campi obbligatori contrassegnati con *."
+  },
+  "footer": {
+    "tagline": "Prestiti con precisione svizzera.",
+    "colonneNavigation": "Navigazione",
+    "colonneRechtliches": "Informazioni legali",
+    "colonneKontakt": "Contatto",
+    "mentionsLegales": "Note legali",
+    "politiqueConfidentialite": "Informativa sulla privacy",
+    "cgu": "Termini e condizioni",
+    "cookies": "Politica sui cookie",
+    "adresseLabel": "Sede legale",
+    "emailLabel": "E-mail",
+    "telephoneLabel": "Telefono",
+    "droitsReserves": "Tutti i diritti riservati."
+  }
+}

@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Apex Lending — Kontakt</title>
+  <meta name="description" content="Contactez Apex Lending : formulaire, coordonnées et localisation du siège en Suisse.">
+
+  <!-- Favicon : dérivé du logo fourni (voir section 0 du brief) -->
+  <link rel="icon" type="image/webp" href="./assets/brand/logo-apex-lending.webp">
+
+  <!-- Polices Google Fonts : Fraunces (titres), Inter (texte), IBM Plex Mono (données/taux) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./css/variables.css">
+  <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+  <!-- ======================================================================
+       EN-TÊTE / NAVIGATION
+       Identique sur toutes les pages du site (à dupliquer sur chaque page
+       HTML, puisque la navigation principale n'est pas gérée en SPA —
+       voir section 1 du brief).
+  ======================================================================= -->
+  <header class="entete">
+    <div class="container entete__barre">
+      <a href="./index.html" class="entete__logo" aria-label="Apex Lending — retour à l'accueil">
+        <img src="./assets/brand/logo-apex-lending.webp" alt="Apex Lending" width="140" height="36">
+      </a>
+
+      <nav class="nav-desktop" aria-label="Navigation principale">
+        <ul>
+          <li><a href="./index.html" data-i18n="nav.accueil">Startseite</a></li>
+          <li><a href="./services.html" data-i18n="nav.services">Kreditarten</a></li>
+          <li><a href="./a-propos.html" data-i18n="nav.aPropos">Über uns</a></li>
+          <li><a href="./contact.html" aria-current="page" data-i18n="nav.contact">Kontakt</a></li>
+          <li><a href="./faq.html" data-i18n="nav.faq">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <div class="entete__actions">
+        <label class="sr-only" for="selecteur-langue-desktop" data-i18n="langue.selectionner">Sprache wählen</label>
+        <select id="selecteur-langue-desktop" class="selecteur-langue" aria-label="Sprache wählen" data-i18n-attr="aria-label:langue.selectionner">
+          <option value="de">DE</option>
+          <option value="en">EN</option>
+          <option value="fr">FR</option>
+          <option value="it">IT</option>
+        </select>
+
+        <a href="./demande-de-pret.html" class="bouton bouton--primaire nav-desktop-cta" data-i18n="nav.ctaBouton">Kredit simulieren</a>
+
+        <button type="button" class="bouton-hamburger" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu-mobile-principal">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+  <!-- ======================================================================
+       MENU MOBILE PLEIN ÉCRAN (overlay glissant droite → gauche)
+  ======================================================================= -->
+  <div class="menu-mobile" id="menu-mobile-principal" role="dialog" aria-modal="true" aria-label="Menu de navigation">
+    <div class="menu-mobile__entete">
+      <button type="button" class="menu-mobile__fermer" aria-label="Fermer le menu">&times;</button>
+    </div>
+    <ul class="menu-mobile__liste">
+      <li><a href="./index.html" data-i18n="nav.accueil">Startseite</a></li>
+      <li><a href="./services.html" data-i18n="nav.services">Kreditarten</a></li>
+      <li><a href="./a-propos.html" data-i18n="nav.aPropos">Über uns</a></li>
+      <li><a href="./demande-de-pret.html" data-i18n="nav.demande">Kreditantrag</a></li>
+      <li><a href="./contact.html" aria-current="page" data-i18n="nav.contact">Kontakt</a></li>
+      <li><a href="./faq.html" data-i18n="nav.faq">FAQ</a></li>
+    </ul>
+    <div class="menu-mobile__pied">
+      <select class="selecteur-langue" aria-label="Sprache wählen" data-i18n-attr="aria-label:langue.selectionner">
+        <option value="de">DE</option>
+        <option value="en">EN</option>
+        <option value="fr">FR</option>
+        <option value="it">IT</option>
+      </select>
+    </div>
+  </div>
+  <main>
+
+    <!-- ====================================================================
+         HERO — DIAPORAMA (page Contact)
+    ===================================================================== -->
+    <section class="hero" style="min-height:70vh;">
+      <div class="hero__diaporama" data-intervalle="7000">
+        <!-- MEDIA REQUIS 1/2 (hero contact) : Standard téléphonique / open
+             space lumineux avec 2-3 conseillers au téléphone, ambiance
+             accueillante. Format paysage 16:9. -->
+        <img class="hero__diapo est-active"
+             src="https://res.cloudinary.com/VOTRE_CLOUD_NAME/image/upload/f_auto,q_auto,w_1920/apex-lending/hero-contact-01.jpg"
+             srcset="https://res.cloudinary.com/VOTRE_CLOUD_NAME/image/upload/f_auto,q_auto,w_768/apex-lending/hero-contact-01.jpg 768w,
+                     https://res.cloudinary.com/VOTRE_CLOUD_NAME/image/upload/f_auto,q_auto,w_1920/apex-lending/hero-contact-01.jpg 1920w"
+             sizes="100vw" alt="Conseillers Apex Lending disponibles par téléphone" loading="eager" decoding="async">
+        <!-- MEDIA REQUIS 2/2 (hero contact) : Réception/accueil des bureaux
+             Apex Lending, banque d'accueil élégante, ton bleu marine/or.
+             Format paysage 16:9. -->
+        <img class="hero__diapo"
+             src="https://res.cloudinary.com/VOTRE_CLOUD_NAME/image/upload/f_auto,q_auto,w_1920/apex-lending/hero-contact-02.jpg"
+             srcset="https://res.cloudinary.com/VOTRE_CLOUD_NAME/image/upload/f_auto,q_auto,w_768/apex-lending/hero-contact-02.jpg 768w,
+                     https://res.cloudinary.com/VOTRE_CLOUD_NAME/image/upload/f_auto,q_auto,w_1920/apex-lending/hero-contact-02.jpg 1920w"
+             sizes="100vw" alt="Accueil des bureaux Apex Lending" loading="lazy" decoding="async">
+      </div>
+      <div class="hero__overlay" aria-hidden="true"></div>
+      <div class="container">
+        <div class="hero__contenu">
+          <span class="hero__eyebrow" data-i18n="contact.hero.eyebrow">KONTAKT</span>
+          <h1 data-i18n="contact.hero.titre">Eine Frage? Wir antworten persönlich.</h1>
+          <p data-i18n="contact.hero.texte">Kein Callcenter, kein Chatbot ohne Aufsicht.</p>
+        </div>
+      </div>
+      <div class="container"><div class="hero__reperes" role="tablist" aria-label="Choisir une image du diaporama"></div></div>
+    </section>
+
+    <!-- ==================================================================== FORMULAIRE + COORDONNÉES ==================================================================== -->
+    <section class="section">
+      <div class="container grille-2" style="align-items:flex-start;">
+
+        <div>
+          <h2 data-i18n="contact.formulaire.titre">Schreiben Sie uns</h2>
+
+          <div id="contact-statut" class="message-statut" role="status"
+               data-texte-succes="Vielen Dank, Ihre Nachricht wurde übermittelt."
+               data-texte-erreur="Bitte überprüfen Sie die markierten Felder."
+               data-i18n-attr="data-texte-succes:contact.formulaire.messageSucces;data-texte-erreur:contact.formulaire.messageErreur"></div>
+
+          <form class="formulaire" id="formulaire-contact" novalidate>
+            <div class="champ">
+              <label for="contact-nom" data-i18n="contact.formulaire.labelNom">Vollständiger Name</label>
+              <input type="text" id="contact-nom" name="nom" autocomplete="name" required>
+              <p class="champ__erreur" data-i18n="contact.erreurs.nomRequis">Bitte geben Sie Ihren Namen ein.</p>
+            </div>
+
+            <div class="champ">
+              <label for="contact-email" data-i18n="contact.formulaire.labelEmail">E-Mail-Adresse</label>
+              <input type="email" id="contact-email" name="email" autocomplete="email" required>
+              <p class="champ__erreur" data-i18n="contact.erreurs.emailInvalide">Bitte geben Sie eine gültige E-Mail-Adresse ein.</p>
+            </div>
+
+            <div class="champ">
+              <label for="contact-telephone" data-i18n="contact.formulaire.labelTelephone">Telefonnummer (optional)</label>
+              <input type="tel" id="contact-telephone" name="telephone" autocomplete="tel">
+            </div>
+
+            <div class="champ">
+              <label for="contact-sujet" data-i18n="contact.formulaire.labelSujet">Betreff</label>
+              <select id="contact-sujet" name="sujet" required>
+                <option value="" data-i18n="contact.formulaire.labelSujet">Betreff</option>
+                <option value="pret-personnel">Privatkredit</option>
+                <option value="pret-renovation">Renovationskredit</option>
+                <option value="pret-auto">Fahrzeugkredit</option>
+                <option value="autre">Sonstiges</option>
+              </select>
+              <p class="champ__erreur" data-i18n="contact.erreurs.sujetRequis">Bitte wählen Sie einen Betreff.</p>
+            </div>
+
+            <div class="champ">
+              <label for="contact-message" data-i18n="contact.formulaire.labelMessage">Ihre Nachricht</label>
+              <textarea id="contact-message" name="message" required></textarea>
+              <p class="champ__erreur" data-i18n="contact.erreurs.messageRequis">Bitte geben Sie eine Nachricht ein (mind. 10 Zeichen).</p>
+            </div>
+
+            <!-- Bandeau de consentement explicite à la géolocalisation
+                 (section 7 du brief) : aucune collecte avant cochage actif. -->
+            <div class="champ-case">
+              <input type="checkbox" id="contact-consentement-localisation" name="consentement_localisation">
+              <div>
+                <label for="contact-consentement-localisation" data-i18n="contact.formulaire.labelConsentementLocalisation">Standort zur besseren Beratung freigeben (optional)</label>
+                <p data-i18n="contact.formulaire.texteConsentementLocalisation">Mit Ihrer Zustimmung übermitteln wir Ihren ungefähren Standort an Ihren Berater.</p>
+              </div>
+            </div>
+            <input type="hidden" id="contact-latitude" name="latitude">
+            <input type="hidden" id="contact-longitude" name="longitude">
+
+            <button type="submit" class="bouton bouton--primaire" data-i18n="contact.formulaire.boutonEnvoyer">Nachricht senden</button>
+          </form>
+        </div>
+
+        <div>
+          <h2 data-i18n="contact.infos.titre">Direkte Kontaktdaten</h2>
+          <ul style="list-style:none; padding:0; margin:0 0 var(--sp-6); display:flex; flex-direction:column; gap:var(--sp-3);">
+            <li><strong data-i18n="contact.infos.adresseLabel">Sitz</strong> : Apex Lending AG, [Adresse à compléter], Suisse</li>
+            <li><strong data-i18n="contact.infos.emailLabel">E-Mail</strong> : contact@apexlending.ch</li>
+            <li><strong data-i18n="contact.infos.telephoneLabel">Telefon</strong> : +41 [à compléter]</li>
+            <li><strong data-i18n="contact.infos.horairesLabel">Erreichbarkeit</strong> : <span data-i18n="contact.infos.horairesValeur">Montag – Freitag, 8:00 – 18:00 Uhr</span></li>
+          </ul>
+          <div class="media-demo" style="aspect-ratio:4/3;">
+            <!-- MEDIA REQUIS (carte) : Carte statique (ex. export Google
+                 Static Maps ou capture stylisée) centrée sur le siège
+                 d'Apex Lending, avec marqueur aux couleurs de la charte.
+                 À défaut, intégrer une iframe Google Maps (clé API requise,
+                 hors périmètre Cloudinary). Format 4:3. -->
+            <img src="https://res.cloudinary.com/VOTRE_CLOUD_NAME/image/upload/f_auto,q_auto,w_900/apex-lending/contact-carte.jpg" alt="Localisation du siège Apex Lending" loading="lazy">
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+  <!-- ======================================================================
+       PIED DE PAGE (2 colonnes minimum, même en mobile)
+  ======================================================================= -->
+  <footer class="pied-page">
+    <div class="container">
+      <div class="pied-page__grille">
+        <div class="pied-page__colonne pied-page__logo">
+          <img src="./assets/brand/logo-apex-lending.webp" alt="Apex Lending" width="120" height="auto" style="filter: brightness(0) invert(1); opacity:0.9;">
+          <p data-i18n="footer.tagline">Kredite mit Schweizer Präzision.</p>
+          <div class="reseaux-sociaux" aria-label="Réseaux sociaux Apex Lending">
+            <a href="#" aria-label="LinkedIn">in</a>
+            <a href="#" aria-label="Instagram">ig</a>
+          </div>
+        </div>
+
+        <div class="pied-page__colonne">
+          <h4 data-i18n="footer.colonneNavigation">Navigation</h4>
+          <ul>
+            <li><a href="./services.html" data-i18n="nav.services">Kreditarten</a></li>
+            <li><a href="./a-propos.html" data-i18n="nav.aPropos">Über uns</a></li>
+            <li><a href="./demande-de-pret.html" data-i18n="nav.demande">Kreditantrag</a></li>
+            <li><a href="./faq.html" data-i18n="nav.faq">FAQ</a></li>
+          </ul>
+        </div>
+
+        <div class="pied-page__colonne">
+          <h4 data-i18n="footer.colonneRechtliches">Rechtliches</h4>
+          <ul>
+            <li><a href="./mentions-legales.html" data-i18n="footer.mentionsLegales">Impressum</a></li>
+            <li><a href="./politique-confidentialite.html" data-i18n="footer.politiqueConfidentialite">Datenschutzerklärung</a></li>
+            <li><a href="./cgu.html" data-i18n="footer.cgu">AGB</a></li>
+            <li><a href="./cookies.html" data-i18n="footer.cookies">Cookie-Richtlinie</a></li>
+          </ul>
+        </div>
+
+        <div class="pied-page__colonne">
+          <h4 data-i18n="footer.colonneKontakt">Kontakt</h4>
+          <ul>
+            <li><span data-i18n="footer.adresseLabel">Sitz</span> : Apex Lending AG, [Adresse à compléter], Suisse</li>
+            <li><span data-i18n="footer.emailLabel">E-Mail</span> : contact@apexlending.ch</li>
+            <li><span data-i18n="footer.telephoneLabel">Telefon</span> : +41 [à compléter]</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pied-page__bas">
+        <select class="selecteur-langue" aria-label="Sprache wählen" data-i18n-attr="aria-label:langue.selectionner">
+          <option value="de">DE</option>
+          <option value="en">EN</option>
+          <option value="fr">FR</option>
+          <option value="it">IT</option>
+        </select>
+        <p style="margin:0;">© <span id="annee-courante"></span> Apex Lending AG — <span data-i18n="footer.droitsReserves">Alle Rechte vorbehalten.</span></p>
+      </div>
+    </div>
+  </footer>
+  <!-- ======================================================================
+       BANDEAU DE CONSENTEMENT COOKIES (RGPD / nLPD)
+  ======================================================================= -->
+  <div class="bandeau-cookies" role="dialog" aria-live="polite" aria-label="Consentement aux cookies">
+    <p data-i18n="cookies.texte">Wir verwenden Cookies, um die Nutzung dieser Website zu messen.
+      <a href="./cookies.html" data-i18n="cookies.lienPolitique">Cookie-Richtlinie</a>
+    </p>
+    <div class="bandeau-cookies__actions">
+      <button type="button" class="bouton bouton--or" data-action="accepter" data-i18n="cookies.accepter">Akzeptieren</button>
+      <button type="button" class="bouton bouton--sur-sombre" data-action="refuser" data-i18n="cookies.refuser">Ablehnen</button>
+    </div>
+  </div>
+  <script>document.getElementById('annee-courante').textContent = new Date().getFullYear();</script>
+  <script src="./js/i18n.js" defer></script>
+  <script src="./js/slideshow.js" defer></script>
+  <script src="./js/mobile-menu.js" defer></script>
+  <script src="./js/cookie-consent.js" defer></script>
+  <script src="./js/contact-form.js" defer></script>
+</body>
+</html>
